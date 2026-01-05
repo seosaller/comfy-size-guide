@@ -2,8 +2,8 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { mattressSizes } from "@/data/mattressSizes";
 import { useState } from "react";
-import { Button } from "@/components/ui/button";
-import { Check, Eye, EyeOff } from "lucide-react";
+import { Eye, EyeOff } from "lucide-react";
+import MattressVisual from "@/components/MattressVisual";
 
 const ComparePage = () => {
   const [selectedSizes, setSelectedSizes] = useState<string[]>(["twin", "queen", "king"]);
@@ -30,6 +30,17 @@ const ComparePage = () => {
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
               Select multiple sizes to see them overlaid and compare dimensions side by side.
             </p>
+          </div>
+
+          {/* Simple Size Chart */}
+          <div className="bg-card rounded-2xl border border-border p-8 mb-12">
+            <h2 className="font-serif text-2xl font-semibold text-foreground mb-6 text-center">
+              All Mattress Sizes
+            </h2>
+            <MattressVisual 
+              selectedSize={selectedSizes[0]} 
+              onSelectSize={(id) => toggleSize(id)}
+            />
           </div>
 
           {/* Size Toggles */}
