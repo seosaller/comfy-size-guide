@@ -12,6 +12,10 @@ import HowToUsePage from "./pages/HowToUsePage";
 import AboutPage from "./pages/AboutPage";
 import PrivacyPage from "./pages/PrivacyPage";
 import TermsPage from "./pages/TermsPage";
+import KingSizePage from "./pages/KingSizePage";
+import CaliforniaKingSizePage from "./pages/CaliforniaKingSizePage";
+import QueenSizePage from "./pages/QueenSizePage";
+import FullSizePage from "./pages/FullSizePage";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -32,6 +36,10 @@ const App = () => (
           <Route path="/about" element={<AboutPage />} />
           <Route path="/privacy" element={<PrivacyPage />} />
           <Route path="/terms" element={<TermsPage />} />
+          <Route path="/king-size-bed-dimensions" element={<KingSizePage />} />
+          <Route path="/california-king-size-bed-dimensions" element={<CaliforniaKingSizePage />} />
+          <Route path="/queen-size-bed-dimensions" element={<QueenSizePage />} />
+          <Route path="/full-size-bed-dimensions" element={<FullSizePage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
