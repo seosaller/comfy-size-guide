@@ -38,11 +38,11 @@ const Index = () => {
 
       <main>
         {/* Hero Section */}
-        <section className="relative py-16 md:py-24 overflow-hidden">
+        <section className="relative py-10 md:py-14 overflow-hidden">
           <div className="absolute inset-0 bg-gradient-to-b from-secondary/50 to-transparent" />
           <div className="container mx-auto px-4 relative">
-            <div className="text-center max-w-3xl mx-auto mb-12 animate-slide-up">
-              <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-6 leading-tight">
+            <div className="text-center max-w-3xl mx-auto mb-6 animate-slide-up">
+              <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-4 leading-tight">
                 Find Your Perfect{" "}
                 <span className="text-accent">Mattress Size</span>
               </h1>
@@ -51,7 +51,7 @@ const Index = () => {
               </p>
             </div>
 
-            <div className="flex flex-wrap justify-center gap-4 mb-16 animate-fade-in" style={{ animationDelay: "0.2s" }}>
+            <div className="flex flex-wrap justify-center gap-4 animate-fade-in" style={{ animationDelay: "0.2s" }}>
               <Link to="/quiz">
                 <Button variant="warm" size="lg">
                   Take the Size Quiz
