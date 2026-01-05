@@ -106,6 +106,26 @@ const OverlayVisual = ({
           </div>
         </div>
       </div>
+      
+      {/* Compact legend table */}
+      <div className="mt-6 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-2">
+        {mattressSizes.map((size) => (
+          <div
+            key={size.id}
+            className="flex items-center gap-2 px-3 py-2 rounded-lg bg-muted/50 border border-border/50"
+          >
+            <div
+              className="w-3 h-3 rounded-sm flex-shrink-0"
+              style={{ backgroundColor: size.color }}
+            />
+            <div className="min-w-0">
+              <p className="text-xs font-medium text-foreground truncate">{size.name}</p>
+              <p className="text-xs text-muted-foreground">{size.width}" × {size.length}"</p>
+            </div>
+          </div>
+        ))}
+      </div>
+      
       <p className="text-center text-sm text-muted-foreground mt-4">
         Sizes shown to scale. Hover or click to compare.
       </p>
