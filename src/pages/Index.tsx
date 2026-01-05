@@ -80,7 +80,7 @@ const Index = () => {
             </div>
 
             <div className="grid lg:grid-cols-2 gap-12 items-start">
-              {/* Visual Comparison */}
+              {/* Colored Size Chart - Left/Top */}
               <div className="bg-card rounded-2xl border border-border p-6 shadow-soft">
                 <h3 className="font-serif text-xl font-semibold text-foreground mb-6 text-center">
                   Visual Size Comparison
@@ -94,7 +94,7 @@ const Index = () => {
                 </p>
               </div>
 
-              {/* Size Cards */}
+              {/* Size Cards - Right/Bottom */}
               <div className="space-y-4">
                 {mattressSizes.map((size) => (
                   <SizeCard
