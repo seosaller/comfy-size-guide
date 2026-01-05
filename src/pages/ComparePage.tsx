@@ -1,0 +1,185 @@
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import { mattressSizes } from "@/data/mattressSizes";
+import { useState } from "react";
+import { Button } from "@/components/ui/button";
+import { Check, Eye, EyeOff } from "lucide-react";
+
+const ComparePage = () => {
+  const [selectedSizes, setSelectedSizes] = useState<string[]>(["twin", "queen", "king"]);
+
+  const toggleSize = (id: string) => {
+    setSelectedSizes((prev) =>
+      prev.includes(id) ? prev.filter((s) => s !== id) : [...prev, id]
+    );
+  };
+
+  const scale = 2.2;
+  const maxLength = Math.max(...mattressSizes.map((s) => s.length));
+
+  return (
+    <div className="min-h-screen bg-background">
+      <Header />
+
+      <main className="py-12 md:py-20">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-12">
+            <h1 className="font-serif text-4xl md:text-5xl font-bold text-foreground mb-4">
+              Compare Mattress Sizes
+            </h1>
+            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+              Select multiple sizes to see them overlaid and compare dimensions side by side.
+            </p>
+          </div>
+
+          {/* Size Toggles */}
+          <div className="flex flex-wrap justify-center gap-3 mb-12">
+            {mattressSizes.map((size) => {
+              const isSelected = selectedSizes.includes(size.id);
+              return (
+                <button
+                  key={size.id}
+                  onClick={() => toggleSize(size.id)}
+                  className={`flex items-center gap-2 px-4 py-2 rounded-full border-2 transition-all duration-300 ${
+                    isSelected
+                      ? "border-accent bg-accent/10 text-foreground"
+                      : "border-border bg-card text-muted-foreground hover:border-accent/50"
+                  }`}
+                >
+                  <div
+                    className="w-3 h-3 rounded-full"
+                    style={{ backgroundColor: size.color }}
+                  />
+                  <span className="font-medium">{size.name}</span>
+                  {isSelected ? (
+                    <Eye className="w-4 h-4 text-accent" />
+                  ) : (
+                    <EyeOff className="w-4 h-4" />
+                  )}
+                </button>
+              );
+            })}
+          </div>
+
+          {/* Visual Comparison */}
+          <div className="bg-card rounded-2xl border border-border p-8 mb-12">
+            <h2 className="font-serif text-2xl font-semibold text-foreground mb-6 text-center">
+              Overlay Comparison
+            </h2>
+            <div className="relative overflow-x-auto pb-4">
+              <div
+                className="relative mx-auto"
+                style={{
+                  width: 200 * scale + 40,
+                  height: maxLength * scale + 40,
+                }}
+              >
+                {mattressSizes
+                  .filter((size) => selectedSizes.includes(size.id))
+                  .sort((a, b) => b.width * b.length - a.width * a.length)
+                  .map((size, index) => (
+                    <div
+                      key={size.id}
+                      className="absolute bottom-4 left-1/2 rounded-lg border-2 transition-all duration-500"
+                      style={{
+                        width: size.width * scale,
+                        height: size.length * scale,
+                        transform: `translateX(-50%)`,
+                        backgroundColor: `${size.color}25`,
+                        borderColor: size.color,
+                        zIndex: index + 1,
+                      }}
+                    >
+                      <div className="absolute -top-8 left-1/2 -translate-x-1/2 whitespace-nowrap">
+                        <span
+                          className="px-2 py-1 rounded text-xs font-medium text-foreground"
+                          style={{ backgroundColor: `${size.color}40` }}
+                        >
+                          {size.name}
+                        </span>
+                      </div>
+                    </div>
+                  ))}
+              </div>
+            </div>
+            <p className="text-center text-sm text-muted-foreground mt-4">
+              Sizes shown to scale for accurate visual comparison
+            </p>
+          </div>
+
+          {/* Comparison Table */}
+          {selectedSizes.length > 0 && (
+            <div className="overflow-x-auto">
+              <table className="w-full bg-card rounded-xl border border-border overflow-hidden">
+                <thead>
+                  <tr className="bg-primary text-primary-foreground">
+                    <th className="px-6 py-4 text-left font-semibold">Attribute</th>
+                    {mattressSizes
+                      .filter((size) => selectedSizes.includes(size.id))
+                      .map((size) => (
+                        <th key={size.id} className="px-6 py-4 text-center font-semibold">
+                          <div className="flex items-center justify-center gap-2">
+                            <div
+                              className="w-3 h-3 rounded-full"
+                              style={{ backgroundColor: size.color }}
+                            />
+                            {size.name}
+                          </div>
+                        </th>
+                      ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr className="border-t border-border">
+                    <td className="px-6 py-4 font-medium text-foreground">Width</td>
+                    {mattressSizes
+                      .filter((size) => selectedSizes.includes(size.id))
+                      .map((size) => (
+                        <td key={size.id} className="px-6 py-4 text-center text-foreground">
+                          {size.width}" ({size.widthCm} cm)
+                        </td>
+                      ))}
+                  </tr>
+                  <tr className="border-t border-border bg-secondary/20">
+                    <td className="px-6 py-4 font-medium text-foreground">Length</td>
+                    {mattressSizes
+                      .filter((size) => selectedSizes.includes(size.id))
+                      .map((size) => (
+                        <td key={size.id} className="px-6 py-4 text-center text-foreground">
+                          {size.length}" ({size.lengthCm} cm)
+                        </td>
+                      ))}
+                  </tr>
+                  <tr className="border-t border-border">
+                    <td className="px-6 py-4 font-medium text-foreground">Surface Area</td>
+                    {mattressSizes
+                      .filter((size) => selectedSizes.includes(size.id))
+                      .map((size) => (
+                        <td key={size.id} className="px-6 py-4 text-center text-foreground">
+                          {(size.width * size.length).toLocaleString()} sq in
+                        </td>
+                      ))}
+                  </tr>
+                  <tr className="border-t border-border bg-secondary/20">
+                    <td className="px-6 py-4 font-medium text-foreground">Best For</td>
+                    {mattressSizes
+                      .filter((size) => selectedSizes.includes(size.id))
+                      .map((size) => (
+                        <td key={size.id} className="px-6 py-4 text-center text-muted-foreground text-sm">
+                          {size.bestFor.slice(0, 2).join(", ")}
+                        </td>
+                      ))}
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          )}
+        </div>
+      </main>
+
+      <Footer />
+    </div>
+  );
+};
+
+export default ComparePage;
