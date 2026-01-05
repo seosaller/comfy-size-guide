@@ -4,6 +4,14 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Index from "./pages/Index";
+import ComparePage from "./pages/ComparePage";
+import CalculatorPage from "./pages/CalculatorPage";
+import QuizPage from "./pages/QuizPage";
+import FAQPage from "./pages/FAQPage";
+import HowToUsePage from "./pages/HowToUsePage";
+import AboutPage from "./pages/AboutPage";
+import PrivacyPage from "./pages/PrivacyPage";
+import TermsPage from "./pages/TermsPage";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -16,7 +24,14 @@ const App = () => (
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Index />} />
-          {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
+          <Route path="/compare" element={<ComparePage />} />
+          <Route path="/calculator" element={<CalculatorPage />} />
+          <Route path="/quiz" element={<QuizPage />} />
+          <Route path="/faq" element={<FAQPage />} />
+          <Route path="/how-to-use" element={<HowToUsePage />} />
+          <Route path="/about" element={<AboutPage />} />
+          <Route path="/privacy" element={<PrivacyPage />} />
+          <Route path="/terms" element={<TermsPage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>

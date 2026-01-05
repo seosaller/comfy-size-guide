@@ -1,0 +1,228 @@
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import { mattressSizes } from "@/data/mattressSizes";
+import { useState } from "react";
+import { Button } from "@/components/ui/button";
+import { Check, X, AlertTriangle } from "lucide-react";
+
+const CalculatorPage = () => {
+  const [roomWidth, setRoomWidth] = useState<string>("12");
+  const [roomLength, setRoomLength] = useState<string>("14");
+  const [unit, setUnit] = useState<"feet" | "meters">("feet");
+
+  const roomWidthInches = unit === "feet" ? parseFloat(roomWidth) * 12 : parseFloat(roomWidth) * 39.37;
+  const roomLengthInches = unit === "feet" ? parseFloat(roomLength) * 12 : parseFloat(roomLength) * 39.37;
+
+  const minClearance = 24; // inches on each side for walking
+  const nightstandSpace = 20; // inches for nightstand
+
+  const calculateFit = (mattressWidth: number, mattressLength: number) => {
+    const availableWidth = roomWidthInches - (minClearance * 2);
+    const availableLength = roomLengthInches - minClearance - nightstandSpace;
+
+    const widthFit = mattressWidth <= availableWidth;
+    const lengthFit = mattressLength <= availableLength;
+
+    if (widthFit && lengthFit) {
+      const remainingWidth = availableWidth - mattressWidth;
+      const remainingLength = availableLength - mattressLength;
+      if (remainingWidth > 36 && remainingLength > 24) {
+        return "excellent";
+      }
+      return "good";
+    }
+
+    if (mattressWidth <= roomWidthInches && mattressLength <= roomLengthInches) {
+      return "tight";
+    }
+
+    return "no";
+  };
+
+  return (
+    <div className="min-h-screen bg-background">
+      <Header />
+
+      <main className="py-12 md:py-20">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-12">
+            <h1 className="font-serif text-4xl md:text-5xl font-bold text-foreground mb-4">
+              Room Size Calculator
+            </h1>
+            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+              Enter your room dimensions to see which mattress sizes will fit comfortably with proper clearance for walking and furniture.
+            </p>
+          </div>
+
+          {/* Room Input */}
+          <div className="max-w-xl mx-auto mb-12">
+            <div className="bg-card rounded-2xl border border-border p-8">
+              <h2 className="font-serif text-xl font-semibold text-foreground mb-6">
+                Enter Your Room Dimensions
+              </h2>
+
+              <div className="flex gap-4 mb-6">
+                <button
+                  onClick={() => setUnit("feet")}
+                  className={`flex-1 py-2 rounded-lg border-2 transition-all ${
+                    unit === "feet"
+                      ? "border-accent bg-accent/10 text-foreground"
+                      : "border-border text-muted-foreground hover:border-accent/50"
+                  }`}
+                >
+                  Feet
+                </button>
+                <button
+                  onClick={() => setUnit("meters")}
+                  className={`flex-1 py-2 rounded-lg border-2 transition-all ${
+                    unit === "meters"
+                      ? "border-accent bg-accent/10 text-foreground"
+                      : "border-border text-muted-foreground hover:border-accent/50"
+                  }`}
+                >
+                  Meters
+                </button>
+              </div>
+
+              <div className="grid grid-cols-2 gap-4">
+                <div>
+                  <label className="block text-sm font-medium text-foreground mb-2">
+                    Room Width ({unit})
+                  </label>
+                  <input
+                    type="number"
+                    value={roomWidth}
+                    onChange={(e) => setRoomWidth(e.target.value)}
+                    className="w-full px-4 py-3 rounded-lg border border-border bg-background text-foreground focus:outline-none focus:ring-2 focus:ring-accent"
+                    placeholder={unit === "feet" ? "12" : "3.6"}
+                  />
+                </div>
+                <div>
+                  <label className="block text-sm font-medium text-foreground mb-2">
+                    Room Length ({unit})
+                  </label>
+                  <input
+                    type="number"
+                    value={roomLength}
+                    onChange={(e) => setRoomLength(e.target.value)}
+                    className="w-full px-4 py-3 rounded-lg border border-border bg-background text-foreground focus:outline-none focus:ring-2 focus:ring-accent"
+                    placeholder={unit === "feet" ? "14" : "4.2"}
+                  />
+                </div>
+              </div>
+
+              <p className="text-sm text-muted-foreground mt-4">
+                We recommend at least 2 feet (60 cm) of clearance on each side for comfortable movement.
+              </p>
+            </div>
+          </div>
+
+          {/* Results */}
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {mattressSizes.map((size) => {
+              const fit = calculateFit(size.width, size.length);
+
+              return (
+                <div
+                  key={size.id}
+                  className={`p-6 rounded-xl border-2 transition-all ${
+                    fit === "excellent"
+                      ? "border-green-500 bg-green-500/5"
+                      : fit === "good"
+                      ? "border-accent bg-accent/5"
+                      : fit === "tight"
+                      ? "border-yellow-500 bg-yellow-500/5"
+                      : "border-destructive/50 bg-destructive/5"
+                  }`}
+                >
+                  <div className="flex items-start justify-between mb-4">
+                    <div>
+                      <h3 className="font-serif text-xl font-semibold text-foreground">
+                        {size.name}
+                      </h3>
+                      <p className="text-sm text-muted-foreground">
+                        {size.width}" × {size.length}"
+                      </p>
+                    </div>
+                    <div
+                      className={`w-10 h-10 rounded-full flex items-center justify-center ${
+                        fit === "excellent"
+                          ? "bg-green-500/20"
+                          : fit === "good"
+                          ? "bg-accent/20"
+                          : fit === "tight"
+                          ? "bg-yellow-500/20"
+                          : "bg-destructive/20"
+                      }`}
+                    >
+                      {fit === "excellent" || fit === "good" ? (
+                        <Check
+                          className={`w-5 h-5 ${
+                            fit === "excellent" ? "text-green-600" : "text-accent"
+                          }`}
+                        />
+                      ) : fit === "tight" ? (
+                        <AlertTriangle className="w-5 h-5 text-yellow-600" />
+                      ) : (
+                        <X className="w-5 h-5 text-destructive" />
+                      )}
+                    </div>
+                  </div>
+
+                  <div
+                    className={`px-3 py-2 rounded-lg text-sm font-medium ${
+                      fit === "excellent"
+                        ? "bg-green-500/20 text-green-700"
+                        : fit === "good"
+                        ? "bg-accent/20 text-accent"
+                        : fit === "tight"
+                        ? "bg-yellow-500/20 text-yellow-700"
+                        : "bg-destructive/20 text-destructive"
+                    }`}
+                  >
+                    {fit === "excellent"
+                      ? "Excellent Fit - Plenty of space!"
+                      : fit === "good"
+                      ? "Good Fit - Comfortable clearance"
+                      : fit === "tight"
+                      ? "Tight Fit - Limited clearance"
+                      : "Won't Fit - Room too small"}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+
+          {/* Legend */}
+          <div className="mt-12 p-6 bg-secondary/30 rounded-xl">
+            <h3 className="font-serif text-lg font-semibold text-foreground mb-4">
+              Understanding the Results
+            </h3>
+            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+              <div className="flex items-center gap-3">
+                <div className="w-4 h-4 rounded-full bg-green-500" />
+                <span className="text-sm text-foreground">Excellent - 3+ feet clearance</span>
+              </div>
+              <div className="flex items-center gap-3">
+                <div className="w-4 h-4 rounded-full bg-accent" />
+                <span className="text-sm text-foreground">Good - 2+ feet clearance</span>
+              </div>
+              <div className="flex items-center gap-3">
+                <div className="w-4 h-4 rounded-full bg-yellow-500" />
+                <span className="text-sm text-foreground">Tight - Less than 2 feet</span>
+              </div>
+              <div className="flex items-center gap-3">
+                <div className="w-4 h-4 rounded-full bg-destructive" />
+                <span className="text-sm text-foreground">Won't Fit - Too large</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <Footer />
+    </div>
+  );
+};
+
+export default CalculatorPage;
