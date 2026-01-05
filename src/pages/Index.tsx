@@ -2,14 +2,17 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import MattressVisual from "@/components/MattressVisual";
 import SizeCard from "@/components/SizeCard";
+import UnitToggle from "@/components/UnitToggle";
 import { mattressSizes } from "@/data/mattressSizes";
+import { useUnitToggle } from "@/hooks/useUnitToggle";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
-import { ArrowRight, Ruler, Scale, Calculator, HelpCircle } from "lucide-react";
+import { ArrowRight, Scale, Calculator, HelpCircle } from "lucide-react";
 
 const Index = () => {
   const [selectedSize, setSelectedSize] = useState<string>("queen");
+  const { unit } = useUnitToggle();
 
   const features = [
     {
@@ -112,13 +115,14 @@ const Index = () => {
         {/* Size Table */}
         <section className="py-12 md:py-20 bg-secondary/30">
           <div className="container mx-auto px-4">
-            <div className="text-center mb-12">
+            <div className="text-center mb-8">
               <h2 className="font-serif text-3xl md:text-4xl font-bold text-foreground mb-4">
                 Quick Reference Table
               </h2>
-              <p className="text-muted-foreground">
-                All measurements in inches and centimeters
+              <p className="text-muted-foreground mb-4">
+                All measurements in {unit === "imperial" ? "inches" : "centimeters"}
               </p>
+              <UnitToggle />
             </div>
 
             <div className="overflow-x-auto">
@@ -150,20 +154,21 @@ const Index = () => {
                         </div>
                       </td>
                       <td className="px-6 py-4 text-center">
-                        <span className="text-foreground">{size.width}"</span>
-                        <span className="text-muted-foreground text-sm ml-1">
-                          ({size.widthCm}cm)
+                        <span className="text-foreground font-medium">
+                          {unit === "imperial" ? `${size.width}"` : `${size.widthCm} cm`}
                         </span>
                       </td>
                       <td className="px-6 py-4 text-center">
-                        <span className="text-foreground">{size.length}"</span>
-                        <span className="text-muted-foreground text-sm ml-1">
-                          ({size.lengthCm}cm)
+                        <span className="text-foreground font-medium">
+                          {unit === "imperial" ? `${size.length}"` : `${size.lengthCm} cm`}
                         </span>
                       </td>
                       <td className="px-6 py-4 text-center hidden md:table-cell">
                         <span className="text-foreground">
-                          {(size.width * size.length).toLocaleString()} sq in
+                          {unit === "imperial" 
+                            ? `${(size.width * size.length).toLocaleString()} sq in`
+                            : `${(size.widthCm * size.lengthCm).toLocaleString()} sq cm`
+                          }
                         </span>
                       </td>
                       <td className="px-6 py-4 hidden lg:table-cell">
