@@ -1,89 +1,200 @@
-import { mattressSizes, MattressSize } from "@/data/mattressSizes";
+import { mattressSizes } from "@/data/mattressSizes";
 import { useState } from "react";
-import { Check } from "lucide-react";
 
 interface MattressVisualProps {
   selectedSize?: string;
   onSelectSize?: (id: string) => void;
-  showLabels?: boolean;
   interactive?: boolean;
 }
 
 const MattressVisual = ({
   selectedSize,
   onSelectSize,
-  showLabels = true,
   interactive = true,
 }: MattressVisualProps) => {
   const [hoveredSize, setHoveredSize] = useState<string | null>(null);
 
-  // Scale factor to fit mattresses in view (1 inch = X pixels)
-  const scale = 2.5;
-
-  const maxWidth = Math.max(...mattressSizes.map((s) => s.width));
-  const maxLength = Math.max(...mattressSizes.map((s) => s.length));
+  // Colors matching reference image
+  const colors: Record<string, string> = {
+    twin: "#2E8B57",
+    "twin-xl": "#2E8B57", 
+    full: "#E67E22",
+    queen: "#E91E8B",
+    king: "#2196F3",
+    "california-king": "#2196F3",
+  };
 
   return (
-    <div className="relative w-full overflow-x-auto pb-4">
-      <div
-        className="relative mx-auto"
-        style={{
-          width: maxWidth * scale + 40,
-          height: maxLength * scale + 60,
-        }}
-      >
-        {mattressSizes.map((size, index) => {
-          const isSelected = selectedSize === size.id;
-          const isHovered = hoveredSize === size.id;
+    <div className="w-full max-w-3xl mx-auto">
+      {/* Top row - Twin, Full, Queen/King */}
+      <div className="flex justify-center items-end gap-1 mb-1">
+        {/* Twin */}
+        <div
+          className={`relative transition-all duration-200 ${interactive ? "cursor-pointer" : ""} ${
+            selectedSize === "twin" || hoveredSize === "twin" ? "ring-2 ring-accent" : ""
+          }`}
+          style={{
+            width: 140,
+            height: 280,
+            backgroundColor: colors.twin,
+            border: "1px dashed rgba(255,255,255,0.5)",
+          }}
+          onClick={() => interactive && onSelectSize?.("twin")}
+          onMouseEnter={() => setHoveredSize("twin")}
+          onMouseLeave={() => setHoveredSize(null)}
+        >
+          <div className="absolute inset-0 flex items-center justify-center">
+            <span className="text-white font-medium text-center text-sm">
+              Twin<br />38 x 75
+            </span>
+          </div>
+        </div>
 
-          return (
-            <div
-              key={size.id}
-              className={`absolute bottom-0 left-1/2 transition-all duration-300 rounded-lg border-2 ${
-                interactive ? "cursor-pointer" : ""
-              } ${
-                isSelected
-                  ? "border-accent shadow-glow z-20"
-                  : isHovered
-                  ? "border-accent/50 z-10"
-                  : "border-border/50"
-              }`}
-              style={{
-                width: size.width * scale,
-                height: size.length * scale,
-                transform: `translateX(-50%)`,
-                backgroundColor: isSelected
-                  ? `${size.color}40`
-                  : isHovered
-                  ? `${size.color}25`
-                  : `${size.color}15`,
-                zIndex: isSelected ? 20 : isHovered ? 10 : mattressSizes.length - index,
-              }}
-              onClick={() => interactive && onSelectSize?.(size.id)}
-              onMouseEnter={() => setHoveredSize(size.id)}
-              onMouseLeave={() => setHoveredSize(null)}
-            >
-              {showLabels && (isSelected || isHovered) && (
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <div
-                    className={`px-3 py-2 rounded-lg bg-card/95 backdrop-blur-sm shadow-medium text-center transition-all duration-200 ${
-                      isSelected ? "scale-100" : "scale-95"
-                    }`}
-                  >
-                    <div className="flex items-center gap-2 justify-center">
-                      <span className="font-semibold text-foreground">{size.name}</span>
-                      {isSelected && <Check className="w-4 h-4 text-accent" />}
-                    </div>
-                    <span className="text-xs text-muted-foreground">
-                      {size.width}" × {size.length}"
-                    </span>
-                  </div>
-                </div>
-              )}
-            </div>
-          );
-        })}
+        {/* Full */}
+        <div
+          className={`relative transition-all duration-200 ${interactive ? "cursor-pointer" : ""} ${
+            selectedSize === "full" || hoveredSize === "full" ? "ring-2 ring-accent" : ""
+          }`}
+          style={{
+            width: 100,
+            height: 200,
+            backgroundColor: colors.full,
+            border: "1px dashed rgba(255,255,255,0.5)",
+          }}
+          onClick={() => interactive && onSelectSize?.("full")}
+          onMouseEnter={() => setHoveredSize("full")}
+          onMouseLeave={() => setHoveredSize(null)}
+        >
+          <div className="absolute inset-0 flex items-center justify-center">
+            <span className="text-white font-medium text-center text-sm">
+              Full<br />53 x 75
+            </span>
+          </div>
+        </div>
+
+        {/* Queen (pink overlay) */}
+        <div
+          className={`relative transition-all duration-200 ${interactive ? "cursor-pointer" : ""} ${
+            selectedSize === "queen" || hoveredSize === "queen" ? "ring-2 ring-accent" : ""
+          }`}
+          style={{
+            width: 40,
+            height: 200,
+            backgroundColor: colors.queen,
+            border: "1px dashed rgba(255,255,255,0.5)",
+          }}
+          onClick={() => interactive && onSelectSize?.("queen")}
+          onMouseEnter={() => setHoveredSize("queen")}
+          onMouseLeave={() => setHoveredSize(null)}
+        >
+        </div>
+
+        {/* King */}
+        <div
+          className={`relative transition-all duration-200 ${interactive ? "cursor-pointer" : ""} ${
+            selectedSize === "king" || hoveredSize === "king" ? "ring-2 ring-accent" : ""
+          }`}
+          style={{
+            width: 120,
+            height: 200,
+            backgroundColor: colors.king,
+            border: "1px dashed rgba(255,255,255,0.5)",
+          }}
+          onClick={() => interactive && onSelectSize?.("king")}
+          onMouseEnter={() => setHoveredSize("king")}
+          onMouseLeave={() => setHoveredSize(null)}
+        >
+          <div className="absolute inset-0 flex items-center justify-center">
+            <span className="text-white font-medium text-center text-sm">
+              King<br />76 x 80
+            </span>
+          </div>
+        </div>
       </div>
+
+      {/* Bottom row - Twin XL, Queen, California King */}
+      <div className="flex justify-center items-start gap-1">
+        {/* Twin XL */}
+        <div
+          className={`relative transition-all duration-200 ${interactive ? "cursor-pointer" : ""} ${
+            selectedSize === "twin-xl" || hoveredSize === "twin-xl" ? "ring-2 ring-accent" : ""
+          }`}
+          style={{
+            width: 140,
+            height: 50,
+            backgroundColor: colors["twin-xl"],
+            border: "1px dashed rgba(255,255,255,0.5)",
+          }}
+          onClick={() => interactive && onSelectSize?.("twin-xl")}
+          onMouseEnter={() => setHoveredSize("twin-xl")}
+          onMouseLeave={() => setHoveredSize(null)}
+        >
+          <div className="absolute inset-0 flex items-center justify-center">
+            <span className="text-white font-medium text-center text-xs">
+              Twin XL 38 x 80
+            </span>
+          </div>
+        </div>
+
+        {/* Queen full label */}
+        <div
+          className={`relative transition-all duration-200 ${interactive ? "cursor-pointer" : ""} ${
+            selectedSize === "queen" || hoveredSize === "queen" ? "ring-2 ring-accent" : ""
+          }`}
+          style={{
+            width: 140,
+            height: 50,
+            backgroundColor: colors.queen,
+            border: "1px dashed rgba(255,255,255,0.5)",
+          }}
+          onClick={() => interactive && onSelectSize?.("queen")}
+          onMouseEnter={() => setHoveredSize("queen")}
+          onMouseLeave={() => setHoveredSize(null)}
+        >
+          <div className="absolute inset-0 flex items-center justify-center">
+            <span className="text-white font-medium text-center text-xs">
+              Queen 60 x 80
+            </span>
+          </div>
+        </div>
+      </div>
+
+      {/* California King */}
+      <div className="flex justify-center mt-1">
+        <div
+          className={`relative transition-all duration-200 ${interactive ? "cursor-pointer" : ""} ${
+            selectedSize === "california-king" || hoveredSize === "california-king" ? "ring-2 ring-accent" : ""
+          }`}
+          style={{
+            width: 280,
+            height: 40,
+            backgroundColor: colors["california-king"],
+            border: "1px dashed rgba(255,255,255,0.5)",
+          }}
+          onClick={() => interactive && onSelectSize?.("california-king")}
+          onMouseEnter={() => setHoveredSize("california-king")}
+          onMouseLeave={() => setHoveredSize(null)}
+        >
+          <div className="absolute inset-0 flex items-center justify-center">
+            <span className="text-white font-medium text-center text-sm">
+              California King 72 x 84
+            </span>
+          </div>
+        </div>
+      </div>
+
+      {/* Selected size indicator */}
+      {selectedSize && (
+        <div className="mt-6 text-center">
+          <p className="text-lg font-semibold text-foreground">
+            Selected: {mattressSizes.find(s => s.id === selectedSize)?.name}
+          </p>
+          <p className="text-muted-foreground">
+            {mattressSizes.find(s => s.id === selectedSize)?.width}" × {mattressSizes.find(s => s.id === selectedSize)?.length}" 
+            ({mattressSizes.find(s => s.id === selectedSize)?.widthCm} × {mattressSizes.find(s => s.id === selectedSize)?.lengthCm} cm)
+          </p>
+        </div>
+      )}
     </div>
   );
 };
