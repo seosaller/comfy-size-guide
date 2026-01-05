@@ -14,14 +14,14 @@ const MattressVisual = ({
 }: MattressVisualProps) => {
   const [hoveredSize, setHoveredSize] = useState<string | null>(null);
 
-  // Colors matching reference image
+  // Colors matching the mattress sizes data
   const colors: Record<string, string> = {
-    twin: "#2E8B57",
-    "twin-xl": "#2E8B57", 
-    full: "#E67E22",
-    queen: "#E91E8B",
-    king: "#2196F3",
-    "california-king": "#2196F3",
+    twin: "#5DADE2",      // Light blue
+    "twin-xl": "#3498DB", // Dark blue
+    full: "#2ECC71",      // Green
+    queen: "#9B59B6",     // Purple
+    king: "#E67E22",      // Orange
+    "california-king": "#E74C3C", // Red
   };
 
   return (
