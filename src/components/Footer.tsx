@@ -12,10 +12,12 @@ const Footer = () => {
       { name: "Size Quiz", path: "/quiz" },
     ],
     sizes: [
+      { name: "Twin Size Dimensions", path: "/twin-size-bed-dimensions" },
+      { name: "Twin XL Dimensions", path: "/twin-xl-size-bed-dimensions" },
+      { name: "Full Size Dimensions", path: "/full-size-bed-dimensions" },
+      { name: "Queen Size Dimensions", path: "/queen-size-bed-dimensions" },
       { name: "King Size Dimensions", path: "/king-size-bed-dimensions" },
       { name: "California King Dimensions", path: "/california-king-size-bed-dimensions" },
-      { name: "Queen Size Dimensions", path: "/queen-size-bed-dimensions" },
-      { name: "Full Size Dimensions", path: "/full-size-bed-dimensions" },
     ],
     resources: [
       { name: "How to Use", path: "/how-to-use" },
