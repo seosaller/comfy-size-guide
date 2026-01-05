@@ -1,6 +1,7 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import MattressVisual from "@/components/MattressVisual";
+import OverlayVisual from "@/components/OverlayVisual";
 import SizeCard from "@/components/SizeCard";
 import UnitToggle from "@/components/UnitToggle";
 import { mattressSizes } from "@/data/mattressSizes";
@@ -83,18 +84,32 @@ const Index = () => {
             </div>
 
             <div className="grid lg:grid-cols-2 gap-12 items-start">
-              {/* Colored Size Chart - Left/Top */}
-              <div className="bg-card rounded-2xl border border-border p-6 shadow-soft">
-                <h3 className="font-serif text-xl font-semibold text-foreground mb-6 text-center">
-                  Visual Size Comparison
-                </h3>
-                <MattressVisual
-                  selectedSize={selectedSize}
-                  onSelectSize={setSelectedSize}
-                />
-                <p className="text-center text-sm text-muted-foreground mt-4">
-                  Sizes shown to scale. Click to select.
-                </p>
+              {/* Left Column - Visual Charts */}
+              <div className="space-y-8">
+                {/* Colored Size Chart */}
+                <div className="bg-card rounded-2xl border border-border p-6 shadow-soft">
+                  <h3 className="font-serif text-xl font-semibold text-foreground mb-6 text-center">
+                    Visual Size Comparison
+                  </h3>
+                  <MattressVisual
+                    selectedSize={selectedSize}
+                    onSelectSize={setSelectedSize}
+                  />
+                  <p className="text-center text-sm text-muted-foreground mt-4">
+                    Sizes shown to scale. Click to select.
+                  </p>
+                </div>
+
+                {/* Overlay Visual */}
+                <div className="bg-card rounded-2xl border border-border p-6 shadow-soft">
+                  <h3 className="font-serif text-xl font-semibold text-foreground mb-6 text-center">
+                    Overlay Comparison
+                  </h3>
+                  <OverlayVisual
+                    selectedSize={selectedSize}
+                    onSelectSize={setSelectedSize}
+                  />
+                </div>
               </div>
 
               {/* Size Cards - Right/Bottom */}
