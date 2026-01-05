@@ -1,5 +1,6 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import BedVisual from "@/components/BedVisual";
 import { getMattressSizeById } from "@/data/mattressSizes";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
@@ -59,7 +60,12 @@ const CaliforniaKingSizePage = () => {
             </p>
           </div>
 
-          {/* Quick Stats */}
+          {/* Bed Visual */}
+          <div className="flex justify-center mb-12">
+            <div className="bg-card rounded-2xl border border-border p-8 shadow-soft">
+              <BedVisual size={size} />
+            </div>
+          </div>
           <div className="grid md:grid-cols-3 gap-6 mb-12">
             <div className="bg-card rounded-xl border border-border p-6 text-center">
               <Ruler className="w-8 h-8 text-accent mx-auto mb-3" />
