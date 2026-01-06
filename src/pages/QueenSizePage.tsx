@@ -1,10 +1,12 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import BedVisual from "@/components/BedVisual";
+import AIOverview from "@/components/AIOverview";
 import { getMattressSizeById } from "@/data/mattressSizes";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Ruler, Users, Home, Check, Star } from "lucide-react";
+import { Helmet } from "react-helmet-async";
 
 const QueenSizePage = () => {
   const size = getMattressSizeById("queen")!;
@@ -34,8 +36,42 @@ const QueenSizePage = () => {
     ],
   };
 
+  const faqs = [
+    {
+      question: "What are the exact dimensions of a Queen size bed?",
+      answer: "A Queen size bed measures 60 inches wide by 80 inches long (152 cm × 203 cm). This provides 4,800 square inches of sleeping surface, or approximately 33.3 square feet.",
+    },
+    {
+      question: "Why is Queen the most popular mattress size?",
+      answer: "Queen mattresses account for about 47% of all mattress sales in the US. They offer the perfect balance between sleeping space and room compatibility, fitting comfortably in most standard bedrooms (10×10 ft minimum) while providing adequate space for couples.",
+    },
+    {
+      question: "Is a Queen bed big enough for two people?",
+      answer: "A Queen provides 30 inches of width per person for couples, which is comfortable for most. However, if either partner is larger, moves a lot during sleep, or if you co-sleep with pets or children, a King (38 inches per person) may be more comfortable.",
+    },
+    {
+      question: "What size room do I need for a Queen bed?",
+      answer: "A Queen bed requires a minimum room size of 10 feet × 10 feet (100 square feet). This allows 2-3 feet of clearance on each side for walking and nightstands.",
+    },
+    {
+      question: "Queen vs Full: What's the difference?",
+      answer: "A Queen (60\" × 80\") is 6 inches wider and 5 inches longer than a Full/Double (54\" × 75\"). This extra space makes a significant difference for couples and taller individuals.",
+    },
+  ];
+
+  const relatedSizes = [
+    { name: "King", width: 76, length: 80, description: "maximum space for couples" },
+    { name: "Full/Double", width: 54, length: 75, description: "smaller, for single adults" },
+    { name: "California King", width: 72, length: 84, description: "longer for tall sleepers" },
+  ];
+
   return (
     <div className="min-h-screen bg-background">
+      <Helmet>
+        <title>Queen Size Bed Dimensions: 60" × 80" | Most Popular Size Guide 2024</title>
+        <meta name="description" content="Queen size bed measures 60 inches wide by 80 inches long (152 × 203 cm). Learn why Queen is America's most popular mattress size, room requirements, and comparison with other sizes." />
+        <link rel="canonical" href="https://mattresssizeguide.com/queen-size-bed-dimensions" />
+      </Helmet>
       <Header />
 
       <main className="py-12 md:py-20">
@@ -63,6 +99,22 @@ const QueenSizePage = () => {
               The Queen size mattress is America's most popular choice, offering the perfect balance of sleeping space and room compatibility.
             </p>
           </div>
+
+          {/* AI Overview Section */}
+          <AIOverview
+            sizeName="Queen"
+            widthInches={60}
+            lengthInches={80}
+            widthCm={152}
+            lengthCm={203}
+            surfaceAreaSqIn={4800}
+            surfaceAreaSqFt={33.3}
+            minRoomSize="10' × 10' (100 sq ft)"
+            bestFor={["Couples", "Single adults who want space", "Guest rooms", "Standard bedrooms"]}
+            description="The Queen is America's most popular mattress size, accounting for 47% of all sales. It offers the perfect balance of sleeping space and room compatibility."
+            faqs={faqs}
+            relatedSizes={relatedSizes}
+          />
 
           {/* Bed Visual */}
           <div className="flex justify-center mb-12">
