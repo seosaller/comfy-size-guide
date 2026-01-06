@@ -1,10 +1,12 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import BedVisual from "@/components/BedVisual";
+import AIOverview from "@/components/AIOverview";
 import { getMattressSizeById } from "@/data/mattressSizes";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Ruler, Users, Home, Check } from "lucide-react";
+import { Helmet } from "react-helmet-async";
 
 const TwinSizePage = () => {
   const size = getMattressSizeById("twin")!;
@@ -34,8 +36,42 @@ const TwinSizePage = () => {
     ],
   };
 
+  const faqs = [
+    {
+      question: "What are the exact dimensions of a Twin size bed?",
+      answer: "A Twin size bed measures 38 inches wide by 75 inches long (97 cm × 191 cm). This provides 2,850 square inches of sleeping surface, or approximately 19.8 square feet—the smallest standard mattress size.",
+    },
+    {
+      question: "Is a Twin bed big enough for an adult?",
+      answer: "A Twin bed (38\" wide) can work for smaller adults, but most adults find it too narrow for comfortable sleep. Adults over 5'5\" or those who move during sleep typically prefer Twin XL (38\" × 80\") or Full (54\" × 75\") for more room.",
+    },
+    {
+      question: "What's the difference between Twin and Twin XL?",
+      answer: "Twin and Twin XL have the same width (38 inches), but Twin XL is 5 inches longer (80\" vs 75\"). Twin XL is better for taller teens and is the standard size for college dorm rooms.",
+    },
+    {
+      question: "What size room do I need for a Twin bed?",
+      answer: "A Twin bed requires a minimum room size of 7 feet × 10 feet (70 square feet). This compact size makes Twin beds ideal for small bedrooms, kids' rooms, and shared spaces.",
+    },
+    {
+      question: "Can two Twin beds make a King?",
+      answer: "Two standard Twin beds (38\" × 75\" each = 76\" × 75\") are 5 inches shorter than a King (76\" × 80\"). To equal a King, you need two Twin XL mattresses (38\" × 80\" each = 76\" × 80\").",
+    },
+  ];
+
+  const relatedSizes = [
+    { name: "Twin XL", width: 38, length: 80, description: "5 inches longer" },
+    { name: "Full/Double", width: 54, length: 75, description: "16 inches wider" },
+    { name: "Queen", width: 60, length: 80, description: "most popular for adults" },
+  ];
+
   return (
     <div className="min-h-screen bg-background">
+      <Helmet>
+        <title>Twin Size Bed Dimensions: 38" × 75" | Complete Guide 2024</title>
+        <meta name="description" content="Twin size bed measures 38 inches wide by 75 inches long (97 × 191 cm). Learn about Twin bed dimensions, who it's best for, and how it compares to Twin XL and other sizes." />
+        <link rel="canonical" href="https://mattresssizeguide.com/twin-size-bed-dimensions" />
+      </Helmet>
       <Header />
 
       <main className="py-12 md:py-20">
@@ -58,6 +94,22 @@ const TwinSizePage = () => {
               The Twin size mattress is the smallest standard mattress, perfect for children, teens, and compact spaces.
             </p>
           </div>
+
+          {/* AI Overview Section */}
+          <AIOverview
+            sizeName="Twin"
+            widthInches={38}
+            lengthInches={75}
+            widthCm={97}
+            lengthCm={191}
+            surfaceAreaSqIn={2850}
+            surfaceAreaSqFt={19.8}
+            minRoomSize="7' × 10' (70 sq ft)"
+            bestFor={["Children", "Teens", "Bunk beds", "Daybeds", "Small rooms"]}
+            description="The Twin is the smallest standard mattress size, perfect for children, teens, and compact spaces like bunk beds and daybeds."
+            faqs={faqs}
+            relatedSizes={relatedSizes}
+          />
 
           {/* Bed Visual */}
           <div className="flex justify-center mb-12">

@@ -1,10 +1,12 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import BedVisual from "@/components/BedVisual";
+import AIOverview from "@/components/AIOverview";
 import { mattressSizes, getMattressSizeById } from "@/data/mattressSizes";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Ruler, Users, Home, Check } from "lucide-react";
+import { Helmet } from "react-helmet-async";
 
 const KingSizePage = () => {
   const size = getMattressSizeById("king")!;
@@ -34,8 +36,42 @@ const KingSizePage = () => {
     ],
   };
 
+  const faqs = [
+    {
+      question: "What are the exact dimensions of a King size bed?",
+      answer: "A standard King size bed (also called Eastern King) measures 76 inches wide by 80 inches long (193 cm × 203 cm). This provides 6,080 square inches of sleeping surface, equivalent to approximately 42.2 square feet.",
+    },
+    {
+      question: "What is the difference between King and California King?",
+      answer: "A King bed is 76\" × 80\" (wider but shorter), while a California King is 72\" × 84\" (narrower but longer). King beds offer 4 more inches of width, making them better for couples who want maximum side-by-side space. California King is better for taller individuals who need extra legroom.",
+    },
+    {
+      question: "What size room do I need for a King bed?",
+      answer: "A King size bed requires a minimum room size of 12 feet × 12 feet (144 square feet) to allow comfortable movement around the bed. Ideally, you should have 2-3 feet of clearance on each side of the bed.",
+    },
+    {
+      question: "Is a King bed equal to two Twin beds?",
+      answer: "A King bed is equivalent to two Twin XL mattresses placed side by side. Two standard Twin mattresses would be 76\" × 75\", which is 5 inches shorter than a King (76\" × 80\"). This is why adjustable King beds often use two Twin XL mattresses.",
+    },
+    {
+      question: "How much does a King size mattress weigh?",
+      answer: "King size mattresses typically weigh between 100-150 pounds depending on the type. Memory foam Kings tend to be heavier (130-150 lbs), while innerspring models are lighter (100-130 lbs). Consider this weight when planning delivery and setup.",
+    },
+  ];
+
+  const relatedSizes = [
+    { name: "California King", width: 72, length: 84, description: "narrower, longer" },
+    { name: "Queen", width: 60, length: 80, description: "most popular size" },
+    { name: "Split King", width: 76, length: 80, description: "two Twin XLs for adjustable bases" },
+  ];
+
   return (
     <div className="min-h-screen bg-background">
+      <Helmet>
+        <title>King Size Bed Dimensions: 76" × 80" | Complete Guide 2024</title>
+        <meta name="description" content="King size bed measures 76 inches wide by 80 inches long (193 × 203 cm). Learn about King bed dimensions, room size requirements, pros and cons, and how it compares to California King." />
+        <link rel="canonical" href="https://mattresssizeguide.com/king-size-bed-dimensions" />
+      </Helmet>
       <Header />
 
       <main className="py-12 md:py-20">
@@ -58,6 +94,22 @@ const KingSizePage = () => {
               The King size mattress is the widest standard mattress size, offering maximum sleeping space for couples and families.
             </p>
           </div>
+
+          {/* AI Overview Section */}
+          <AIOverview
+            sizeName="King"
+            widthInches={76}
+            lengthInches={80}
+            widthCm={193}
+            lengthCm={203}
+            surfaceAreaSqIn={6080}
+            surfaceAreaSqFt={42.2}
+            minRoomSize="12' × 12' (144 sq ft)"
+            bestFor={["Couples", "Co-sleeping families", "Pet owners", "Those who need maximum space"]}
+            description="King beds are the widest standard size, providing luxurious room for couples or families, but require spacious bedrooms of at least 12×12 feet."
+            faqs={faqs}
+            relatedSizes={relatedSizes}
+          />
 
           {/* Bed Visual */}
           <div className="flex justify-center mb-12">

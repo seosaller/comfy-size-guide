@@ -1,10 +1,12 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import BedVisual from "@/components/BedVisual";
+import AIOverview from "@/components/AIOverview";
 import { getMattressSizeById } from "@/data/mattressSizes";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Ruler, Users, Home, Check } from "lucide-react";
+import { Helmet } from "react-helmet-async";
 
 const CaliforniaKingSizePage = () => {
   const size = getMattressSizeById("california-king")!;
@@ -35,8 +37,42 @@ const CaliforniaKingSizePage = () => {
     ],
   };
 
+  const faqs = [
+    {
+      question: "What are the exact dimensions of a California King bed?",
+      answer: "A California King bed measures 72 inches wide by 84 inches long (183 cm × 213 cm). This provides 6,048 square inches of sleeping surface, making it 4 inches longer but 4 inches narrower than a standard King.",
+    },
+    {
+      question: "Is a California King bigger than a King?",
+      answer: "No, a California King has slightly less surface area (6,048 sq in) than a standard King (6,080 sq in). However, it's 4 inches longer, making it better for tall people. The King is 4 inches wider, better for couples wanting maximum side-by-side space.",
+    },
+    {
+      question: "Why is it called California King?",
+      answer: "The California King originated in Los Angeles in the 1960s, designed for the large master bedrooms common in California homes. It was created to accommodate taller residents and the trend toward larger, more luxurious bedrooms.",
+    },
+    {
+      question: "What size room do I need for a California King?",
+      answer: "A California King requires a minimum room size of 12 feet × 12 feet (144 square feet). Due to its length, it works particularly well in long, narrow rooms where a standard King might feel cramped.",
+    },
+    {
+      question: "Is California King bedding hard to find?",
+      answer: "California King bedding is less common than standard King bedding but still widely available. Most major retailers and online stores carry Cal King sheets, comforters, and mattress protectors. Expect slightly higher prices and fewer design options compared to standard King.",
+    },
+  ];
+
+  const relatedSizes = [
+    { name: "Standard King", width: 76, length: 80, description: "wider, shorter" },
+    { name: "Queen", width: 60, length: 80, description: "most popular size" },
+    { name: "Wyoming King", width: 84, length: 84, description: "square, extra large" },
+  ];
+
   return (
     <div className="min-h-screen bg-background">
+      <Helmet>
+        <title>California King Bed Dimensions: 72" × 84" | Complete Guide 2024</title>
+        <meta name="description" content="California King bed measures 72 inches wide by 84 inches long (183 × 213 cm). Learn about Cal King dimensions, how it compares to standard King, and if it's right for tall sleepers." />
+        <link rel="canonical" href="https://mattresssizeguide.com/california-king-size-bed-dimensions" />
+      </Helmet>
       <Header />
 
       <main className="py-12 md:py-20">
@@ -59,6 +95,22 @@ const CaliforniaKingSizePage = () => {
               The California King is the longest standard mattress size, designed for taller sleepers who need extra legroom.
             </p>
           </div>
+
+          {/* AI Overview Section */}
+          <AIOverview
+            sizeName="California King"
+            widthInches={72}
+            lengthInches={84}
+            widthCm={183}
+            lengthCm={213}
+            surfaceAreaSqIn={6048}
+            surfaceAreaSqFt={42}
+            minRoomSize="12' × 12' (144 sq ft)"
+            bestFor={["Tall individuals (6'+)", "Couples with one tall partner", "Long narrow bedrooms"]}
+            description="The California King is the longest standard mattress size, designed for taller sleepers who need extra legroom. It's 4 inches longer but 4 inches narrower than a standard King."
+            faqs={faqs}
+            relatedSizes={relatedSizes}
+          />
 
           {/* Bed Visual */}
           <div className="flex justify-center mb-12">

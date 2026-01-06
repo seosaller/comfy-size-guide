@@ -1,10 +1,12 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import BedVisual from "@/components/BedVisual";
+import AIOverview from "@/components/AIOverview";
 import { getMattressSizeById } from "@/data/mattressSizes";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Ruler, Users, Home, Check } from "lucide-react";
+import { Helmet } from "react-helmet-async";
 
 const FullSizePage = () => {
   const size = getMattressSizeById("full")!;
@@ -35,8 +37,42 @@ const FullSizePage = () => {
     ],
   };
 
+  const faqs = [
+    {
+      question: "What are the exact dimensions of a Full size bed?",
+      answer: "A Full size bed (also called Double) measures 54 inches wide by 75 inches long (137 cm × 191 cm). This provides 4,050 square inches of sleeping surface, or approximately 28.1 square feet.",
+    },
+    {
+      question: "Is Full the same as Double?",
+      answer: "Yes, Full and Double refer to the same mattress size (54\" × 75\"). 'Double' is the older, traditional term from when it was the standard bed for couples. 'Full' is the modern industry term.",
+    },
+    {
+      question: "Is a Full bed big enough for two adults?",
+      answer: "A Full provides only 27 inches of width per person, which is less than a standard Twin (38 inches). Most couples find Full beds too cramped for comfortable sleep. A Queen (30 inches per person) or King (38 inches per person) is recommended for couples.",
+    },
+    {
+      question: "What size room do I need for a Full bed?",
+      answer: "A Full bed requires a minimum room size of 10 feet × 10 feet (100 square feet). However, it can fit comfortably in rooms as small as 9 × 10 feet if you need minimal furniture around the bed.",
+    },
+    {
+      question: "Full vs Queen: Which should I choose?",
+      answer: "Choose Full if you're a single adult in a smaller bedroom and want to save money. Choose Queen if you share the bed, are taller than 6', or want more sleeping space. The Queen is 6\" wider and 5\" longer.",
+    },
+  ];
+
+  const relatedSizes = [
+    { name: "Queen", width: 60, length: 80, description: "6 inches wider, 5 inches longer" },
+    { name: "Twin XL", width: 38, length: 80, description: "narrower but same length as Queen" },
+    { name: "Twin", width: 38, length: 75, description: "same length, much narrower" },
+  ];
+
   return (
     <div className="min-h-screen bg-background">
+      <Helmet>
+        <title>Full/Double Size Bed Dimensions: 54" × 75" | Complete Guide 2024</title>
+        <meta name="description" content="Full size bed (also called Double) measures 54 inches wide by 75 inches long (137 × 191 cm). Learn about Full bed dimensions, who it's best for, and how it compares to Queen." />
+        <link rel="canonical" href="https://mattresssizeguide.com/full-size-bed-dimensions" />
+      </Helmet>
       <Header />
 
       <main className="py-12 md:py-20">
@@ -59,6 +95,22 @@ const FullSizePage = () => {
               The Full size (also called Double) mattress is ideal for single sleepers who want more room to stretch, or for smaller bedrooms.
             </p>
           </div>
+
+          {/* AI Overview Section */}
+          <AIOverview
+            sizeName="Full/Double"
+            widthInches={54}
+            lengthInches={75}
+            widthCm={137}
+            lengthCm={191}
+            surfaceAreaSqIn={4050}
+            surfaceAreaSqFt={28.1}
+            minRoomSize="10' × 10' (100 sq ft)"
+            bestFor={["Single adults", "Teens upgrading from Twin", "Guest rooms", "Smaller bedrooms"]}
+            description="The Full (also called Double) is ideal for single sleepers who want more room than a Twin, or for smaller bedrooms where a Queen won't fit."
+            faqs={faqs}
+            relatedSizes={relatedSizes}
+          />
 
           {/* Bed Visual */}
           <div className="flex justify-center mb-12">
