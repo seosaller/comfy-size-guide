@@ -1,5 +1,6 @@
 import { mattressSizes } from "@/data/mattressSizes";
-import { useState } from "react";
+import { useState, useRef, useCallback } from "react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 
 interface OverlayVisualProps {
   selectedSize?: string;
@@ -13,6 +14,55 @@ const OverlayVisual = ({
   interactive = true,
 }: OverlayVisualProps) => {
   const [hoveredSize, setHoveredSize] = useState<string | null>(null);
+  const touchStartX = useRef<number | null>(null);
+  const touchEndX = useRef<number | null>(null);
+
+  // Get current index for swipe navigation
+  const currentIndex = mattressSizes.findIndex((s) => s.id === selectedSize);
+
+  const handleSwipe = useCallback(() => {
+    if (!touchStartX.current || !touchEndX.current) return;
+    
+    const diff = touchStartX.current - touchEndX.current;
+    const threshold = 50; // minimum swipe distance
+
+    if (Math.abs(diff) < threshold) return;
+
+    if (diff > 0 && currentIndex < mattressSizes.length - 1) {
+      // Swipe left - next size
+      onSelectSize?.(mattressSizes[currentIndex + 1].id);
+    } else if (diff < 0 && currentIndex > 0) {
+      // Swipe right - previous size
+      onSelectSize?.(mattressSizes[currentIndex - 1].id);
+    }
+
+    touchStartX.current = null;
+    touchEndX.current = null;
+  }, [currentIndex, onSelectSize]);
+
+  const handleTouchStart = (e: React.TouchEvent) => {
+    touchStartX.current = e.touches[0].clientX;
+  };
+
+  const handleTouchMove = (e: React.TouchEvent) => {
+    touchEndX.current = e.touches[0].clientX;
+  };
+
+  const handleTouchEnd = () => {
+    handleSwipe();
+  };
+
+  const goToPrev = () => {
+    if (currentIndex > 0) {
+      onSelectSize?.(mattressSizes[currentIndex - 1].id);
+    }
+  };
+
+  const goToNext = () => {
+    if (currentIndex < mattressSizes.length - 1) {
+      onSelectSize?.(mattressSizes[currentIndex + 1].id);
+    }
+  };
 
   // Responsive scale - smaller for mobile to fit screen
   const mobileScale = 3.2;
@@ -31,10 +81,38 @@ const OverlayVisual = ({
   return (
     <div className="w-full overflow-hidden">
       {/* Visual overlay - responsive sizing */}
-      <div className="relative w-full">
+      <div 
+        className="relative w-full"
+        onTouchStart={handleTouchStart}
+        onTouchMove={handleTouchMove}
+        onTouchEnd={handleTouchEnd}
+      >
+        {/* Mobile swipe navigation buttons */}
+        <div className="flex items-center justify-between px-2 mb-2 lg:hidden">
+          <button
+            onClick={goToPrev}
+            disabled={currentIndex <= 0}
+            className="p-2 rounded-full bg-muted/50 text-foreground disabled:opacity-30 disabled:cursor-not-allowed transition-all active:scale-95"
+            aria-label="Previous size"
+          >
+            <ChevronLeft className="w-5 h-5" />
+          </button>
+          <span className="text-sm font-medium text-foreground">
+            Swipe or tap arrows to compare
+          </span>
+          <button
+            onClick={goToNext}
+            disabled={currentIndex >= mattressSizes.length - 1}
+            className="p-2 rounded-full bg-muted/50 text-foreground disabled:opacity-30 disabled:cursor-not-allowed transition-all active:scale-95"
+            aria-label="Next size"
+          >
+            <ChevronRight className="w-5 h-5" />
+          </button>
+        </div>
+
         {/* Mobile version - fits screen width */}
         <div
-          className="relative mx-auto lg:hidden"
+          className="relative mx-auto lg:hidden touch-pan-y"
           style={{
             width: "100%",
             maxWidth: maxWidth * mobileScale + 20,
