@@ -5,6 +5,7 @@ import OverlayVisual from "@/components/OverlayVisual";
 import SizeCard from "@/components/SizeCard";
 import UnitToggle from "@/components/UnitToggle";
 import RoomSizeRecommendation from "@/components/RoomSizeRecommendation";
+import RoomLayoutPreview from "@/components/RoomLayoutPreview";
 import { mattressSizes } from "@/data/mattressSizes";
 import { useUnitToggle } from "@/hooks/useUnitToggle";
 import { useState } from "react";
@@ -114,6 +115,9 @@ const Index = () => {
 
                 {/* Room Size Recommendations */}
                 <RoomSizeRecommendation selectedSize={selectedSize} />
+
+                {/* Room Layout Preview */}
+                <RoomLayoutPreview />
               </div>
 
               {/* Size Cards - Right/Bottom */}
