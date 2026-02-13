@@ -12,57 +12,68 @@ const TwinSizePage = () => {
   const size = getMattressSizeById("twin")!;
   
   const features = [
-    "38 inches wide × 75 inches long",
-    "97 cm × 191 cm",
-    "2,850 square inches of sleeping space",
-    "Smallest standard mattress size",
-    "Recommended room size: 7' × 10' minimum",
+    "38 inches wide × 75 inches long (97 cm × 191 cm)",
+    "Equivalent to 2,850 square inches or ~18,387 sq cm of sleeping surface",
+    "Smallest standard mattress size available in the US market",
+    "Ideal maximum sleeper height: approximately 5'5\" (165 cm)",
+    "5 inches shorter than a Twin XL (75\" vs 80\")",
+    "Recommended minimum room size: 7' × 10' (70 sq ft or 6.5 m²)",
   ];
 
   const prosAndCons = {
     pros: [
-      "Most affordable mattress size",
-      "Fits easily in small rooms",
-      "Perfect for children and teens",
-      "Great for bunk beds and daybeds",
-      "Easy to move and transport",
+      "Most affordable standard mattress size — lowest cost for mattress, frame, sheets, and accessories",
+      "Fits in the smallest bedrooms — works in rooms as compact as 7 × 10 feet (70 sq ft)",
+      "Perfect for children ages 3-12 who have outgrown a crib or toddler bed",
+      "Ideal for bunk beds, trundle beds, daybeds, and loft bed configurations",
+      "Lightest standard mattress — easiest to move, flip, rotate, and transport between rooms",
+      "Two Twin beds in a shared room provide each child their own defined sleeping space",
     ],
     cons: [
-      "Too narrow for most adults",
-      "May be too short for taller teens",
-      "Not suitable for couples",
-      "Limited accessories compared to larger sizes",
-      "Child may outgrow it quickly",
+      "At 38 inches wide, it's too narrow for most adults to sleep comfortably long-term",
+      "75-inch length becomes restrictive for teenagers and adults over 5'5\" — feet may hang off the edge",
+      "Not suitable for couples under any circumstance — designed exclusively for single sleepers",
+      "Children in growth phases may outgrow it within a few years, requiring a replacement",
+      "Standard Twin sheets (75\") won't fit a Twin XL (80\") — check sizing carefully when purchasing",
     ],
   };
 
   const faqs = [
     {
       question: "What are the exact dimensions of a Twin size bed?",
-      answer: "A Twin size bed measures 38 inches wide by 75 inches long (97 cm × 191 cm). This provides 2,850 square inches of sleeping surface, or approximately 19.8 square feet—the smallest standard mattress size.",
+      answer: "A Twin size bed measures exactly 38 inches wide by 75 inches long, which equals 97 cm × 191 cm in metric. It provides 2,850 square inches (approximately 19.8 square feet or 1.8 square meters) of sleeping surface — the smallest standard mattress size available in the US market.",
     },
     {
-      question: "Is a Twin bed big enough for an adult?",
-      answer: "A Twin bed (38\" wide) can work for smaller adults, but most adults find it too narrow for comfortable sleep. Adults over 5'5\" or those who move during sleep typically prefer Twin XL (38\" × 80\") or Full (54\" × 75\") for more room.",
+      question: "Is a Twin bed big enough for an adult to sleep on?",
+      answer: "A Twin bed can work for smaller adults under 5'5\", but most adults find the 38-inch width restrictive and the 75-inch length too short. Adults who move during sleep, sleep on their side, or are taller than 5'5\" should consider a Twin XL (38\" × 80\") for extra length or a Full (54\" × 75\") for extra width.",
     },
     {
-      question: "What's the difference between Twin and Twin XL?",
-      answer: "Twin and Twin XL have the same width (38 inches), but Twin XL is 5 inches longer (80\" vs 75\"). Twin XL is better for taller teens and is the standard size for college dorm rooms.",
+      question: "What is the difference between a Twin and a Twin XL mattress?",
+      answer: "Both Twin and Twin XL are 38 inches wide, but Twin XL is 5 inches longer at 80 inches versus 75 inches. This extra length makes Twin XL the standard for college dorms and suitable for taller teens and adults. Twin XL also shares the same 80-inch length as Queen and King mattresses.",
     },
     {
       question: "What size room do I need for a Twin bed?",
-      answer: "A Twin bed requires a minimum room size of 7 feet × 10 feet (70 square feet). This compact size makes Twin beds ideal for small bedrooms, kids' rooms, and shared spaces.",
+      answer: "A Twin bed requires a minimum room size of just 7 feet × 10 feet (70 square feet or about 6.5 square meters) — the smallest requirement of any standard mattress. This makes it ideal for children's rooms, small guest rooms, and multi-bed configurations like bunk beds in shared bedrooms.",
     },
     {
-      question: "Can two Twin beds make a King?",
-      answer: "Two standard Twin beds (38\" × 75\" each = 76\" × 75\") are 5 inches shorter than a King (76\" × 80\"). To equal a King, you need two Twin XL mattresses (38\" × 80\" each = 76\" × 80\").",
+      question: "Can two Twin beds pushed together make a King bed?",
+      answer: "Not quite. Two standard Twin mattresses side by side measure 76\" × 75\" — the correct King width but 5 inches too short. To create a proper King size (76\" × 80\"), you need two Twin XL mattresses (38\" × 80\" each). This is why split-King adjustable beds always use Twin XL, not standard Twin.",
+    },
+    {
+      question: "What age is a Twin bed best suited for?",
+      answer: "Twin beds are best for children ages 3 through early teens (roughly ages 3-13). Most children transition from a crib or toddler bed to a Twin around age 3-5. By the time they reach their teen years and growth spurts, many will benefit from upgrading to a Twin XL (for length) or Full (for width).",
+    },
+    {
+      question: "Are Twin bed sheets the same as Twin XL sheets?",
+      answer: "No — Twin sheets are designed for 38\" × 75\" mattresses, while Twin XL sheets fit 38\" × 80\" mattresses. Twin fitted sheets will be too short for a Twin XL and won't stay tucked. Twin XL sheets will be too loose on a standard Twin with excess fabric at the foot. Always verify the label before purchasing.",
     },
   ];
 
   const relatedSizes = [
-    { name: "Twin XL", width: 38, length: 80, description: "5 inches longer" },
-    { name: "Full/Double", width: 54, length: 75, description: "16 inches wider" },
-    { name: "Queen", width: 60, length: 80, description: "most popular for adults" },
+    { name: "Twin XL", width: 38, length: 80, description: "same width, 5 inches longer" },
+    { name: "Full/Double", width: 54, length: 75, description: "16 inches wider, same length" },
+    { name: "Queen", width: 60, length: 80, description: "most popular for adults and couples" },
+    { name: "King", width: 76, length: 80, description: "widest standard, equals two Twin XLs" },
   ];
 
   return (
@@ -118,9 +129,9 @@ const TwinSizePage = () => {
             lengthCm={191}
             surfaceAreaSqIn={2850}
             surfaceAreaSqFt={19.8}
-            minRoomSize="7' × 10' (70 sq ft)"
-            bestFor={["Children", "Teens", "Bunk beds", "Daybeds", "Small rooms"]}
-            description="The Twin is the smallest standard mattress size, perfect for children, teens, and compact spaces like bunk beds and daybeds."
+            minRoomSize="7' × 10' (70 sq ft / 6.5 m²)"
+            bestFor={["Children ages 3-12 transitioning from a crib", "Bunk beds, trundle beds, and loft configurations", "Small bedrooms and shared kids' rooms", "Daybeds and guest room secondary beds", "Budget-conscious single-sleeper setups"]}
+            description={`The Twin is the smallest and most affordable standard mattress available at 38 inches wide by 75 inches long. It's designed primarily for children and young teens, fitting in rooms as compact as 7 × 10 feet. Note that the 75-inch length becomes limiting for sleepers over 5'5" — for taller individuals, the Twin XL (38" × 80") adds 5 critical inches of legroom at the same width.`}
             faqs={faqs}
             relatedSizes={relatedSizes}
           />

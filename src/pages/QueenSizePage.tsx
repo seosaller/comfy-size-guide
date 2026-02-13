@@ -12,57 +12,67 @@ const QueenSizePage = () => {
   const size = getMattressSizeById("queen")!;
   
   const features = [
-    "60 inches wide × 80 inches long",
-    "152 cm × 203 cm",
-    "4,800 square inches of sleeping space",
-    "Most popular mattress size in the US",
-    "Recommended room size: 10' × 10' minimum",
+    "60 inches wide × 80 inches long (152 cm × 203 cm)",
+    "Equivalent to 4,800 square inches or ~30,968 sq cm of sleeping surface",
+    "America's #1 selling mattress size — accounts for ~47% of all US mattress sales",
+    "Provides 30 inches of personal width per partner for couples",
+    "Shares the same 80-inch length as King and Twin XL mattresses",
+    "Recommended minimum room size: 10' × 10' (100 sq ft or 9.3 m²)",
   ];
 
   const prosAndCons = {
     pros: [
-      "Most popular size - fits most bedrooms",
-      "Perfect balance of space and room fit",
-      "30 inches per person for couples",
-      "Wide variety of bedding options",
-      "More affordable than King sizes",
-      "Easier to move than larger sizes",
+      "Most popular mattress size in North America — widest availability of sheets, frames, and accessories at competitive prices",
+      "Fits comfortably in standard 10 × 10-foot bedrooms, which most homes and apartments have",
+      "Provides a balanced 30 inches of personal width per partner — adequate for most couples",
+      "Significantly more affordable than King or California King for mattress, frame, and bedding",
+      "Easier to move through hallways and doorways compared to King-size mattresses",
+      "Universal guest room standard — accommodates both single sleepers and couples comfortably",
     ],
     cons: [
-      "May feel cramped for couples who want more space",
-      "Not ideal for co-sleeping with children",
-      "Less personal space than King (30\" vs 38\")",
-      "May be too large for small bedrooms",
+      "Only 30 inches per person for couples — restless sleepers or larger individuals may feel cramped",
+      "Not practical for families who co-sleep with children or large pets regularly",
+      "8 inches less personal width per partner compared to a King (30\" vs 38\")",
+      "At 80 inches long, may feel short for sleepers over 6'4\" who need extra legroom",
     ],
   };
 
   const faqs = [
     {
       question: "What are the exact dimensions of a Queen size bed?",
-      answer: "A Queen size bed measures 60 inches wide by 80 inches long (152 cm × 203 cm). This provides 4,800 square inches of sleeping surface, or approximately 33.3 square feet.",
+      answer: "A Queen size bed measures exactly 60 inches wide by 80 inches long, which equals 152 cm × 203 cm in metric. It provides 4,800 square inches (approximately 33.3 square feet or 3.1 square meters) of total sleeping surface — making it the most popular mattress size in the United States.",
     },
     {
-      question: "Why is Queen the most popular mattress size?",
-      answer: "Queen mattresses account for about 47% of all mattress sales in the US. They offer the perfect balance between sleeping space and room compatibility, fitting comfortably in most standard bedrooms (10×10 ft minimum) while providing adequate space for couples.",
+      question: "Why is the Queen mattress the most popular size in America?",
+      answer: "Queen mattresses account for approximately 47% of all US mattress sales because they strike the ideal balance between sleeping space and room compatibility. They fit standard 10 × 10-foot bedrooms (common in most homes), provide adequate space for couples, and cost significantly less than King or Cal King options for mattress, frame, and bedding.",
     },
     {
-      question: "Is a Queen bed big enough for two people?",
-      answer: "A Queen provides 30 inches of width per person for couples, which is comfortable for most. However, if either partner is larger, moves a lot during sleep, or if you co-sleep with pets or children, a King (38 inches per person) may be more comfortable.",
+      question: "Is a Queen bed big enough for two adults to sleep comfortably?",
+      answer: "A Queen provides 30 inches of personal width per partner, which is comfortable for most average-sized couples. However, if either partner is a restless sleeper, larger-framed, or if you co-sleep with pets or children, a King (38 inches per person) offers noticeably more breathing room. The 8-inch-per-person difference is meaningful for sleep quality.",
     },
     {
       question: "What size room do I need for a Queen bed?",
-      answer: "A Queen bed requires a minimum room size of 10 feet × 10 feet (100 square feet). This allows 2-3 feet of clearance on each side for walking and nightstands.",
+      answer: "A Queen bed requires a minimum room size of 10 feet × 10 feet (100 square feet or about 9.3 square meters). This allows roughly 24 inches of clearance on each accessible side for walking paths. An ideal setup is a 10 × 12-foot room, which leaves space for nightstands, a dresser, and comfortable movement around the bed.",
     },
     {
-      question: "Queen vs Full: What's the difference?",
-      answer: "A Queen (60\" × 80\") is 6 inches wider and 5 inches longer than a Full/Double (54\" × 75\"). This extra space makes a significant difference for couples and taller individuals.",
+      question: "Queen vs King: Which should I choose?",
+      answer: "Choose Queen if your bedroom is 10 × 10 to 11 × 11 feet, you're budget-conscious, or 30 inches of personal width per partner feels adequate. Choose King if your room is at least 12 × 12 feet, you want 38 inches per person, or you co-sleep with children or pets. The King costs 15-25% more for mattress and bedding.",
+    },
+    {
+      question: "What is the difference between a Queen and a Full/Double bed?",
+      answer: "A Queen (60\" × 80\") is 6 inches wider and 5 inches longer than a Full/Double (54\" × 75\"). This seemingly small difference is significant — the Queen provides 750 more square inches of sleeping surface and, critically, 5 extra inches of length that accommodates sleepers up to about 6'4\". The Full's 75-inch length can feel restrictive for adults over 5'10\".",
+    },
+    {
+      question: "How much does a Queen size mattress cost compared to other sizes?",
+      answer: "Queen mattresses typically cost 15-25% less than King or California King models from the same brand. Average prices range from $500-$2,000 depending on construction type (innerspring, memory foam, hybrid, or latex). Bedding and accessories are also the most competitively priced due to Queen's market dominance and production volume.",
     },
   ];
 
   const relatedSizes = [
-    { name: "King", width: 76, length: 80, description: "maximum space for couples" },
-    { name: "Full/Double", width: 54, length: 75, description: "smaller, for single adults" },
+    { name: "King", width: 76, length: 80, description: "16 inches wider, same length" },
+    { name: "Full/Double", width: 54, length: 75, description: "6 inches narrower, 5 inches shorter" },
     { name: "California King", width: 72, length: 84, description: "longer for tall sleepers" },
+    { name: "Twin XL", width: 38, length: 80, description: "same length, single-sleeper width" },
   ];
 
   return (
@@ -123,9 +133,9 @@ const QueenSizePage = () => {
             lengthCm={203}
             surfaceAreaSqIn={4800}
             surfaceAreaSqFt={33.3}
-            minRoomSize="10' × 10' (100 sq ft)"
-            bestFor={["Couples", "Single adults who want space", "Guest rooms", "Standard bedrooms"]}
-            description="The Queen is America's most popular mattress size, accounting for 47% of all sales. It offers the perfect balance of sleeping space and room compatibility."
+            minRoomSize="10' × 10' (100 sq ft / 9.3 m²)"
+            bestFor={["Couples in standard-sized bedrooms", "Single adults who want generous personal space", "Guest rooms that accommodate both singles and couples", "Budget-conscious buyers seeking value", "Apartments and homes with 10×10 ft bedrooms"]}
+            description={`The Queen is the most popular mattress size in America, accounting for approximately 47% of all US mattress sales. At 60 inches wide, it provides 30 inches of personal space per partner — adequate for most couples while fitting standard 10 × 10-foot bedrooms that are common in most homes and apartments.`}
             faqs={faqs}
             relatedSizes={relatedSizes}
           />
