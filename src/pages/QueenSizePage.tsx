@@ -70,7 +70,7 @@ const QueenSizePage = () => {
       <Helmet>
         <title>Queen Size Bed Dimensions: 60" × 80" | Most Popular Size Guide 2024</title>
         <meta name="description" content="Queen size bed measures 60 inches wide by 80 inches long (152 × 203 cm). Learn why Queen is America's most popular mattress size, room requirements, and comparison with other sizes." />
-        <link rel="canonical" href="https://mattresssizeguide.com/queen-size-bed-dimensions" />
+        
       </Helmet>
       <Header />
 

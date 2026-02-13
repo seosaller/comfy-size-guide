@@ -70,7 +70,7 @@ const TwinXLSizePage = () => {
       <Helmet>
         <title>Twin XL Size Bed Dimensions: 38" × 80" | Complete Guide 2024</title>
         <meta name="description" content="Twin XL bed measures 38 inches wide by 80 inches long (97 × 203 cm). Learn why Twin XL is the standard dorm size, how two make a King, and comparison with other sizes." />
-        <link rel="canonical" href="https://mattresssizeguide.com/twin-xl-size-bed-dimensions" />
+        
       </Helmet>
       <Header />
 

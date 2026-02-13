@@ -70,7 +70,7 @@ const TwinSizePage = () => {
       <Helmet>
         <title>Twin Size Bed Dimensions: 38" × 75" | Complete Guide 2024</title>
         <meta name="description" content="Twin size bed measures 38 inches wide by 75 inches long (97 × 191 cm). Learn about Twin bed dimensions, who it's best for, and how it compares to Twin XL and other sizes." />
-        <link rel="canonical" href="https://mattresssizeguide.com/twin-size-bed-dimensions" />
+        
       </Helmet>
       <Header />
 
