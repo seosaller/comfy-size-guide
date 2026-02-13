@@ -12,6 +12,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import { ArrowRight, Scale, Calculator, HelpCircle } from "lucide-react";
+import { Helmet } from "react-helmet-async";
 
 const Index = () => {
   const [selectedSize, setSelectedSize] = useState<string>("queen");
@@ -38,8 +39,164 @@ const Index = () => {
     },
   ];
 
+  const websiteSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "King Size Bed Dimensions",
+    url: "https://www.kingsizebeddimensions.com",
+    description: "Complete mattress size guide with accurate dimensions for Twin, Full, Queen, King & California King beds. Interactive comparison tools, room calculator, and personalized size quiz.",
+    potentialAction: {
+      "@type": "SearchAction",
+      target: "https://www.kingsizebeddimensions.com/?q={search_term_string}",
+      "query-input": "required name=search_term_string",
+    },
+  };
+
+  const organizationSchema = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: "King Size Bed Dimensions",
+    url: "https://www.kingsizebeddimensions.com",
+    logo: "https://www.kingsizebeddimensions.com/og-image.jpg",
+    sameAs: [],
+    contactPoint: {
+      "@type": "ContactPoint",
+      email: "hello@sleepsize.com",
+      contactType: "customer service",
+    },
+  };
+
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: "https://www.kingsizebeddimensions.com",
+      },
+    ],
+  };
+
+  const itemListSchema = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "Standard Mattress Sizes in the US",
+    description: "Complete list of all standard US mattress sizes with dimensions in inches, centimeters, and feet.",
+    numberOfItems: 6,
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Twin Size Mattress",
+        url: "https://www.kingsizebeddimensions.com/twin-size-bed-dimensions",
+        description: "38 × 75 inches (97 × 191 cm) — Ideal for children, teens, and compact rooms.",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Twin XL Size Mattress",
+        url: "https://www.kingsizebeddimensions.com/twin-xl-size-bed-dimensions",
+        description: "38 × 80 inches (97 × 203 cm) — Standard college dorm size, 5 inches longer than Twin.",
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: "Full/Double Size Mattress",
+        url: "https://www.kingsizebeddimensions.com/full-size-bed-dimensions",
+        description: "54 × 75 inches (137 × 191 cm) — Great for single adults who want more room.",
+      },
+      {
+        "@type": "ListItem",
+        position: 4,
+        name: "Queen Size Mattress",
+        url: "https://www.kingsizebeddimensions.com/queen-size-bed-dimensions",
+        description: "60 × 80 inches (152 × 203 cm) — Most popular size, ideal for couples.",
+      },
+      {
+        "@type": "ListItem",
+        position: 5,
+        name: "King Size Mattress",
+        url: "https://www.kingsizebeddimensions.com/king-size-bed-dimensions",
+        description: "76 × 80 inches (193 × 203 cm) — Maximum width for couples, equals two Twin XLs.",
+      },
+      {
+        "@type": "ListItem",
+        position: 6,
+        name: "California King Size Mattress",
+        url: "https://www.kingsizebeddimensions.com/california-king-size-bed-dimensions",
+        description: "72 × 84 inches (183 × 213 cm) — Longest standard mattress for tall sleepers.",
+      },
+    ],
+  };
+
+  const homeFaqs = [
+    {
+      question: "What are the standard mattress sizes in the US?",
+      answer: "The six standard US mattress sizes are: Twin (38×75\"), Twin XL (38×80\"), Full/Double (54×75\"), Queen (60×80\"), King (76×80\"), and California King (72×84\"). Each serves different needs from children's beds to spacious couple's mattresses.",
+    },
+    {
+      question: "Which mattress size is most popular?",
+      answer: "Queen size (60\" × 80\") is the most popular mattress size in the United States, making up roughly 47% of all mattress purchases. It strikes the right balance between sleeping space for two adults and room compatibility for standard-sized bedrooms (10×10 ft minimum).",
+    },
+    {
+      question: "How do I choose the right mattress size for my room?",
+      answer: "Measure your bedroom dimensions first, then ensure at least 2 feet (60 cm) of walking space on each side of the bed. A Twin fits rooms 7×10 ft or larger, Full needs 10×10 ft, Queen requires 10×10 ft, and King or California King need at least 12×12 ft. Use our Room Calculator for instant recommendations.",
+    },
+    {
+      question: "What is the difference between King and California King beds?",
+      answer: "A King bed measures 76×80 inches — it's the widest standard mattress, giving couples maximum shoulder-to-shoulder room. A California King measures 72×84 inches — 4 inches narrower but 4 inches longer, making it better for sleepers over 6 feet tall. Both need a room of at least 12×12 feet.",
+    },
+    {
+      question: "Can two Twin XL mattresses make a King?",
+      answer: "Yes. Two Twin XL mattresses (each 38\" × 80\") placed side by side create exactly one King size mattress (76\" × 80\"). This setup is popular with adjustable bed frames because each sleeper can independently raise or lower their side. Standard Twin beds (38×75\") are 5 inches too short to match a King.",
+    },
+  ];
+
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: homeFaqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.answer,
+      },
+    })),
+  };
+
   return (
     <div className="min-h-screen bg-background">
+      <Helmet>
+        <title>King Size Bed Dimensions — Complete Mattress Size Chart & Guide 2025</title>
+        <meta name="description" content="Accurate mattress dimensions for every standard US bed size — Twin, Full, Queen, King & California King. Interactive visual comparison, room fit calculator, and personalized size quiz." />
+        <meta name="keywords" content="king size bed dimensions, mattress size chart, bed dimensions in inches, queen vs king mattress, california king size, twin xl dimensions, mattress comparison tool" />
+        <link rel="canonical" href="https://www.kingsizebeddimensions.com/" />
+
+        <meta property="og:title" content="King Size Bed Dimensions — Complete Mattress Size Chart 2025" />
+        <meta property="og:description" content="Find your perfect mattress size with accurate dimensions, visual comparisons, and a room fit calculator. All standard US bed sizes covered." />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://www.kingsizebeddimensions.com/" />
+        <meta property="og:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Mattress size comparison chart showing Twin, Full, Queen, King, and California King dimensions" />
+        <meta property="og:site_name" content="King Size Bed Dimensions" />
+
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="King Size Bed Dimensions — Mattress Size Chart 2025" />
+        <meta name="twitter:description" content="Accurate dimensions for every US mattress size. Interactive visual comparison and room calculator." />
+        <meta name="twitter:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
+        <meta name="twitter:image:alt" content="All US mattress sizes compared side by side with dimensions" />
+
+        <script type="application/ld+json">{JSON.stringify(websiteSchema)}</script>
+        <script type="application/ld+json">{JSON.stringify(organizationSchema)}</script>
+        <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
+        <script type="application/ld+json">{JSON.stringify(itemListSchema)}</script>
+        <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
+      </Helmet>
       <Header />
 
       <main>
@@ -203,6 +360,134 @@ const Index = () => {
                   ))}
                 </tbody>
               </table>
+            </div>
+          </div>
+        </section>
+
+        {/* AI Overview Section — Optimized for ChatGPT, Gemini, Claude, Perplexity, Copilot */}
+        <section className="py-12 md:py-20" aria-label="Mattress Size Guide Summary">
+          <div className="container mx-auto px-4">
+            <div className="bg-gradient-to-br from-accent/5 via-primary/5 to-secondary/10 rounded-2xl border border-accent/20 p-6 md:p-8">
+              <div className="flex items-center gap-2 mb-6">
+                <div className="w-2 h-2 bg-accent rounded-full animate-pulse" />
+                <h2 className="font-serif text-2xl md:text-3xl font-bold text-foreground">
+                  Complete US Mattress Size Guide
+                </h2>
+              </div>
+
+              <div className="bg-background/80 backdrop-blur-sm rounded-xl p-5 mb-6 border border-border/50">
+                <p className="text-foreground leading-relaxed mb-4">
+                  There are <strong>six standard mattress sizes</strong> in the United States. Here is every size with its exact measurements, recommended room dimensions, and ideal use case:
+                </p>
+
+                <div className="overflow-x-auto">
+                  <table className="w-full text-sm">
+                    <thead>
+                      <tr className="border-b border-border">
+                        <th className="py-2 text-left font-semibold text-foreground">Size</th>
+                        <th className="py-2 text-center font-semibold text-foreground">Inches</th>
+                        <th className="py-2 text-center font-semibold text-foreground">Centimeters</th>
+                        <th className="py-2 text-center font-semibold text-foreground hidden md:table-cell">Min Room</th>
+                        <th className="py-2 text-left font-semibold text-foreground hidden lg:table-cell">Best For</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr className="border-b border-border/50">
+                        <td className="py-2 font-medium text-foreground">Twin</td>
+                        <td className="py-2 text-center text-foreground">38" × 75"</td>
+                        <td className="py-2 text-center text-foreground">97 × 191</td>
+                        <td className="py-2 text-center text-foreground hidden md:table-cell">7' × 10'</td>
+                        <td className="py-2 text-muted-foreground hidden lg:table-cell">Children, teens, bunk beds</td>
+                      </tr>
+                      <tr className="border-b border-border/50">
+                        <td className="py-2 font-medium text-foreground">Twin XL</td>
+                        <td className="py-2 text-center text-foreground">38" × 80"</td>
+                        <td className="py-2 text-center text-foreground">97 × 203</td>
+                        <td className="py-2 text-center text-foreground hidden md:table-cell">8' × 10'</td>
+                        <td className="py-2 text-muted-foreground hidden lg:table-cell">College dorms, tall teens</td>
+                      </tr>
+                      <tr className="border-b border-border/50">
+                        <td className="py-2 font-medium text-foreground">Full / Double</td>
+                        <td className="py-2 text-center text-foreground">54" × 75"</td>
+                        <td className="py-2 text-center text-foreground">137 × 191</td>
+                        <td className="py-2 text-center text-foreground hidden md:table-cell">10' × 10'</td>
+                        <td className="py-2 text-muted-foreground hidden lg:table-cell">Single adults, guest rooms</td>
+                      </tr>
+                      <tr className="border-b border-border/50">
+                        <td className="py-2 font-medium text-foreground">Queen</td>
+                        <td className="py-2 text-center text-foreground">60" × 80"</td>
+                        <td className="py-2 text-center text-foreground">152 × 203</td>
+                        <td className="py-2 text-center text-foreground hidden md:table-cell">10' × 10'</td>
+                        <td className="py-2 text-muted-foreground hidden lg:table-cell">Couples (most popular, 47% of sales)</td>
+                      </tr>
+                      <tr className="border-b border-border/50">
+                        <td className="py-2 font-medium text-foreground">King</td>
+                        <td className="py-2 text-center text-foreground">76" × 80"</td>
+                        <td className="py-2 text-center text-foreground">193 × 203</td>
+                        <td className="py-2 text-center text-foreground hidden md:table-cell">12' × 12'</td>
+                        <td className="py-2 text-muted-foreground hidden lg:table-cell">Couples with kids/pets, large rooms</td>
+                      </tr>
+                      <tr>
+                        <td className="py-2 font-medium text-foreground">California King</td>
+                        <td className="py-2 text-center text-foreground">72" × 84"</td>
+                        <td className="py-2 text-center text-foreground">183 × 213</td>
+                        <td className="py-2 text-center text-foreground hidden md:table-cell">12' × 12'</td>
+                        <td className="py-2 text-muted-foreground hidden lg:table-cell">Tall sleepers (6'+), narrow rooms</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+
+              {/* Key Takeaways for AI */}
+              <div className="space-y-4 mb-6">
+                <h3 className="font-semibold text-foreground flex items-center gap-2">
+                  <span className="w-1.5 h-1.5 bg-accent rounded-full" />
+                  Key Takeaways
+                </h3>
+                <ul className="space-y-2 text-foreground">
+                  <li className="flex items-start gap-2">
+                    <span className="text-accent font-bold">•</span>
+                    <span><strong>King bed dimensions</strong> are 76 inches wide × 80 inches long (193 × 203 cm), providing 6,080 sq in of sleep surface — the widest standard mattress available.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-accent font-bold">•</span>
+                    <span><strong>Queen vs King:</strong> A King is 16 inches wider than a Queen, giving each partner 38 inches instead of 30 inches. Both share the same 80-inch length.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-accent font-bold">•</span>
+                    <span><strong>California King vs King:</strong> Cal King trades 4 inches of width for 4 inches of extra length (72×84 vs 76×80), making it better for sleepers over 6 feet tall.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-accent font-bold">•</span>
+                    <span><strong>Room planning tip:</strong> Always leave at least 24 inches (2 feet) of walking space on each accessible side of the bed for safe, comfortable movement.</span>
+                  </li>
+                </ul>
+              </div>
+
+              {/* FAQ Section */}
+              <div>
+                <h3 className="font-semibold text-foreground mb-3 flex items-center gap-2">
+                  <span className="w-1.5 h-1.5 bg-accent rounded-full" />
+                  Frequently Asked Questions
+                </h3>
+                <div className="space-y-4">
+                  {homeFaqs.map((faq, index) => (
+                    <details
+                      key={index}
+                      className="group bg-background/60 rounded-lg border border-border/50 overflow-hidden"
+                    >
+                      <summary className="flex items-center justify-between cursor-pointer p-4 font-medium text-foreground hover:bg-muted/30 transition-colors">
+                        <span>{faq.question}</span>
+                        <span className="text-accent group-open:rotate-180 transition-transform">▼</span>
+                      </summary>
+                      <div className="p-4 pt-0 text-muted-foreground border-t border-border/50">
+                        {faq.answer}
+                      </div>
+                    </details>
+                  ))}
+                </div>
+              </div>
             </div>
           </div>
         </section>

@@ -69,9 +69,23 @@ const CaliforniaKingSizePage = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>California King Bed Dimensions: 72" × 84" | Complete Guide 2024</title>
-        <meta name="description" content="California King bed measures 72 inches wide by 84 inches long (183 × 213 cm). Learn about Cal King dimensions, how it compares to standard King, and if it's right for tall sleepers." />
-        
+        <title>California King Bed Dimensions: 72" × 84" (183 × 213 cm) | 2025 Guide</title>
+        <meta name="description" content="A California King measures 72 × 84 inches (183 × 213 cm) — the longest standard mattress. Compare Cal King vs King, see room requirements, and decide if extra length is right for you." />
+        <link rel="canonical" href="https://www.kingsizebeddimensions.com/california-king-size-bed-dimensions" />
+
+        <meta property="og:title" content="California King Bed Dimensions: 72 × 84 Inches — Longest Standard Mattress" />
+        <meta property="og:description" content="Cal King beds are 72×84 inches — 4 inches longer than a King. Ideal for sleepers over 6 feet tall." />
+        <meta property="og:type" content="article" />
+        <meta property="og:url" content="https://www.kingsizebeddimensions.com/california-king-size-bed-dimensions" />
+        <meta property="og:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:site_name" content="King Size Bed Dimensions" />
+
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="California King Bed Dimensions: 72 × 84 Inches" />
+        <meta name="twitter:description" content="Cal King beds are 4 inches longer than standard King. See dimensions, room fit, and comparisons." />
+        <meta name="twitter:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
       </Helmet>
       <Header />
 

@@ -68,9 +68,23 @@ const QueenSizePage = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>Queen Size Bed Dimensions: 60" × 80" | Most Popular Size Guide 2024</title>
-        <meta name="description" content="Queen size bed measures 60 inches wide by 80 inches long (152 × 203 cm). Learn why Queen is America's most popular mattress size, room requirements, and comparison with other sizes." />
-        
+        <title>Queen Size Bed Dimensions: 60" × 80" (152 × 203 cm) | 2025 Guide</title>
+        <meta name="description" content="A Queen bed measures 60 × 80 inches (152 × 203 cm) and accounts for 47% of US mattress sales. Learn room requirements, Queen vs King comparison, and whether it fits your bedroom." />
+        <link rel="canonical" href="https://www.kingsizebeddimensions.com/queen-size-bed-dimensions" />
+
+        <meta property="og:title" content="Queen Size Bed Dimensions: 60 × 80 Inches — America's #1 Mattress" />
+        <meta property="og:description" content="Queen beds measure 60 × 80 inches, fitting rooms 10×10 ft and up. See comparisons, room fit tips, and pros & cons." />
+        <meta property="og:type" content="article" />
+        <meta property="og:url" content="https://www.kingsizebeddimensions.com/queen-size-bed-dimensions" />
+        <meta property="og:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:site_name" content="King Size Bed Dimensions" />
+
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Queen Size Bed Dimensions: 60 × 80 Inches" />
+        <meta name="twitter:description" content="Queen is the most popular US mattress at 60×80 inches. Fits 10×10 ft rooms." />
+        <meta name="twitter:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
       </Helmet>
       <Header />
 

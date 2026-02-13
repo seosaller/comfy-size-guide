@@ -4,6 +4,7 @@ import { mattressSizes } from "@/data/mattressSizes";
 import { useState } from "react";
 import { Eye, EyeOff } from "lucide-react";
 import MattressVisual from "@/components/MattressVisual";
+import { Helmet } from "react-helmet-async";
 
 const ComparePage = () => {
   const [selectedSizes, setSelectedSizes] = useState<string[]>(["twin", "queen", "king"]);
@@ -19,6 +20,21 @@ const ComparePage = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <Helmet>
+        <title>Compare Mattress Sizes Side by Side — Visual Size Chart 2025</title>
+        <meta name="description" content="Overlay Twin, Full, Queen, King & California King mattresses to compare dimensions visually. Side-by-side table with width, length, and surface area for every standard US bed size." />
+        <link rel="canonical" href="https://www.kingsizebeddimensions.com/compare" />
+        <meta property="og:title" content="Compare All Mattress Sizes — Visual Overlay Tool" />
+        <meta property="og:description" content="See every US mattress size overlaid to scale. Compare Twin through California King dimensions instantly." />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://www.kingsizebeddimensions.com/compare" />
+        <meta property="og:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
+        <meta property="og:site_name" content="King Size Bed Dimensions" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Compare Mattress Sizes — Visual Overlay" />
+        <meta name="twitter:description" content="Overlay all US mattress sizes to compare dimensions visually." />
+        <meta name="twitter:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
+      </Helmet>
       <Header />
 
       <main className="py-12 md:py-20">

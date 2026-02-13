@@ -4,6 +4,7 @@ import { mattressSizes } from "@/data/mattressSizes";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Check, X, AlertTriangle } from "lucide-react";
+import { Helmet } from "react-helmet-async";
 
 const CalculatorPage = () => {
   const [roomWidth, setRoomWidth] = useState<string>("12");
@@ -41,6 +42,21 @@ const CalculatorPage = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <Helmet>
+        <title>Room Size Calculator — Will Your Mattress Fit? | 2025</title>
+        <meta name="description" content="Enter your bedroom dimensions to instantly see which mattress sizes fit with proper walking clearance. Supports feet and meters for Twin through California King beds." />
+        <link rel="canonical" href="https://www.kingsizebeddimensions.com/calculator" />
+        <meta property="og:title" content="Bedroom Size Calculator — Check Mattress Fit Instantly" />
+        <meta property="og:description" content="Enter room dimensions and see which mattress sizes fit with comfortable clearance." />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://www.kingsizebeddimensions.com/calculator" />
+        <meta property="og:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
+        <meta property="og:site_name" content="King Size Bed Dimensions" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Room Size Calculator — Will Your Mattress Fit?" />
+        <meta name="twitter:description" content="Enter your room dimensions to find out which mattress sizes fit comfortably." />
+        <meta name="twitter:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
+      </Helmet>
       <Header />
 
       <main className="py-12 md:py-20">

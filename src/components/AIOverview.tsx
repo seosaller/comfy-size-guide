@@ -88,19 +88,19 @@ const AIOverview = ({
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://mattresssizeguide.com",
+        item: "https://www.kingsizebeddimensions.com",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Bed Sizes",
-        item: "https://mattresssizeguide.com/compare",
+        item: "https://www.kingsizebeddimensions.com/compare",
       },
       {
         "@type": "ListItem",
         position: 3,
         name: `${sizeName} Size`,
-        item: `https://mattresssizeguide.com/sizes/${sizeName.toLowerCase().replace(" ", "-")}`,
+        item: `https://www.kingsizebeddimensions.com/${sizeName.toLowerCase().replace(/\s+/g, "-").replace("/", "")}-size-bed-dimensions`,
       },
     ],
   };

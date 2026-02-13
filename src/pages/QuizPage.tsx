@@ -4,6 +4,7 @@ import { mattressSizes } from "@/data/mattressSizes";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, ArrowLeft, Check, Moon } from "lucide-react";
+import { Helmet } from "react-helmet-async";
 
 interface Question {
   id: string;
@@ -150,6 +151,21 @@ const QuizPage = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <Helmet>
+        <title>Mattress Size Quiz — Find Your Perfect Bed in 60 Seconds | 2025</title>
+        <meta name="description" content="Answer four quick questions about sleepers, height, room size, and budget to receive personalized mattress size recommendations. Free and instant results." />
+        <link rel="canonical" href="https://www.kingsizebeddimensions.com/quiz" />
+        <meta property="og:title" content="Mattress Size Quiz — Personalized Recommendations" />
+        <meta property="og:description" content="Answer 4 quick questions and get a personalized mattress size recommendation in under a minute." />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://www.kingsizebeddimensions.com/quiz" />
+        <meta property="og:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
+        <meta property="og:site_name" content="King Size Bed Dimensions" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Mattress Size Quiz — Find Your Perfect Bed" />
+        <meta name="twitter:description" content="4 quick questions to find your ideal mattress size. Free instant results." />
+        <meta name="twitter:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
+      </Helmet>
       <Header />
 
       <main className="py-12 md:py-20">

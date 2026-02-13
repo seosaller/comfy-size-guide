@@ -3,6 +3,7 @@ import Footer from "@/components/Footer";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, MousePointer, Scale, Calculator, HelpCircle, BookOpen } from "lucide-react";
+import { Helmet } from "react-helmet-async";
 
 const HowToUsePage = () => {
   const steps = [
@@ -54,6 +55,17 @@ const HowToUsePage = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <Helmet>
+        <title>How to Use Our Mattress Size Tools — Step-by-Step Guide</title>
+        <meta name="description" content="Learn how to use our interactive mattress size chart, visual comparison, room calculator, and personalized quiz to find the perfect bed for your bedroom." />
+        <link rel="canonical" href="https://www.kingsizebeddimensions.com/how-to-use" />
+        <meta property="og:title" content="How to Use Our Mattress Size Tools" />
+        <meta property="og:description" content="Step-by-step guide to our size chart, comparison tool, room calculator, and quiz." />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://www.kingsizebeddimensions.com/how-to-use" />
+        <meta property="og:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
+        <meta property="og:site_name" content="King Size Bed Dimensions" />
+      </Helmet>
       <Header />
 
       <main className="py-12 md:py-20">

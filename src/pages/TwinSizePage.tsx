@@ -68,9 +68,23 @@ const TwinSizePage = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>Twin Size Bed Dimensions: 38" × 75" | Complete Guide 2024</title>
-        <meta name="description" content="Twin size bed measures 38 inches wide by 75 inches long (97 × 191 cm). Learn about Twin bed dimensions, who it's best for, and how it compares to Twin XL and other sizes." />
-        
+        <title>Twin Bed Dimensions: 38" × 75" (97 × 191 cm) | 2025 Guide</title>
+        <meta name="description" content="A Twin bed measures 38 × 75 inches (97 × 191 cm) — the smallest standard mattress. See who it suits, Twin vs Twin XL differences, room requirements, and budget benefits." />
+        <link rel="canonical" href="https://www.kingsizebeddimensions.com/twin-size-bed-dimensions" />
+
+        <meta property="og:title" content="Twin Bed Dimensions: 38 × 75 Inches — Compact & Affordable" />
+        <meta property="og:description" content="Twin beds measure 38×75 inches. Perfect for children, teens, bunk beds, and small rooms." />
+        <meta property="og:type" content="article" />
+        <meta property="og:url" content="https://www.kingsizebeddimensions.com/twin-size-bed-dimensions" />
+        <meta property="og:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:site_name" content="King Size Bed Dimensions" />
+
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Twin Bed Dimensions: 38 × 75 Inches" />
+        <meta name="twitter:description" content="Twin beds are 38×75 inches — the most affordable standard size for kids and teens." />
+        <meta name="twitter:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
       </Helmet>
       <Header />
 
@@ -139,7 +153,6 @@ const TwinSizePage = () => {
 
           {/* Detailed Info */}
           <div className="grid lg:grid-cols-2 gap-8 mb-12">
-            {/* Features */}
             <div className="bg-card rounded-xl border border-border p-8">
               <h2 className="font-serif text-2xl font-bold text-foreground mb-6">
                 Twin Size Specifications
@@ -154,7 +167,6 @@ const TwinSizePage = () => {
               </ul>
             </div>
 
-            {/* Dimensions in Different Units */}
             <div className="bg-card rounded-xl border border-border p-8">
               <h2 className="font-serif text-2xl font-bold text-foreground mb-6">
                 Dimensions in All Units
