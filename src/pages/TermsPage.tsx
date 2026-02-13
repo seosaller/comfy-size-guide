@@ -8,7 +8,7 @@ const TermsPage = () => {
       <Helmet>
         <title>Terms of Service — King Size Bed Dimensions</title>
         <meta name="description" content="Terms of service for King Size Bed Dimensions website." />
-        <meta name="robots" content="noindex, follow" />
+        <meta name="robots" content="index, follow" />
       </Helmet>
       <Header />
 
