@@ -237,6 +237,32 @@ const FullSizePage = () => {
             </div>
           </div>
 
+          {/* Internal Linking Section */}
+          <div className="bg-card rounded-xl border border-border p-8 mb-12">
+            <h2 className="font-serif text-2xl font-bold text-foreground mb-6">
+              Full/Double vs Other Mattress Sizes
+            </h2>
+            <div className="prose prose-neutral max-w-none text-foreground leading-relaxed space-y-4">
+              <p>
+                The <Link to="/full-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">Full size bed</Link> at 54" × 75" 
+                is a solid middle ground for single adults who find a Twin too narrow but don't need a Queen. If you're sharing the bed or taller than 5'10", 
+                stepping up to a <Link to="/queen-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">Queen mattress</Link> (60" × 80") 
+                adds 6 inches of width and 5 inches of length — a meaningful upgrade for comfort.
+              </p>
+              <p>
+                For maximum couple space, a <Link to="/king-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">King bed</Link> (76" × 80") 
+                or <Link to="/california-king-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">California King</Link> (72" × 84") 
+                delivers nearly double the personal width. On the other hand, if you're furnishing a child's room, a{" "}
+                <Link to="/twin-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">Twin bed</Link> (38" × 75") 
+                or <Link to="/twin-xl-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">Twin XL</Link> (38" × 80") saves space and money.
+              </p>
+              <p>
+                Not sure which size fits your room? Try our <Link to="/calculator" className="text-accent underline underline-offset-2 hover:text-accent/80">room size calculator</Link> or{" "}
+                <Link to="/compare" className="text-accent underline underline-offset-2 hover:text-accent/80">compare all bed sizes</Link> to find the best match.
+              </p>
+            </div>
+          </div>
+
           {/* CTA */}
           <div className="bg-secondary/30 rounded-2xl p-8 md:p-12 text-center">
             <h2 className="font-serif text-2xl md:text-3xl font-bold text-foreground mb-4">

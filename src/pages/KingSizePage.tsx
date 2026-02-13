@@ -228,6 +228,35 @@ const KingSizePage = () => {
             </div>
           </div>
 
+          {/* Internal Linking Section */}
+          <div className="bg-card rounded-xl border border-border p-8 mb-12">
+            <h2 className="font-serif text-2xl font-bold text-foreground mb-6">
+              How Does a King Compare to Other Mattress Sizes?
+            </h2>
+            <div className="prose prose-neutral max-w-none text-foreground leading-relaxed space-y-4">
+              <p>
+                A King bed at 76" × 80" is the widest standard mattress available. If you're deciding between a{" "}
+                <Link to="/king-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">King size bed</Link> and a{" "}
+                <Link to="/california-king-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">California King bed</Link>, 
+                the key difference is shape — a Cal King is 4 inches narrower but 4 inches longer, making it the better pick for sleepers over 6 feet tall.
+              </p>
+              <p>
+                Couples who don't need the extra width might also consider a{" "}
+                <Link to="/queen-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">Queen size mattress</Link> (60" × 80"), 
+                which fits rooms as small as 10 × 10 feet and remains America's most popular mattress size. The Queen gives each partner 30 inches of personal space compared to the King's 38 inches.
+              </p>
+              <p>
+                If you're looking at a split King with adjustable bases, each half uses a{" "}
+                <Link to="/twin-xl-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">Twin XL mattress</Link> (38" × 80"). 
+                Two Twin XLs placed side by side equal exactly one King. For single sleepers in smaller rooms, a{" "}
+                <Link to="/full-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">Full size bed</Link> (54" × 75") or a{" "}
+                <Link to="/twin-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">Twin bed</Link> (38" × 75") may be more practical. 
+                You can also <Link to="/compare" className="text-accent underline underline-offset-2 hover:text-accent/80">compare all mattress sizes</Link> side by side or use our{" "}
+                <Link to="/calculator" className="text-accent underline underline-offset-2 hover:text-accent/80">room size calculator</Link> to see what fits your bedroom.
+              </p>
+            </div>
+          </div>
+
           {/* CTA */}
           <div className="bg-secondary/30 rounded-2xl p-8 md:p-12 text-center">
             <h2 className="font-serif text-2xl md:text-3xl font-bold text-foreground mb-4">

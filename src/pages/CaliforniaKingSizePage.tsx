@@ -267,6 +267,34 @@ const CaliforniaKingSizePage = () => {
             </div>
           </div>
 
+          {/* Internal Linking Section */}
+          <div className="bg-card rounded-xl border border-border p-8 mb-12">
+            <h2 className="font-serif text-2xl font-bold text-foreground mb-6">
+              California King vs Other Bed Sizes
+            </h2>
+            <div className="prose prose-neutral max-w-none text-foreground leading-relaxed space-y-4">
+              <p>
+                The <Link to="/california-king-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">California King</Link> at 72" × 84" 
+                is designed for tall sleepers who need every extra inch of legroom. Compared to a standard{" "}
+                <Link to="/king-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">King bed</Link> (76" × 80"), 
+                the Cal King trades 4 inches of width for 4 inches of additional length — a worthwhile trade-off if you're over 6 feet tall.
+              </p>
+              <p>
+                If your bedroom can't accommodate a Cal King, a{" "}
+                <Link to="/queen-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">Queen size mattress</Link> (60" × 80") 
+                is the most versatile alternative, fitting rooms as small as 10 × 10 feet. For a single tall teenager, a{" "}
+                <Link to="/twin-xl-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">Twin XL bed</Link> (38" × 80") 
+                provides the same 80-inch length in a much narrower footprint.
+              </p>
+              <p>
+                Budget-conscious shoppers might consider a <Link to="/full-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">Full bed</Link> (54" × 75") 
+                or <Link to="/twin-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">Twin mattress</Link> (38" × 75") for smaller rooms. 
+                See how all sizes stack up in our <Link to="/compare" className="text-accent underline underline-offset-2 hover:text-accent/80">side-by-side comparison</Link> or try the{" "}
+                <Link to="/calculator" className="text-accent underline underline-offset-2 hover:text-accent/80">bedroom calculator</Link> to check your room's fit.
+              </p>
+            </div>
+          </div>
+
           {/* CTA */}
           <div className="bg-secondary/30 rounded-2xl p-8 md:p-12 text-center">
             <h2 className="font-serif text-2xl md:text-3xl font-bold text-foreground mb-4">

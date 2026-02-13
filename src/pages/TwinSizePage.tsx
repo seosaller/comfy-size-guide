@@ -226,6 +226,34 @@ const TwinSizePage = () => {
             </div>
           </div>
 
+          {/* Internal Linking Section */}
+          <div className="bg-card rounded-xl border border-border p-8 mb-12">
+            <h2 className="font-serif text-2xl font-bold text-foreground mb-6">
+              Twin vs Other Bed Sizes
+            </h2>
+            <div className="prose prose-neutral max-w-none text-foreground leading-relaxed space-y-4">
+              <p>
+                The <Link to="/twin-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">Twin mattress</Link> at 38" × 75" 
+                is the most compact and affordable standard size. If your child is still growing or heading to college, the{" "}
+                <Link to="/twin-xl-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">Twin XL</Link> (38" × 80") 
+                adds 5 inches of length at the same width — and it's the standard dorm room mattress size.
+              </p>
+              <p>
+                Teens upgrading to a bigger bed often move to a{" "}
+                <Link to="/full-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">Full/Double bed</Link> (54" × 75"), 
+                which is 16 inches wider. Adults and couples will generally want at least a{" "}
+                <Link to="/queen-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">Queen bed</Link> (60" × 80") 
+                or a <Link to="/king-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">King bed</Link> (76" × 80") for comfortable shared sleeping.
+              </p>
+              <p>
+                Fun fact: two Twin beds side by side (76" × 75") are 5 inches shorter than a King, but two Twin XLs make an exact{" "}
+                <Link to="/king-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">King size mattress</Link>. 
+                Explore our <Link to="/compare" className="text-accent underline underline-offset-2 hover:text-accent/80">mattress comparison chart</Link> or{" "}
+                <Link to="/calculator" className="text-accent underline underline-offset-2 hover:text-accent/80">room calculator</Link> for more guidance.
+              </p>
+            </div>
+          </div>
+
           {/* CTA */}
           <div className="bg-secondary/30 rounded-2xl p-8 md:p-12 text-center">
             <h2 className="font-serif text-2xl md:text-3xl font-bold text-foreground mb-4">
