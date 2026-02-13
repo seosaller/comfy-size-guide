@@ -126,7 +126,7 @@ const Footer = () => {
 
         <div className="border-t border-primary-foreground/10 mt-12 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-sm text-primary-foreground/60">
-            © {currentYear} SleepSize. All rights reserved.
+            © {currentYear} King Size Bed Dimensions. All rights reserved.
           </p>
           <p className="text-sm text-primary-foreground/60">
             Made with care for better sleep 🌙
