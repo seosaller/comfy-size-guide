@@ -12,57 +12,66 @@ const TwinXLSizePage = () => {
   const size = getMattressSizeById("twin-xl")!;
   
   const features = [
-    "38 inches wide × 80 inches long",
-    "97 cm × 203 cm",
-    "3,040 square inches of sleeping space",
-    "5 inches longer than standard Twin",
-    "Recommended room size: 8' × 10' minimum",
+    "38 inches wide × 80 inches long (96.5 cm × 203 cm)",
+    "Equivalent to 3,040 square inches or ~19,613 sq cm of sleeping surface",
+    "5 inches (12.7 cm) longer than a standard Twin mattress",
+    "Shares the same 80-inch length as Queen and King mattresses",
+    "Recommended minimum room size: 8' × 10' (2.4 m × 3.0 m)",
   ];
 
   const prosAndCons = {
     pros: [
-      "Extra length for taller individuals",
-      "Standard size for college dorms",
-      "Works with adjustable bed frames",
-      "Two Twin XL = one King size",
-      "More affordable than larger sizes",
+      "Extra 5 inches of legroom compared to standard Twin — critical for sleepers over 5'5\"",
+      "Universal college dorm mattress size across North America",
+      "Compatible with adjustable bed bases for zero-gravity or incline sleeping",
+      "Two Twin XLs side by side create a standard King (76\" × 80\") — perfect split-King setup",
+      "More budget-friendly than Full, Queen, or King options",
     ],
     cons: [
-      "Still narrow for most adults",
-      "Not suitable for couples",
-      "Limited mattress options compared to Queen/King",
-      "May be harder to find sheets",
-      "Takes more space than standard Twin",
+      "At 38 inches wide, it only provides single-sleeper capacity",
+      "Not practical for couples or co-sleeping with pets",
+      "Fewer bedding and sheet options compared to Queen or King sizes",
+      "Twin XL-specific fitted sheets required — standard Twin sheets won't fit the extra length",
+      "Requires a dedicated 80-inch bed frame; a standard 75-inch Twin frame is too short",
     ],
   };
 
   const faqs = [
     {
-      question: "What are the exact dimensions of a Twin XL bed?",
-      answer: "A Twin XL bed measures 38 inches wide by 80 inches long (97 cm × 203 cm). This provides 3,040 square inches of sleeping surface, or approximately 21.1 square feet—5 inches longer than a standard Twin.",
+      question: "What are the exact dimensions of a Twin XL mattress?",
+      answer: "A Twin XL mattress measures exactly 38 inches wide by 80 inches long, which equals approximately 96.5 cm × 203 cm in metric. It offers 3,040 square inches (about 21.1 square feet) of total sleeping surface — identical width to a standard Twin but with an additional 5 inches of length.",
     },
     {
-      question: "Why is Twin XL the standard dorm size?",
-      answer: "Twin XL became the college dorm standard because the extra 5 inches of length accommodates taller students (most teens are taller than previous generations), while the narrow width allows two beds to fit in compact dorm rooms.",
+      question: "What is the difference between a Twin and a Twin XL bed?",
+      answer: "The only difference is length: a Twin XL is 80 inches long versus 75 inches for a standard Twin — a 5-inch (12.7 cm) gain. Both share the same 38-inch width. This extra length makes Twin XL ideal for taller teens, college students, and adults who would otherwise have their feet hanging off a regular Twin.",
     },
     {
-      question: "Can two Twin XL beds make a King?",
-      answer: "Yes! Two Twin XL mattresses (38\" × 80\" each) placed side by side equal exactly one King size mattress (76\" × 80\"). This is why split King adjustable beds use two Twin XL mattresses.",
+      question: "Why is Twin XL the standard mattress size for college dorms?",
+      answer: "Universities adopted the Twin XL as the dorm standard because average heights have increased over the decades. The 80-inch length accommodates students up to about 6'4\" comfortably, while the narrow 38-inch width allows two beds to fit in compact dorm rooms with enough floor space for desks and storage.",
     },
     {
-      question: "Twin vs Twin XL: Which should I choose?",
-      answer: "Choose Twin XL if the sleeper is over 5'5\" tall, a teen still growing, or going to college. Choose standard Twin if the bed will be used for young children or you need to save space in a very small room.",
+      question: "Can you put two Twin XL mattresses together to make a King?",
+      answer: "Yes — two Twin XL mattresses placed side by side measure exactly 76 inches × 80 inches, which is the standard King size. This is the basis of a 'split King' setup, commonly used with adjustable bed frames so each sleeper can independently adjust their side's incline and position.",
     },
     {
-      question: "What size room do I need for a Twin XL bed?",
-      answer: "A Twin XL bed requires a minimum room size of 8 feet × 10 feet (80 square feet). The extra 5 inches of length compared to a standard Twin requires slightly more floor space.",
+      question: "What size room do you need for a Twin XL bed?",
+      answer: "A Twin XL bed requires a minimum room size of 8 feet × 10 feet (80 square feet or about 7.4 square meters). For comfortable movement, 24 inches of clearance on each accessible side is recommended. An ideal room size is 10 × 10 feet, leaving space for a nightstand, dresser, and walking paths.",
+    },
+    {
+      question: "Do Twin XL sheets fit a regular Twin bed?",
+      answer: "No — Twin XL sheets are designed for 38\" × 80\" mattresses and will be 5 inches too long for a standard Twin (38\" × 75\"). Conversely, regular Twin fitted sheets will be too short for a Twin XL and won't stay tucked properly. Always purchase bedding labeled specifically 'Twin XL' for a correct fit.",
+    },
+    {
+      question: "What type of bed frame does a Twin XL require?",
+      answer: "A Twin XL mattress requires a bed frame designed for its 80-inch length. A standard Twin frame (built for 75 inches) is too short and will leave the mattress unsupported at the foot. Look for frames specifically labeled Twin XL, adjustable bases, or platform beds that accommodate 38\" × 80\" dimensions.",
     },
   ];
 
   const relatedSizes = [
-    { name: "Twin", width: 38, length: 75, description: "5 inches shorter" },
-    { name: "Full/Double", width: 54, length: 75, description: "wider but shorter" },
-    { name: "King", width: 76, length: 80, description: "equals two Twin XLs" },
+    { name: "Twin", width: 38, length: 75, description: "same width, 5 inches shorter" },
+    { name: "Full/Double", width: 54, length: 75, description: "16 inches wider but 5 inches shorter" },
+    { name: "Queen", width: 60, length: 80, description: "same length, 22 inches wider" },
+    { name: "King", width: 76, length: 80, description: "equals two Twin XLs side by side" },
   ];
 
   return (
@@ -118,9 +127,9 @@ const TwinXLSizePage = () => {
             lengthCm={203}
             surfaceAreaSqIn={3040}
             surfaceAreaSqFt={21.1}
-            minRoomSize="8' × 10' (80 sq ft)"
-            bestFor={["Tall teens", "College students", "Adjustable beds", "Growing teens"]}
-            description="The Twin XL is 5 inches longer than a standard Twin, making it the standard for college dorms and ideal for taller single sleepers. Two Twin XLs equal one King."
+            minRoomSize="8' × 10' (80 sq ft / 7.4 m²)"
+            bestFor={["College dorm rooms", "Tall teenagers & growing teens", "Single adults over 5'5\"", "Adjustable bed bases", "Split King configurations"]}
+            description={`It shares the same 80-inch length as Queen and King mattresses, but at just 38 inches wide, it's designed for single sleepers only. The Twin XL is the universal college dorm mattress standard in North America. Two Twin XL mattresses side by side equal exactly one standard King size bed (76" × 80"), making it the foundation of split-King adjustable setups.`}
             faqs={faqs}
             relatedSizes={relatedSizes}
           />
