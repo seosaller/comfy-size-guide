@@ -20,6 +20,7 @@ import QueenSizePage from "./pages/QueenSizePage";
 import FullSizePage from "./pages/FullSizePage";
 import TwinSizePage from "./pages/TwinSizePage";
 import TwinXLSizePage from "./pages/TwinXLSizePage";
+import ScrollToTop from "./components/ScrollToTop";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -32,6 +33,7 @@ const App = () => (
           <Toaster />
           <Sonner />
           <BrowserRouter>
+            <ScrollToTop />
             <Routes>
               <Route path="/" element={<Index />} />
               <Route path="/compare" element={<ComparePage />} />
