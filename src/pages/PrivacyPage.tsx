@@ -8,7 +8,7 @@ const PrivacyPage = () => {
       <Helmet>
         <title>Privacy Policy — King Size Bed Dimensions</title>
         <meta name="description" content="Privacy policy for King Size Bed Dimensions. Learn how we collect, use, and protect your data." />
-        <meta name="robots" content="noindex, follow" />
+        <meta name="robots" content="index, follow" />
       </Helmet>
       <Header />
 
