@@ -25,7 +25,7 @@ const Header = () => {
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 group">
-            <img src={logo} alt="King Size Bed Dimensions" className="h-10 w-auto transition-transform group-hover:scale-105" />
+            <img src={logo} alt="King Size Bed Dimensions" className="h-14 md:h-16 w-auto transition-transform group-hover:scale-105" />
           </Link>
 
           {/* Desktop Navigation */}
