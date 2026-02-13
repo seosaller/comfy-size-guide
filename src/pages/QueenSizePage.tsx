@@ -255,6 +255,34 @@ const QueenSizePage = () => {
             </div>
           </div>
 
+          {/* Internal Linking Section */}
+          <div className="bg-card rounded-xl border border-border p-8 mb-12">
+            <h2 className="font-serif text-2xl font-bold text-foreground mb-6">
+              Queen vs Other Mattress Sizes
+            </h2>
+            <div className="prose prose-neutral max-w-none text-foreground leading-relaxed space-y-4">
+              <p>
+                The <Link to="/queen-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">Queen mattress</Link> at 60" × 80" 
+                is the sweet spot for most bedrooms. But if you and your partner want more personal space, upgrading to a{" "}
+                <Link to="/king-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">King size bed</Link> (76" × 80") 
+                gives each sleeper 38 inches instead of 30 — a noticeable difference for restless sleepers.
+              </p>
+              <p>
+                Taller couples may prefer the{" "}
+                <Link to="/california-king-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">California King</Link> (72" × 84"), 
+                which trades 4 inches of width for 4 extra inches of length. If budget or room size is a concern, a{" "}
+                <Link to="/full-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">Full size bed</Link> (54" × 75") 
+                works for single adults, though it's 6 inches narrower and 5 inches shorter than a Queen.
+              </p>
+              <p>
+                For children or teens, a <Link to="/twin-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">Twin bed</Link> (38" × 75") 
+                or <Link to="/twin-xl-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">Twin XL</Link> (38" × 80") is the most space-efficient option. 
+                Use our <Link to="/compare" className="text-accent underline underline-offset-2 hover:text-accent/80">mattress size comparison chart</Link> or{" "}
+                <Link to="/calculator" className="text-accent underline underline-offset-2 hover:text-accent/80">room calculator</Link> to visualize each size in your bedroom.
+              </p>
+            </div>
+          </div>
+
           {/* CTA */}
           <div className="bg-secondary/30 rounded-2xl p-8 md:p-12 text-center">
             <h2 className="font-serif text-2xl md:text-3xl font-bold text-foreground mb-4">

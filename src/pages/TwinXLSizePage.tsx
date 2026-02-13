@@ -226,6 +226,33 @@ const TwinXLSizePage = () => {
             </div>
           </div>
 
+          {/* Internal Linking Section */}
+          <div className="bg-card rounded-xl border border-border p-8 mb-12">
+            <h2 className="font-serif text-2xl font-bold text-foreground mb-6">
+              Twin XL vs Other Mattress Sizes
+            </h2>
+            <div className="prose prose-neutral max-w-none text-foreground leading-relaxed space-y-4">
+              <p>
+                The <Link to="/twin-xl-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">Twin XL</Link> at 38" × 80" 
+                is 5 inches longer than a standard <Link to="/twin-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">Twin bed</Link> (38" × 75"), 
+                making it the go-to mattress for college dorms and taller single sleepers. Two Twin XLs placed side by side create a{" "}
+                <Link to="/king-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">King size bed</Link> (76" × 80") — ideal for couples who want adjustable bases.
+              </p>
+              <p>
+                If you need more width as a single sleeper, a{" "}
+                <Link to="/full-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">Full/Double mattress</Link> (54" × 75") 
+                is 16 inches wider, though 5 inches shorter. For couples, a{" "}
+                <Link to="/queen-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">Queen bed</Link> (60" × 80") 
+                offers the same length with much more shared width. Tall couples should also consider the{" "}
+                <Link to="/california-king-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">California King</Link> (72" × 84") for maximum legroom.
+              </p>
+              <p>
+                See all sizes at a glance on our <Link to="/compare" className="text-accent underline underline-offset-2 hover:text-accent/80">bed size comparison page</Link> or check your room fit with the{" "}
+                <Link to="/calculator" className="text-accent underline underline-offset-2 hover:text-accent/80">room calculator</Link>.
+              </p>
+            </div>
+          </div>
+
           {/* CTA */}
           <div className="bg-secondary/30 rounded-2xl p-8 md:p-12 text-center">
             <h2 className="font-serif text-2xl md:text-3xl font-bold text-foreground mb-4">
