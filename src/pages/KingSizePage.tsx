@@ -12,57 +12,68 @@ const KingSizePage = () => {
   const size = getMattressSizeById("king")!;
   
   const features = [
-    "76 inches wide × 80 inches long",
-    "193 cm × 203 cm",
-    "6,080 square inches of sleeping space",
-    "Equivalent to two Twin XL mattresses side by side",
-    "Recommended room size: 12' × 12' minimum",
+    "76 inches wide × 80 inches long (193 cm × 203 cm)",
+    "Equivalent to 6,080 square inches or ~39,226 sq cm of sleeping surface",
+    "Each partner gets 38 inches of personal width — same as a Twin XL",
+    "Equals two Twin XL mattresses (38\" × 80\") placed side by side",
+    "Largest standard mattress by width in the US market",
+    "Recommended minimum room size: 12' × 12' (144 sq ft or 13.4 m²)",
   ];
 
   const prosAndCons = {
     pros: [
-      "Maximum space for couples",
-      "Great for co-sleeping with children or pets",
-      "Each sleeper gets 38 inches of personal space",
-      "Reduces motion transfer between partners",
-      "Luxurious, hotel-like sleep experience",
+      "Maximum width among standard sizes — 76 inches gives each partner a full 38 inches of personal space",
+      "Ideal for couples who co-sleep with children or pets without feeling cramped",
+      "Significantly reduces motion transfer between partners due to generous surface area",
+      "Split-King option available: two Twin XL mattresses on adjustable bases for independent movement",
+      "Premium hotel-standard sleeping experience — most luxury hotels use King beds",
+      "Accommodates all sleeping positions (side, back, stomach) without partner disturbance",
     ],
     cons: [
-      "Requires a large bedroom (12×12 ft minimum)",
-      "More expensive than smaller sizes",
-      "Heavier and harder to move",
-      "Bedding and accessories cost more",
-      "May not fit through narrow doorways",
+      "Requires a spacious bedroom — minimum 12 × 12 feet (144 sq ft) for comfortable movement",
+      "Substantially more expensive than Queen for mattress, frame, sheets, and comforters",
+      "Weighs 100-150 lbs depending on type — difficult to move through narrow hallways and doorways",
+      "At 80 inches long, may not provide enough legroom for sleepers over 6'4\"",
+      "Higher ongoing cost for replacement bedding, mattress protectors, and accessories",
     ],
   };
 
   const faqs = [
     {
       question: "What are the exact dimensions of a King size bed?",
-      answer: "A standard King size bed (also called Eastern King) measures 76 inches wide by 80 inches long (193 cm × 203 cm). This provides 6,080 square inches of sleeping surface, equivalent to approximately 42.2 square feet.",
+      answer: "A standard King size bed (also called Eastern King) measures exactly 76 inches wide by 80 inches long, which equals 193 cm × 203 cm in metric. It provides 6,080 square inches (approximately 42.2 square feet or 3.9 square meters) of total sleeping surface — the widest standard mattress available.",
     },
     {
-      question: "What is the difference between King and California King?",
-      answer: "A King bed is 76\" × 80\" (wider but shorter), while a California King is 72\" × 84\" (narrower but longer). King beds offer 4 more inches of width, making them better for couples who want maximum side-by-side space. California King is better for taller individuals who need extra legroom.",
+      question: "What is the difference between a King and a California King bed?",
+      answer: "A King bed is 76 inches wide × 80 inches long, while a California King is 72 inches wide × 84 inches long. The King is 4 inches wider (better for couples wanting maximum side-by-side space), while the Cal King is 4 inches longer (better for taller sleepers over 6'2\"). The King has slightly more total surface area: 6,080 sq in vs 6,048 sq in.",
     },
     {
-      question: "What size room do I need for a King bed?",
-      answer: "A King size bed requires a minimum room size of 12 feet × 12 feet (144 square feet) to allow comfortable movement around the bed. Ideally, you should have 2-3 feet of clearance on each side of the bed.",
+      question: "What size bedroom do I need for a King size bed?",
+      answer: "A King bed requires a minimum room size of 12 feet × 12 feet (144 square feet or about 13.4 m²). For comfortable living with nightstands and a dresser, a 12 × 14-foot room is ideal. Always maintain at least 24 inches of clearance on each accessible side for walking paths and making the bed.",
     },
     {
-      question: "Is a King bed equal to two Twin beds?",
-      answer: "A King bed is equivalent to two Twin XL mattresses placed side by side. Two standard Twin mattresses would be 76\" × 75\", which is 5 inches shorter than a King (76\" × 80\"). This is why adjustable King beds often use two Twin XL mattresses.",
+      question: "Is a King bed the same as two Twin beds pushed together?",
+      answer: "Not exactly. Two standard Twin mattresses side by side measure 76\" × 75\" — that's 5 inches shorter than a King (76\" × 80\"). However, two Twin XL mattresses (38\" × 80\" each) placed together equal exactly one King size bed at 76\" × 80\". This is the basis of split-King adjustable bed configurations.",
     },
     {
-      question: "How much does a King size mattress weigh?",
-      answer: "King size mattresses typically weigh between 100-150 pounds depending on the type. Memory foam Kings tend to be heavier (130-150 lbs), while innerspring models are lighter (100-130 lbs). Consider this weight when planning delivery and setup.",
+      question: "How heavy is a King size mattress?",
+      answer: "King size mattresses typically weigh between 100 and 150 pounds depending on the construction type. Memory foam Kings tend to be heaviest at 130-150 lbs, hybrid models weigh 120-140 lbs, and innerspring models are lightest at 100-130 lbs. Factor this weight into delivery logistics and the structural capacity of your bed frame.",
+    },
+    {
+      question: "Is a King bed worth the upgrade from a Queen?",
+      answer: "If your bedroom is at least 12 × 12 feet, a King is a significant upgrade. Each partner gains 8 extra inches of personal width (38\" vs 30\" per person on a Queen). This is especially valuable for couples with different sleep schedules, restless sleepers, or families who co-sleep with children or pets.",
+    },
+    {
+      question: "What is a Split King bed and how does it work?",
+      answer: "A Split King uses two separate Twin XL mattresses (38\" × 80\" each) placed side by side on independent adjustable bases. This allows each partner to customize their sleeping position — one side can be elevated for reading while the other lies flat. The total dimensions remain 76\" × 80\", identical to a standard King.",
     },
   ];
 
   const relatedSizes = [
-    { name: "California King", width: 72, length: 84, description: "narrower, longer" },
-    { name: "Queen", width: 60, length: 80, description: "most popular size" },
-    { name: "Split King", width: 76, length: 80, description: "two Twin XLs for adjustable bases" },
+    { name: "California King", width: 72, length: 84, description: "4 inches narrower, 4 inches longer" },
+    { name: "Queen", width: 60, length: 80, description: "16 inches narrower, same length" },
+    { name: "Twin XL", width: 38, length: 80, description: "two make one King" },
+    { name: "Full/Double", width: 54, length: 75, description: "22 inches narrower, 5 inches shorter" },
   ];
 
   return (
@@ -118,9 +129,9 @@ const KingSizePage = () => {
             lengthCm={203}
             surfaceAreaSqIn={6080}
             surfaceAreaSqFt={42.2}
-            minRoomSize="12' × 12' (144 sq ft)"
-            bestFor={["Couples", "Co-sleeping families", "Pet owners", "Those who need maximum space"]}
-            description="King beds are the widest standard size, providing luxurious room for couples or families, but require spacious bedrooms of at least 12×12 feet."
+            minRoomSize="12' × 12' (144 sq ft / 13.4 m²)"
+            bestFor={["Couples wanting maximum personal space", "Co-sleeping families with children or pets", "Restless sleepers who need room to move", "Split-King adjustable bed configurations", "Master bedrooms 12×12 ft or larger"]}
+            description={`The King (also called Eastern King) is the widest standard mattress in the US at 76 inches — giving each partner a full 38 inches of personal space, equivalent to sleeping on their own Twin XL. It equals exactly two Twin XL mattresses side by side (76" × 80"), which is the basis of split-King adjustable bed systems.`}
             faqs={faqs}
             relatedSizes={relatedSizes}
           />
