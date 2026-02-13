@@ -40,7 +40,7 @@ const RoomLayoutPreview: React.FC = () => {
         </div>
 
         <div className="max-w-4xl mx-auto">
-          <div className="grid md:grid-cols-2 gap-8 items-start">
+          <div className="grid md:grid-cols-2 gap-8 items-center justify-items-center">
             {/* Controls */}
             <div className="space-y-6 order-2 md:order-1">
               {/* Mattress Size Selector */}
