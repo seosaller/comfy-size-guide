@@ -13,8 +13,6 @@ const Header = () => {
     { name: "Compare Sizes", path: "/compare" },
     { name: "Room Calculator", path: "/calculator" },
     { name: "Size Quiz", path: "/quiz" },
-    { name: "How to Use", path: "/how-to-use" },
-    { name: "FAQ", path: "/faq" },
   ];
 
   const isActive = (path: string) => location.pathname === path;
