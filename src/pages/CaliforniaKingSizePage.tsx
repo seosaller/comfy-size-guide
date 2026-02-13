@@ -71,7 +71,7 @@ const CaliforniaKingSizePage = () => {
       <Helmet>
         <title>California King Bed Dimensions: 72" × 84" | Complete Guide 2024</title>
         <meta name="description" content="California King bed measures 72 inches wide by 84 inches long (183 × 213 cm). Learn about Cal King dimensions, how it compares to standard King, and if it's right for tall sleepers." />
-        <link rel="canonical" href="https://mattresssizeguide.com/california-king-size-bed-dimensions" />
+        
       </Helmet>
       <Header />
 
