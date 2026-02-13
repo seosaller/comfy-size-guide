@@ -12,58 +12,72 @@ const CaliforniaKingSizePage = () => {
   const size = getMattressSizeById("california-king")!;
   
   const features = [
-    "72 inches wide × 84 inches long",
-    "183 cm × 213 cm",
-    "6,048 square inches of sleeping space",
-    "4 inches longer than a standard King",
-    "4 inches narrower than a standard King",
-    "Recommended room size: 12' × 12' minimum",
+    "72 inches wide × 84 inches long (183 cm × 213 cm)",
+    "Equivalent to 6,048 square inches or ~39,000 sq cm of sleeping surface",
+    "4 inches longer than a standard King (84\" vs 80\")",
+    "4 inches narrower than a standard King (72\" vs 76\")",
+    "Nearly identical surface area to standard King (6,048 vs 6,080 sq in)",
+    "Recommended minimum room size: 12' × 12' (144 sq ft or 13.4 m²)",
   ];
 
   const prosAndCons = {
     pros: [
-      "Best choice for tall individuals (6'+ or taller)",
-      "Extra 4 inches of length compared to King",
-      "Fits better in long, narrow bedrooms",
-      "Luxurious sleeping experience",
-      "Great for couples where one partner is tall",
+      "The longest standard mattress available — ideal for sleepers over 6'2\" or taller",
+      "Perfect for couples where one (or both) partners are tall — provides 4 extra inches of legroom",
+      "Exceptional design for long, narrow master bedrooms that standard King dimensions waste floor space in",
+      "Maintains the luxurious feel of a King while accommodating taller frames",
+      "Works seamlessly with adjustable bed bases and luxury bedding ecosystems",
     ],
     cons: [
-      "Less common - bedding can be harder to find",
-      "Slightly less width than standard King",
-      "Requires large bedroom",
-      "More expensive accessories",
-      "Harder to move due to length",
+      "Only 4 inches narrower than a standard King (72\" vs 76\") — may feel cramped for couples wanting maximum side-by-side space",
+      "Significantly less available than standard King bedding, sheets, and accessory options",
+      "Requires a spacious bedroom at least 12 × 12 feet; impractical for smaller homes",
+      "Higher cost for mattress, frame, bedding, and replacement parts compared to King or Queen sizes",
+      "More difficult to move and maneuver through doorways and hallways due to 84-inch length",
+      "Limited mattress selection compared to King — fewer brands offer California King models",
     ],
   };
 
   const faqs = [
     {
-      question: "What are the exact dimensions of a California King bed?",
-      answer: "A California King bed measures 72 inches wide by 84 inches long (183 cm × 213 cm). This provides 6,048 square inches of sleeping surface, making it 4 inches longer but 4 inches narrower than a standard King.",
+      question: "What are the exact dimensions of a California King mattress?",
+      answer: "A California King measures exactly 72 inches wide by 84 inches long, which equals approximately 183 cm × 213 cm in metric units. It provides 6,048 square inches of sleeping surface — roughly 42 square feet or 3.9 square meters. This makes it only 32 square inches smaller than a standard King but 4 inches longer.",
     },
     {
-      question: "Is a California King bigger than a King?",
-      answer: "No, a California King has slightly less surface area (6,048 sq in) than a standard King (6,080 sq in). However, it's 4 inches longer, making it better for tall people. The King is 4 inches wider, better for couples wanting maximum side-by-side space.",
+      question: "Is a California King bigger than a standard King bed?",
+      answer: "Not quite. The California King has 6,048 square inches of surface area versus 6,080 for a standard King — a difference of just 32 square inches. However, the Cal King is 4 inches longer (84\" vs 80\") while 4 inches narrower (72\" vs 76\"). Choose Cal King if you need length; choose standard King if you prioritize width for two sleepers.",
     },
     {
-      question: "Why is it called California King?",
-      answer: "The California King originated in Los Angeles in the 1960s, designed for the large master bedrooms common in California homes. It was created to accommodate taller residents and the trend toward larger, more luxurious bedrooms.",
+      question: "Why is it called a California King instead of a Western King?",
+      answer: "The California King originated in Los Angeles during the 1960s and was initially marketed as a 'Western King.' Manufacturers in California designed it specifically to accommodate taller residents and suit the sprawling master bedrooms popular in upscale California homes. The regional name stuck and became the standard terminology.",
     },
     {
-      question: "What size room do I need for a California King?",
-      answer: "A California King requires a minimum room size of 12 feet × 12 feet (144 square feet). Due to its length, it works particularly well in long, narrow rooms where a standard King might feel cramped.",
+      question: "What's the difference between California King and standard King dimensions?",
+      answer: "Standard King: 76\" W × 80\" L. California King: 72\" W × 84\" L. The trade-off is simple — the Cal King gives up 4 inches of side-by-side width to gain 4 inches of headroom-to-footroom length. For a tall person sleeping alone or with a partner, the extra length is often more valuable than the lost width.",
     },
     {
-      question: "Is California King bedding hard to find?",
-      answer: "California King bedding is less common than standard King bedding but still widely available. Most major retailers and online stores carry Cal King sheets, comforters, and mattress protectors. Expect slightly higher prices and fewer design options compared to standard King.",
+      question: "What size room do I need for a California King bed?",
+      answer: "A California King requires a minimum room size of 12 feet × 12 feet (144 square feet or about 13.4 square meters). For comfort, aim for at least 24 inches of walking space on accessible sides. A 12 × 14-foot room is ideal if you want to fit a nightstand, dresser, and adequate circulation paths without feeling cramped.",
+    },
+    {
+      question: "Is California King bedding hard to find and expensive?",
+      answer: "California King sheets and bedding are less widely available than standard King options, but still offered by most major retailers including Bed Bath & Beyond, Pottery Barn, Amazon, and specialty bedding brands. Expect 10-25% higher prices due to lower volume production. Design selections are more limited than King, so shop early if you have specific preferences.",
+    },
+    {
+      question: "Can you use standard King sheets on a California King mattress?",
+      answer: "No — standard King sheets (76\" × 80\") will not fit a California King (72\" × 84\") properly. The 80-inch length is 4 inches too short for the 84-inch mattress, so fitted sheets will come loose at the foot. Always purchase California King-specific sheets and bedding to ensure proper fit and tightness.",
+    },
+    {
+      question: "What bed frame does a California King require?",
+      answer: "A California King mattress requires a bed frame, platform, or adjustable base built specifically for its 72\" × 84\" dimensions. Standard King frames (76\" × 80\") are too short and won't support the mattress properly. Look for frames labeled 'California King' or 'Cal King' to ensure compatibility and proper weight distribution.",
     },
   ];
 
   const relatedSizes = [
-    { name: "Standard King", width: 76, length: 80, description: "wider, shorter" },
-    { name: "Queen", width: 60, length: 80, description: "most popular size" },
-    { name: "Wyoming King", width: 84, length: 84, description: "square, extra large" },
+    { name: "Standard King", width: 76, length: 80, description: "4 inches wider, 4 inches shorter" },
+    { name: "Queen", width: 60, length: 80, description: "most popular for couples" },
+    { name: "Twin XL", width: 38, length: 80, description: "same length, single sleeper" },
+    { name: "Wyoming King", width: 84, length: 84, description: "wider and same length" },
   ];
 
   return (
@@ -119,9 +133,9 @@ const CaliforniaKingSizePage = () => {
             lengthCm={213}
             surfaceAreaSqIn={6048}
             surfaceAreaSqFt={42}
-            minRoomSize="12' × 12' (144 sq ft)"
-            bestFor={["Tall individuals (6'+)", "Couples with one tall partner", "Long narrow bedrooms"]}
-            description="The California King is the longest standard mattress size, designed for taller sleepers who need extra legroom. It's 4 inches longer but 4 inches narrower than a standard King."
+            minRoomSize="12' × 12' (144 sq ft / 13.4 m²)"
+            bestFor={["Tall sleepers (6'2\"+ or taller)", "Couples where one partner is tall", "Long narrow master bedrooms", "Luxury adjustable bed systems", "Individuals prioritizing length over width"]}
+            description={`The California King is the longest standard mattress available at 84 inches — 4 inches longer than a standard King (76" × 80"). It's 4 inches narrower in width (72" vs 76"), making it perfect for taller sleepers or long, narrow rooms. Originally designed in 1960s Los Angeles for upscale homes, it remains the go-to choice for individuals over 6'2" who need maximum legroom.`}
             faqs={faqs}
             relatedSizes={relatedSizes}
           />
