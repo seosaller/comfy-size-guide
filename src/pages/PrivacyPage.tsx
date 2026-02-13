@@ -1,9 +1,15 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { Helmet } from "react-helmet-async";
 
 const PrivacyPage = () => {
   return (
     <div className="min-h-screen bg-background">
+      <Helmet>
+        <title>Privacy Policy — King Size Bed Dimensions</title>
+        <meta name="description" content="Privacy policy for King Size Bed Dimensions. Learn how we collect, use, and protect your data." />
+        <meta name="robots" content="noindex, follow" />
+      </Helmet>
       <Header />
 
       <main className="py-12 md:py-20">

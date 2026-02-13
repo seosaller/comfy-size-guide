@@ -1,6 +1,7 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+import { Helmet } from "react-helmet-async";
 
 const faqs = [
   {
@@ -48,6 +49,32 @@ const faqs = [
 const FAQPage = () => {
   return (
     <div className="min-h-screen bg-background">
+      <Helmet>
+        <title>Mattress Size FAQ — Common Bed Dimension Questions Answered | 2025</title>
+        <meta name="description" content="Answers to the most common mattress size questions: Twin vs Twin XL, King vs California King, room clearance, international sizes, and sheet compatibility." />
+        <link rel="canonical" href="https://www.kingsizebeddimensions.com/faq" />
+        <meta property="og:title" content="Mattress Size FAQ — Your Questions Answered" />
+        <meta property="og:description" content="Get clear answers to common bed size questions — dimensions, room fit, sheet compatibility, and more." />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://www.kingsizebeddimensions.com/faq" />
+        <meta property="og:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
+        <meta property="og:site_name" content="King Size Bed Dimensions" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Mattress Size FAQ" />
+        <meta name="twitter:description" content="Answers to the most common bed size questions — Twin vs Twin XL, King vs Cal King, and more." />
+        <meta name="twitter:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: faqs.map((faq) => ({
+              "@type": "Question",
+              name: faq.question,
+              acceptedAnswer: { "@type": "Answer", text: faq.answer },
+            })),
+          })}
+        </script>
+      </Helmet>
       <Header />
 
       <main className="py-12 md:py-20">

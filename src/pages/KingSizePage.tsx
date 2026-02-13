@@ -68,9 +68,23 @@ const KingSizePage = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>King Size Bed Dimensions: 76" × 80" | Complete Guide 2024</title>
-        <meta name="description" content="King size bed measures 76 inches wide by 80 inches long (193 × 203 cm). Learn about King bed dimensions, room size requirements, pros and cons, and how it compares to California King." />
-        
+        <title>King Size Bed Dimensions: 76" × 80" (193 × 203 cm) | 2025 Guide</title>
+        <meta name="description" content="A King size bed measures 76 × 80 inches (193 × 203 cm), providing 6,080 sq in of sleep surface. Explore room requirements, King vs California King, pros & cons, and whether this size suits your space." />
+        <link rel="canonical" href="https://www.kingsizebeddimensions.com/king-size-bed-dimensions" />
+
+        <meta property="og:title" content="King Size Bed Dimensions: 76 × 80 Inches — Full Breakdown" />
+        <meta property="og:description" content="Everything about King bed measurements — width, length, room fit, King vs Cal King, and tips for choosing the right mattress." />
+        <meta property="og:type" content="article" />
+        <meta property="og:url" content="https://www.kingsizebeddimensions.com/king-size-bed-dimensions" />
+        <meta property="og:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:site_name" content="King Size Bed Dimensions" />
+
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="King Size Bed Dimensions: 76 × 80 Inches" />
+        <meta name="twitter:description" content="King beds measure 76 inches wide by 80 inches long. See room requirements, comparisons, and buying tips." />
+        <meta name="twitter:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
       </Helmet>
       <Header />
 
