@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
-import { Moon, Mail, MapPin } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
+import footerLogo from "@/assets/footer-logo.png";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -37,10 +38,7 @@ const Footer = () => {
           {/* Brand */}
           <div className="lg:col-span-1">
             <Link to="/" className="flex items-center gap-2 mb-4">
-              <div className="w-10 h-10 bg-primary-foreground/10 rounded-lg flex items-center justify-center">
-                <Moon className="w-5 h-5 text-primary-foreground" />
-              </div>
-              <span className="font-serif text-xl font-semibold">SleepSize</span>
+              <img src={footerLogo} alt="King Size Bed Dimensions" className="h-16 w-auto" />
             </Link>
             <p className="text-primary-foreground/70 text-sm leading-relaxed mb-6">
               Your ultimate guide to finding the perfect mattress size.
