@@ -9,6 +9,12 @@ const TermsPage = () => {
         <title>Terms of Service — King Size Bed Dimensions</title>
         <meta name="description" content="Terms of service for King Size Bed Dimensions website." />
         <meta name="robots" content="index, follow" />
+        <link rel="canonical" href="https://www.kingsizebeddimensions.com/terms" />
+        <meta property="og:title" content="Terms of Service — King Size Bed Dimensions" />
+        <meta property="og:description" content="Terms of service for King Size Bed Dimensions website." />
+        <meta property="og:url" content="https://www.kingsizebeddimensions.com/terms" />
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="King Size Bed Dimensions" />
       </Helmet>
       <Header />
 
