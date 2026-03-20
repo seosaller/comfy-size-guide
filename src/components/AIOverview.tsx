@@ -34,35 +34,26 @@ const AIOverview = ({
   faqs,
   relatedSizes = [],
 }: AIOverviewProps) => {
-  // JSON-LD Schema for Product (Mattress)
-  const productSchema = {
+  // JSON-LD Schema for Article (Informational content about mattress size)
+  const articleSchema = {
     "@context": "https://schema.org",
-    "@type": "Product",
-    name: `${sizeName} Size Mattress`,
+    "@type": "Article",
+    headline: `${sizeName} Size Bed Dimensions — Complete Guide`,
     description: description,
-    category: "Mattress",
-    additionalProperty: [
-      {
-        "@type": "PropertyValue",
-        name: "Width",
-        value: `${widthInches} inches (${widthCm} cm)`,
-      },
-      {
-        "@type": "PropertyValue",
-        name: "Length",
-        value: `${lengthInches} inches (${lengthCm} cm)`,
-      },
-      {
-        "@type": "PropertyValue",
-        name: "Surface Area",
-        value: `${surfaceAreaSqIn.toLocaleString()} sq in (${surfaceAreaSqFt} sq ft)`,
-      },
-      {
-        "@type": "PropertyValue",
-        name: "Minimum Room Size",
-        value: minRoomSize,
-      },
-    ],
+    author: {
+      "@type": "Organization",
+      name: "King Size Bed Dimensions",
+      url: "https://www.kingsizebeddimensions.com",
+    },
+    publisher: {
+      "@type": "Organization",
+      name: "King Size Bed Dimensions",
+      url: "https://www.kingsizebeddimensions.com",
+    },
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": `https://www.kingsizebeddimensions.com/${sizeName.toLowerCase().replace(/\s+/g, "-").replace("/", "")}-size-bed-dimensions`,
+    },
   };
 
   // JSON-LD Schema for FAQ
