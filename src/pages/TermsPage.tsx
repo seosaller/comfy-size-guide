@@ -51,7 +51,7 @@ const TermsPage = () => {
                 <section>
                   <h2 className="font-serif text-2xl font-bold mb-4">Use of Our Service</h2>
                   <p className="text-muted-foreground leading-relaxed mb-4">
-                    SleepSize provides mattress size information and comparison tools for educational purposes. You agree to use our services only for lawful purposes and in accordance with these terms.
+                    King Size Bed Dimensions provides mattress size information and comparison tools for educational purposes. You agree to use our services only for lawful purposes and in accordance with these terms.
                   </p>
                   <p className="text-muted-foreground leading-relaxed">
                     You may not:
