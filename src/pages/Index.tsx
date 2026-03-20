@@ -170,9 +170,9 @@ const Index = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>King Size Bed Dimensions — Complete Mattress Size Chart & Guide 2025</title>
-        <meta name="description" content="Accurate mattress dimensions for every standard US bed size — Twin, Full, Queen, King & California King. Interactive visual comparison, room fit calculator, and personalized size quiz." />
-        <meta name="keywords" content="king size bed dimensions, mattress size chart, bed dimensions in inches, queen vs king mattress, california king size, twin xl dimensions, mattress comparison tool" />
+        <title>Bed Dimensions Guide 2026 — King, Queen, Twin & All Mattress Sizes</title>
+        <meta name="description" content="Every standard US mattress size broken down — King (76×80), Queen (60×80), Full, Twin & Cal King. Dimensions in inches, feet, and CM with free room calculator and visual comparison." />
+        <meta name="keywords" content="king size bed dimensions, mattress size chart 2026, bed dimensions in inches, queen vs king mattress, california king size, twin xl dimensions, mattress comparison" />
         <link rel="canonical" href="https://www.kingsizebeddimensions.com/" />
 
         <meta property="og:title" content="King Size Bed Dimensions — Complete Mattress Size Chart 2025" />

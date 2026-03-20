@@ -43,8 +43,8 @@ const CalculatorPage = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>Room Size Calculator — Will Your Mattress Fit? | 2025</title>
-        <meta name="description" content="Enter your bedroom dimensions to instantly see which mattress sizes fit with proper walking clearance. Supports feet and meters for Twin through California King beds." />
+        <title>Will Your Mattress Fit? Free Room Size Calculator (2026)</title>
+        <meta name="description" content="Plug in your bedroom dimensions in feet or meters and instantly see which mattress sizes fit with proper walking clearance. Works for Twin through California King." />
         
         <meta property="og:title" content="Bedroom Size Calculator — Check Mattress Fit Instantly" />
         <meta property="og:description" content="Enter room dimensions and see which mattress sizes fit with comfortable clearance." />

@@ -83,8 +83,8 @@ const CaliforniaKingSizePage = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>California King Bed Dimensions: 72" × 84" (183 × 213 cm) | 2025 Guide</title>
-        <meta name="description" content="A California King measures 72 × 84 inches (183 × 213 cm) — the longest standard mattress. Compare Cal King vs King, see room requirements, and decide if extra length is right for you." />
+        <title>California King Bed Size — 72×84 Inches, the Longest Mattress (2026)</title>
+        <meta name="description" content="Cal King measures 72×84 inches (183×213 cm) — 4 inches longer than a standard King but 4 inches narrower. Ideal for sleepers over 6'2. Room fit, sheet sizes, and Cal King vs King breakdown." />
         
 
         <meta property="og:title" content="California King Bed Dimensions: 72 × 84 Inches — Longest Standard Mattress" />

@@ -56,8 +56,8 @@ const HowToUsePage = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>How to Use Our Mattress Size Tools — Step-by-Step Guide</title>
-        <meta name="description" content="Learn how to use our interactive mattress size chart, visual comparison, room calculator, and personalized quiz to find the perfect bed for your bedroom." />
+        <title>How to Pick the Right Mattress Size — Step-by-Step (2026)</title>
+        <meta name="description" content="Use our free size chart, visual comparison tool, room calculator, and personalized quiz to figure out exactly which bed fits your space and sleep style." />
         
         <meta property="og:title" content="How to Use Our Mattress Size Tools" />
         <meta property="og:description" content="Step-by-step guide to our size chart, comparison tool, room calculator, and quiz." />

@@ -152,8 +152,8 @@ const QuizPage = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>Mattress Size Quiz — Find Your Perfect Bed in 60 Seconds | 2025</title>
-        <meta name="description" content="Answer four quick questions about sleepers, height, room size, and budget to receive personalized mattress size recommendations. Free and instant results." />
+        <title>What Mattress Size Do You Need? Take the 60-Second Quiz (2026)</title>
+        <meta name="description" content="Answer four quick questions about who sleeps in the bed, height, room size, and budget — get a personalized mattress size recommendation in under a minute. Free, no sign-up." />
         
         <meta property="og:title" content="Mattress Size Quiz — Personalized Recommendations" />
         <meta property="og:description" content="Answer 4 quick questions and get a personalized mattress size recommendation in under a minute." />
