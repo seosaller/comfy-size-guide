@@ -105,8 +105,8 @@ const PrivacyPage = () => {
                   <h2 className="font-serif text-2xl font-bold mb-4">Contact Us</h2>
                   <p className="text-muted-foreground leading-relaxed">
                     If you have any questions about this Privacy Policy, please contact us at{" "}
-                    <a href="mailto:hello@sleepsize.com" className="text-accent hover:underline">
-                      hello@sleepsize.com
+                    <a href="mailto:hello@kingsizebeddimensions.com" className="text-accent hover:underline">
+                      hello@kingsizebeddimensions.com
                     </a>
                   </p>
                 </section>

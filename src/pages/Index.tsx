@@ -61,7 +61,7 @@ const Index = () => {
     sameAs: [],
     contactPoint: {
       "@type": "ContactPoint",
-      email: "hello@sleepsize.com",
+      email: "hello@kingsizebeddimensions.com",
       contactType: "customer service",
     },
   };

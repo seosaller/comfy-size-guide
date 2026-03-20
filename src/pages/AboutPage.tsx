@@ -112,10 +112,10 @@ const AboutPage = () => {
                 Have questions, suggestions, or feedback? We'd love to hear from you.
               </p>
               <a
-                href="mailto:hello@sleepsize.com"
+                href="mailto:hello@kingsizebeddimensions.com"
                 className="text-accent hover:underline font-medium"
               >
-                hello@sleepsize.com
+                hello@kingsizebeddimensions.com
               </a>
             </div>
           </div>
