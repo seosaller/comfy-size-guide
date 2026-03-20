@@ -55,7 +55,7 @@ const AboutPage = () => {
               <Moon className="w-10 h-10 text-primary-foreground" />
             </div>
             <h1 className="font-serif text-4xl md:text-5xl font-bold text-foreground mb-4">
-              About SleepSize
+              About King Size Bed Dimensions
             </h1>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
               Your trusted resource for mattress size information, comparison tools, and buying guidance.
