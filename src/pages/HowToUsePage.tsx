@@ -58,7 +58,7 @@ const HowToUsePage = () => {
       <Helmet>
         <title>How to Use Our Mattress Size Tools — Step-by-Step Guide</title>
         <meta name="description" content="Learn how to use our interactive mattress size chart, visual comparison, room calculator, and personalized quiz to find the perfect bed for your bedroom." />
-        <link rel="canonical" href="https://www.kingsizebeddimensions.com/how-to-use" />
+        
         <meta property="og:title" content="How to Use Our Mattress Size Tools" />
         <meta property="og:description" content="Step-by-step guide to our size chart, comparison tool, room calculator, and quiz." />
         <meta property="og:type" content="website" />

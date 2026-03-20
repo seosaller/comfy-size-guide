@@ -81,7 +81,7 @@ const KingSizePage = () => {
       <Helmet>
         <title>King Size Bed Dimensions: 76" × 80" (193 × 203 cm) | 2025 Guide</title>
         <meta name="description" content="A King size bed measures 76 × 80 inches (193 × 203 cm), providing 6,080 sq in of sleep surface. Explore room requirements, King vs California King, pros & cons, and whether this size suits your space." />
-        <link rel="canonical" href="https://www.kingsizebeddimensions.com/king-size-bed-dimensions" />
+        
 
         <meta property="og:title" content="King Size Bed Dimensions: 76 × 80 Inches — Full Breakdown" />
         <meta property="og:description" content="Everything about King bed measurements — width, length, room fit, King vs Cal King, and tips for choosing the right mattress." />
