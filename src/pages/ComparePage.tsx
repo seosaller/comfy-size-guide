@@ -34,6 +34,16 @@ const ComparePage = () => {
         <meta name="twitter:title" content="Compare Mattress Sizes — Visual Overlay" />
         <meta name="twitter:description" content="Overlay all US mattress sizes to compare dimensions visually." />
         <meta name="twitter:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            itemListElement: [
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://www.kingsizebeddimensions.com" },
+              { "@type": "ListItem", position: 2, name: "Compare Sizes", item: "https://www.kingsizebeddimensions.com/compare" },
+            ],
+          })}
+        </script>
       </Helmet>
       <Header />
 
