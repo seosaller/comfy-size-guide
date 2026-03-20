@@ -73,7 +73,7 @@ const AboutPage = () => {
                   Buying a mattress should be simple, but navigating the world of mattress sizes can be surprisingly confusing. Twin, Twin XL, Full, Double, Queen, King, California King - what do they all mean, and which one is right for you?
                 </p>
                 <p>
-                  We created SleepSize to cut through the confusion. Our mission is to provide clear, accurate, and easy-to-understand mattress size information that helps you make the right choice for your sleep needs.
+                  We created King Size Bed Dimensions to cut through the confusion. Our mission is to provide clear, accurate, and easy-to-understand mattress size information that helps you make the right choice for your sleep needs.
                 </p>
                 <p>
                   Whether you're buying your first mattress, upgrading to a larger size, or trying to figure out if that King bed will fit in your bedroom, we've got the tools and information you need.
