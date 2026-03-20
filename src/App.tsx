@@ -15,6 +15,7 @@ import AboutPage from "./pages/AboutPage";
 import PrivacyPage from "./pages/PrivacyPage";
 import TermsPage from "./pages/TermsPage";
 import KingSizePage from "./pages/KingSizePage";
+import SitemapPage from "./pages/SitemapPage";
 import CaliforniaKingSizePage from "./pages/CaliforniaKingSizePage";
 import QueenSizePage from "./pages/QueenSizePage";
 import FullSizePage from "./pages/FullSizePage";
