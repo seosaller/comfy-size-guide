@@ -268,6 +268,7 @@ const FullSizePage = () => {
               <p>
                 Not sure which size fits your room? Try our <Link to="/calculator" className="text-accent underline underline-offset-2 hover:text-accent/80">room size calculator</Link> or{" "}
                 <Link to="/compare" className="text-accent underline underline-offset-2 hover:text-accent/80">compare all bed sizes</Link> to find the best match.
+                Our <Link to="/" className="text-accent underline underline-offset-2 hover:text-accent/80">mattress dimensions guide</Link> has every standard size in one place for easy reference.
               </p>
             </div>
           </div>

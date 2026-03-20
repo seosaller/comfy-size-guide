@@ -1,4 +1,5 @@
 import Header from "@/components/Header";
+import { Link } from "react-router-dom";
 import Footer from "@/components/Footer";
 import { mattressSizes } from "@/data/mattressSizes";
 import { useState } from "react";
@@ -54,7 +55,8 @@ const ComparePage = () => {
               Compare Mattress Sizes
             </h1>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Select multiple sizes to see them overlaid and compare dimensions side by side.
+              Select multiple sizes to see them overlaid and compare dimensions side by side. View our{" "}
+              <Link to="/" className="text-accent underline underline-offset-2 hover:text-accent/80">complete bed dimensions guide</Link> for individual size breakdowns.
             </p>
           </div>
 
