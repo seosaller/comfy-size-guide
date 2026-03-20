@@ -27,7 +27,7 @@ const AboutPage = () => {
       <Helmet>
         <title>About Us — King Size Bed Dimensions | Mattress Size Experts</title>
         <meta name="description" content="We provide accurate, verified mattress dimensions and interactive tools to help you find the perfect bed size. Learn about our mission and values." />
-        <link rel="canonical" href="https://www.kingsizebeddimensions.com/about" />
+        
         <meta property="og:title" content="About King Size Bed Dimensions" />
         <meta property="og:description" content="Accurate mattress dimensions and interactive tools to help you choose the right bed size." />
         <meta property="og:type" content="website" />

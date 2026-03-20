@@ -45,7 +45,7 @@ const CalculatorPage = () => {
       <Helmet>
         <title>Room Size Calculator — Will Your Mattress Fit? | 2025</title>
         <meta name="description" content="Enter your bedroom dimensions to instantly see which mattress sizes fit with proper walking clearance. Supports feet and meters for Twin through California King beds." />
-        <link rel="canonical" href="https://www.kingsizebeddimensions.com/calculator" />
+        
         <meta property="og:title" content="Bedroom Size Calculator — Check Mattress Fit Instantly" />
         <meta property="og:description" content="Enter room dimensions and see which mattress sizes fit with comfortable clearance." />
         <meta property="og:type" content="website" />

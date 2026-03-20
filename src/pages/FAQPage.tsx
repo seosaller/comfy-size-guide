@@ -52,7 +52,7 @@ const FAQPage = () => {
       <Helmet>
         <title>Mattress Size FAQ — Common Bed Dimension Questions Answered | 2025</title>
         <meta name="description" content="Answers to the most common mattress size questions: Twin vs Twin XL, King vs California King, room clearance, international sizes, and sheet compatibility." />
-        <link rel="canonical" href="https://www.kingsizebeddimensions.com/faq" />
+        
         <meta property="og:title" content="Mattress Size FAQ — Your Questions Answered" />
         <meta property="og:description" content="Get clear answers to common bed size questions — dimensions, room fit, sheet compatibility, and more." />
         <meta property="og:type" content="website" />

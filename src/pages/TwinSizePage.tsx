@@ -81,7 +81,7 @@ const TwinSizePage = () => {
       <Helmet>
         <title>Twin Bed Dimensions: 38" × 75" (97 × 191 cm) | 2025 Guide</title>
         <meta name="description" content="A Twin bed measures 38 × 75 inches (97 × 191 cm) — the smallest standard mattress. See who it suits, Twin vs Twin XL differences, room requirements, and budget benefits." />
-        <link rel="canonical" href="https://www.kingsizebeddimensions.com/twin-size-bed-dimensions" />
+        
 
         <meta property="og:title" content="Twin Bed Dimensions: 38 × 75 Inches — Compact & Affordable" />
         <meta property="og:description" content="Twin beds measure 38×75 inches. Perfect for children, teens, bunk beds, and small rooms." />

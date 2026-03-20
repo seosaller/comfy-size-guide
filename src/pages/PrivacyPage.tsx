@@ -9,7 +9,7 @@ const PrivacyPage = () => {
         <title>Privacy Policy — King Size Bed Dimensions</title>
         <meta name="description" content="Privacy policy for King Size Bed Dimensions. Learn how we collect, use, and protect your data." />
         <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://www.kingsizebeddimensions.com/privacy" />
+        
         <meta property="og:title" content="Privacy Policy — King Size Bed Dimensions" />
         <meta property="og:description" content="Privacy policy for King Size Bed Dimensions. Learn how we collect, use, and protect your data." />
         <meta property="og:url" content="https://www.kingsizebeddimensions.com/privacy" />

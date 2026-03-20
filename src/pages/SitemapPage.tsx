@@ -47,7 +47,7 @@ const SitemapPage = () => {
       <Helmet>
         <title>Sitemap — King Size Bed Dimensions</title>
         <meta name="description" content="Complete sitemap of King Size Bed Dimensions. Find all pages including mattress size guides, comparison tools, calculators, and FAQs." />
-        <link rel="canonical" href="https://www.kingsizebeddimensions.com/sitemap" />
+        
         <meta property="og:title" content="Sitemap — King Size Bed Dimensions" />
         <meta property="og:description" content="Browse all pages on King Size Bed Dimensions." />
         <meta property="og:type" content="website" />

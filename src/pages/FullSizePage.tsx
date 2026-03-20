@@ -80,7 +80,7 @@ const FullSizePage = () => {
       <Helmet>
         <title>Full/Double Bed Dimensions: 54" × 75" (137 × 191 cm) | 2025 Guide</title>
         <meta name="description" content="A Full (Double) bed measures 54 × 75 inches (137 × 191 cm). Discover who a Full mattress suits best, Full vs Queen comparison, room requirements, and buying tips." />
-        <link rel="canonical" href="https://www.kingsizebeddimensions.com/full-size-bed-dimensions" />
+        
 
         <meta property="og:title" content="Full/Double Bed Dimensions: 54 × 75 Inches — Complete Breakdown" />
         <meta property="og:description" content="Full beds (also called Double) measure 54×75 inches. Great for single adults in compact rooms." />
