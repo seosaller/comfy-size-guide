@@ -305,6 +305,7 @@ const CaliforniaKingSizePage = () => {
                 or <Link to="/twin-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">Twin mattress</Link> (38" × 75") for smaller rooms. 
                 See how all sizes stack up in our <Link to="/compare" className="text-accent underline underline-offset-2 hover:text-accent/80">side-by-side comparison</Link> or try the{" "}
                 <Link to="/calculator" className="text-accent underline underline-offset-2 hover:text-accent/80">bedroom calculator</Link> to check your room's fit.
+                You can also visit our <Link to="/" className="text-accent underline underline-offset-2 hover:text-accent/80">bed dimensions guide</Link> for a complete overview of every mattress size.
               </p>
             </div>
           </div>

@@ -258,6 +258,7 @@ const TwinXLSizePage = () => {
               <p>
                 See all sizes at a glance on our <Link to="/compare" className="text-accent underline underline-offset-2 hover:text-accent/80">bed size comparison page</Link> or check your room fit with the{" "}
                 <Link to="/calculator" className="text-accent underline underline-offset-2 hover:text-accent/80">room calculator</Link>.
+                Head to our <Link to="/" className="text-accent underline underline-offset-2 hover:text-accent/80">full mattress size guide</Link> for a quick rundown of every bed dimension.
               </p>
             </div>
           </div>

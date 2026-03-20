@@ -261,6 +261,7 @@ const TwinSizePage = () => {
                 <Link to="/king-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">King size mattress</Link>. 
                 Explore our <Link to="/compare" className="text-accent underline underline-offset-2 hover:text-accent/80">mattress comparison chart</Link> or{" "}
                 <Link to="/calculator" className="text-accent underline underline-offset-2 hover:text-accent/80">room calculator</Link> for more guidance.
+                See all standard sizes at a glance on our <Link to="/" className="text-accent underline underline-offset-2 hover:text-accent/80">bed size chart homepage</Link>.
               </p>
             </div>
           </div>

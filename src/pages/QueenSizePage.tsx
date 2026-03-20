@@ -289,6 +289,7 @@ const QueenSizePage = () => {
                 or <Link to="/twin-xl-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">Twin XL</Link> (38" × 80") is the most space-efficient option. 
                 Use our <Link to="/compare" className="text-accent underline underline-offset-2 hover:text-accent/80">mattress size comparison chart</Link> or{" "}
                 <Link to="/calculator" className="text-accent underline underline-offset-2 hover:text-accent/80">room calculator</Link> to visualize each size in your bedroom.
+                For a quick reference of all standard dimensions, check our <Link to="/" className="text-accent underline underline-offset-2 hover:text-accent/80">complete bed size chart</Link>.
               </p>
             </div>
           </div>

@@ -264,6 +264,7 @@ const KingSizePage = () => {
                 <Link to="/twin-size-bed-dimensions" className="text-accent underline underline-offset-2 hover:text-accent/80">Twin bed</Link> (38" × 75") may be more practical. 
                 You can also <Link to="/compare" className="text-accent underline underline-offset-2 hover:text-accent/80">compare all mattress sizes</Link> side by side or use our{" "}
                 <Link to="/calculator" className="text-accent underline underline-offset-2 hover:text-accent/80">room size calculator</Link> to see what fits your bedroom.
+                Browse our complete <Link to="/" className="text-accent underline underline-offset-2 hover:text-accent/80">mattress size chart</Link> for a quick overview of every standard bed dimension.
               </p>
             </div>
           </div>
