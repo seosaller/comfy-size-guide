@@ -74,7 +74,7 @@ const TermsPage = () => {
                 <section>
                   <h2 className="font-serif text-2xl font-bold mb-4">Disclaimer</h2>
                   <p className="text-muted-foreground leading-relaxed">
-                    The information provided on SleepSize is for general informational purposes only. While we strive for accuracy, mattress sizes may vary slightly between manufacturers. Always verify dimensions with the specific mattress manufacturer before making a purchase.
+                    The information provided on King Size Bed Dimensions is for general informational purposes only. While we strive for accuracy, mattress sizes may vary slightly between manufacturers. Always verify dimensions with the specific mattress manufacturer before making a purchase.
                   </p>
                 </section>
 
