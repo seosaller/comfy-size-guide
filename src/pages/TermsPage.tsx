@@ -67,7 +67,7 @@ const TermsPage = () => {
                 <section>
                   <h2 className="font-serif text-2xl font-bold mb-4">Intellectual Property</h2>
                   <p className="text-muted-foreground leading-relaxed">
-                    All content on SleepSize, including text, graphics, logos, and tools, is the property of SleepSize and is protected by intellectual property laws. You may not reproduce, distribute, or create derivative works without our express permission.
+                    All content on King Size Bed Dimensions, including text, graphics, logos, and tools, is the property of King Size Bed Dimensions and is protected by intellectual property laws. You may not reproduce, distribute, or create derivative works without our express permission.
                   </p>
                 </section>
 
