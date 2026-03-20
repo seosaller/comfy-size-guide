@@ -46,7 +46,7 @@ const Footer = () => {
             <div className="flex flex-col gap-2 text-sm text-primary-foreground/70">
               <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4" />
-                <span>hello@sleepsize.com</span>
+                <span>hello@kingsizebeddimensions.com</span>
               </div>
               <div className="flex items-center gap-2">
                 <MapPin className="w-4 h-4" />

@@ -82,7 +82,7 @@ const HowToUsePage = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h1 className="font-serif text-4xl md:text-5xl font-bold text-foreground mb-4">
-              How to Use SleepSize
+              How to Use King Size Bed Dimensions
             </h1>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
               Follow these simple steps to find your perfect mattress size. Our tools make it easy to compare, calculate, and decide with confidence.

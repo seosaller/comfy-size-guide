@@ -55,7 +55,7 @@ const AboutPage = () => {
               <Moon className="w-10 h-10 text-primary-foreground" />
             </div>
             <h1 className="font-serif text-4xl md:text-5xl font-bold text-foreground mb-4">
-              About SleepSize
+              About King Size Bed Dimensions
             </h1>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
               Your trusted resource for mattress size information, comparison tools, and buying guidance.
@@ -73,7 +73,7 @@ const AboutPage = () => {
                   Buying a mattress should be simple, but navigating the world of mattress sizes can be surprisingly confusing. Twin, Twin XL, Full, Double, Queen, King, California King - what do they all mean, and which one is right for you?
                 </p>
                 <p>
-                  We created SleepSize to cut through the confusion. Our mission is to provide clear, accurate, and easy-to-understand mattress size information that helps you make the right choice for your sleep needs.
+                  We created King Size Bed Dimensions to cut through the confusion. Our mission is to provide clear, accurate, and easy-to-understand mattress size information that helps you make the right choice for your sleep needs.
                 </p>
                 <p>
                   Whether you're buying your first mattress, upgrading to a larger size, or trying to figure out if that King bed will fit in your bedroom, we've got the tools and information you need.
@@ -112,10 +112,10 @@ const AboutPage = () => {
                 Have questions, suggestions, or feedback? We'd love to hear from you.
               </p>
               <a
-                href="mailto:hello@sleepsize.com"
+                href="mailto:hello@kingsizebeddimensions.com"
                 className="text-accent hover:underline font-medium"
               >
-                hello@sleepsize.com
+                hello@kingsizebeddimensions.com
               </a>
             </div>
           </div>

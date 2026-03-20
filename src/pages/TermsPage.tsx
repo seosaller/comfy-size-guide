@@ -44,14 +44,14 @@ const TermsPage = () => {
                 <section>
                   <h2 className="font-serif text-2xl font-bold mb-4">Agreement to Terms</h2>
                   <p className="text-muted-foreground leading-relaxed">
-                    By accessing and using SleepSize, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our website or services.
+                    By accessing and using King Size Bed Dimensions, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our website or services.
                   </p>
                 </section>
 
                 <section>
                   <h2 className="font-serif text-2xl font-bold mb-4">Use of Our Service</h2>
                   <p className="text-muted-foreground leading-relaxed mb-4">
-                    SleepSize provides mattress size information and comparison tools for educational purposes. You agree to use our services only for lawful purposes and in accordance with these terms.
+                    King Size Bed Dimensions provides mattress size information and comparison tools for educational purposes. You agree to use our services only for lawful purposes and in accordance with these terms.
                   </p>
                   <p className="text-muted-foreground leading-relaxed">
                     You may not:
@@ -67,21 +67,21 @@ const TermsPage = () => {
                 <section>
                   <h2 className="font-serif text-2xl font-bold mb-4">Intellectual Property</h2>
                   <p className="text-muted-foreground leading-relaxed">
-                    All content on SleepSize, including text, graphics, logos, and tools, is the property of SleepSize and is protected by intellectual property laws. You may not reproduce, distribute, or create derivative works without our express permission.
+                    All content on King Size Bed Dimensions, including text, graphics, logos, and tools, is the property of King Size Bed Dimensions and is protected by intellectual property laws. You may not reproduce, distribute, or create derivative works without our express permission.
                   </p>
                 </section>
 
                 <section>
                   <h2 className="font-serif text-2xl font-bold mb-4">Disclaimer</h2>
                   <p className="text-muted-foreground leading-relaxed">
-                    The information provided on SleepSize is for general informational purposes only. While we strive for accuracy, mattress sizes may vary slightly between manufacturers. Always verify dimensions with the specific mattress manufacturer before making a purchase.
+                    The information provided on King Size Bed Dimensions is for general informational purposes only. While we strive for accuracy, mattress sizes may vary slightly between manufacturers. Always verify dimensions with the specific mattress manufacturer before making a purchase.
                   </p>
                 </section>
 
                 <section>
                   <h2 className="font-serif text-2xl font-bold mb-4">Limitation of Liability</h2>
                   <p className="text-muted-foreground leading-relaxed">
-                    SleepSize and its operators shall not be liable for any indirect, incidental, special, or consequential damages arising from your use of our website or services. Our total liability shall not exceed the amount you paid to use our services (if any).
+                    King Size Bed Dimensions and its operators shall not be liable for any indirect, incidental, special, or consequential damages arising from your use of our website or services. Our total liability shall not exceed the amount you paid to use our services (if any).
                   </p>
                 </section>
 
@@ -110,8 +110,8 @@ const TermsPage = () => {
                   <h2 className="font-serif text-2xl font-bold mb-4">Contact Us</h2>
                   <p className="text-muted-foreground leading-relaxed">
                     If you have any questions about these Terms of Service, please contact us at{" "}
-                    <a href="mailto:hello@sleepsize.com" className="text-accent hover:underline">
-                      hello@sleepsize.com
+                    <a href="mailto:hello@kingsizebeddimensions.com" className="text-accent hover:underline">
+                      hello@kingsizebeddimensions.com
                     </a>
                   </p>
                 </section>

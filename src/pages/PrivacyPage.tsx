@@ -44,7 +44,7 @@ const PrivacyPage = () => {
                 <section>
                   <h2 className="font-serif text-2xl font-bold mb-4">Introduction</h2>
                   <p className="text-muted-foreground leading-relaxed">
-                    Welcome to SleepSize. We respect your privacy and are committed to protecting your personal data. This privacy policy explains how we collect, use, and safeguard your information when you visit our website.
+                    Welcome to King Size Bed Dimensions. We respect your privacy and are committed to protecting your personal data. This privacy policy explains how we collect, use, and safeguard your information when you visit our website.
                   </p>
                 </section>
 
@@ -105,8 +105,8 @@ const PrivacyPage = () => {
                   <h2 className="font-serif text-2xl font-bold mb-4">Contact Us</h2>
                   <p className="text-muted-foreground leading-relaxed">
                     If you have any questions about this Privacy Policy, please contact us at{" "}
-                    <a href="mailto:hello@sleepsize.com" className="text-accent hover:underline">
-                      hello@sleepsize.com
+                    <a href="mailto:hello@kingsizebeddimensions.com" className="text-accent hover:underline">
+                      hello@kingsizebeddimensions.com
                     </a>
                   </p>
                 </section>
