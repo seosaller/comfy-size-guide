@@ -165,6 +165,16 @@ const QuizPage = () => {
         <meta name="twitter:title" content="Mattress Size Quiz — Find Your Perfect Bed" />
         <meta name="twitter:description" content="4 quick questions to find your ideal mattress size. Free instant results." />
         <meta name="twitter:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            itemListElement: [
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://www.kingsizebeddimensions.com" },
+              { "@type": "ListItem", position: 2, name: "Mattress Size Quiz", item: "https://www.kingsizebeddimensions.com/quiz" },
+            ],
+          })}
+        </script>
       </Helmet>
       <Header />
 

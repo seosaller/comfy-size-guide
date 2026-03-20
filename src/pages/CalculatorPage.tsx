@@ -56,6 +56,16 @@ const CalculatorPage = () => {
         <meta name="twitter:title" content="Room Size Calculator — Will Your Mattress Fit?" />
         <meta name="twitter:description" content="Enter your room dimensions to find out which mattress sizes fit comfortably." />
         <meta name="twitter:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            itemListElement: [
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://www.kingsizebeddimensions.com" },
+              { "@type": "ListItem", position: 2, name: "Room Calculator", item: "https://www.kingsizebeddimensions.com/calculator" },
+            ],
+          })}
+        </script>
       </Helmet>
       <Header />
 

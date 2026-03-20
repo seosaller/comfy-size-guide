@@ -15,6 +15,16 @@ const TermsPage = () => {
         <meta property="og:url" content="https://www.kingsizebeddimensions.com/terms" />
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="King Size Bed Dimensions" />
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            itemListElement: [
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://www.kingsizebeddimensions.com" },
+              { "@type": "ListItem", position: 2, name: "Terms of Service", item: "https://www.kingsizebeddimensions.com/terms" },
+            ],
+          })}
+        </script>
       </Helmet>
       <Header />
 
