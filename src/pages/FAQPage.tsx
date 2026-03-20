@@ -94,7 +94,8 @@ const FAQPage = () => {
               Frequently Asked Questions
             </h1>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Find answers to common questions about mattress sizes, room requirements, and choosing the right bed.
+              Find answers to common questions about mattress sizes, room requirements, and choosing the right bed. For exact measurements, visit our{" "}
+              <Link to="/" className="text-accent underline underline-offset-2 hover:text-accent/80">mattress size chart</Link>.
             </p>
           </div>
 
