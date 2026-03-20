@@ -77,8 +77,8 @@ const TwinXLSizePage = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>Twin XL Bed Dimensions: 38" × 80" (97 × 203 cm) | 2025 Guide</title>
-        <meta name="description" content="A Twin XL bed measures 38 × 80 inches (97 × 203 cm) — 5 inches longer than a standard Twin and the default college dorm size. Learn room requirements and how two Twin XLs equal one King." />
+        <title>Twin XL Bed Dimensions — 38×80 Inches, the College Dorm Standard (2026)</title>
+        <meta name="description" content="Twin XL is 38×80 inches (97×203 cm) — same width as Twin but 5 inches longer. Default dorm mattress size. Two Twin XLs side by side equal one King. Room fit and sheet sizing covered." />
         
 
         <meta property="og:title" content="Twin XL Bed Dimensions: 38 × 80 Inches — Dorm Standard" />

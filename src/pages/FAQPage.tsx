@@ -50,8 +50,8 @@ const FAQPage = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>Mattress Size FAQ — Common Bed Dimension Questions Answered | 2025</title>
-        <meta name="description" content="Answers to the most common mattress size questions: Twin vs Twin XL, King vs California King, room clearance, international sizes, and sheet compatibility." />
+        <title>Mattress Size Questions Answered — Bed Dimensions FAQ (2026)</title>
+        <meta name="description" content="Straight answers to the most searched bed size questions: King vs Cal King, Twin vs Twin XL, what fits a 10×10 room, do Full and Double mean the same thing, and more." />
         
         <meta property="og:title" content="Mattress Size FAQ — Your Questions Answered" />
         <meta property="og:description" content="Get clear answers to common bed size questions — dimensions, room fit, sheet compatibility, and more." />
