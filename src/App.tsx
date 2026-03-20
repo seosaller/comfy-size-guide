@@ -15,6 +15,7 @@ import AboutPage from "./pages/AboutPage";
 import PrivacyPage from "./pages/PrivacyPage";
 import TermsPage from "./pages/TermsPage";
 import KingSizePage from "./pages/KingSizePage";
+import SitemapPage from "./pages/SitemapPage";
 import CaliforniaKingSizePage from "./pages/CaliforniaKingSizePage";
 import QueenSizePage from "./pages/QueenSizePage";
 import FullSizePage from "./pages/FullSizePage";
@@ -50,6 +51,7 @@ const App = () => (
               <Route path="/full-size-bed-dimensions" element={<FullSizePage />} />
               <Route path="/twin-size-bed-dimensions" element={<TwinSizePage />} />
               <Route path="/twin-xl-size-bed-dimensions" element={<TwinXLSizePage />} />
+              <Route path="/sitemap" element={<SitemapPage />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
           </BrowserRouter>
