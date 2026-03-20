@@ -81,7 +81,7 @@ const TermsPage = () => {
                 <section>
                   <h2 className="font-serif text-2xl font-bold mb-4">Limitation of Liability</h2>
                   <p className="text-muted-foreground leading-relaxed">
-                    SleepSize and its operators shall not be liable for any indirect, incidental, special, or consequential damages arising from your use of our website or services. Our total liability shall not exceed the amount you paid to use our services (if any).
+                    King Size Bed Dimensions and its operators shall not be liable for any indirect, incidental, special, or consequential damages arising from your use of our website or services. Our total liability shall not exceed the amount you paid to use our services (if any).
                   </p>
                 </section>
 
