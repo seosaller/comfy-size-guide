@@ -51,6 +51,7 @@ const App = () => (
               <Route path="/full-size-bed-dimensions" element={<FullSizePage />} />
               <Route path="/twin-size-bed-dimensions" element={<TwinSizePage />} />
               <Route path="/twin-xl-size-bed-dimensions" element={<TwinXLSizePage />} />
+              <Route path="/sitemap" element={<SitemapPage />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
           </BrowserRouter>
