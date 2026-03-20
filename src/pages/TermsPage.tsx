@@ -44,7 +44,7 @@ const TermsPage = () => {
                 <section>
                   <h2 className="font-serif text-2xl font-bold mb-4">Agreement to Terms</h2>
                   <p className="text-muted-foreground leading-relaxed">
-                    By accessing and using SleepSize, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our website or services.
+                    By accessing and using King Size Bed Dimensions, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our website or services.
                   </p>
                 </section>
 
