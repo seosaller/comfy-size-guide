@@ -254,8 +254,8 @@ const QuizPage = () => {
               </div>
 
               {/* Question */}
-              <div className="bg-card rounded-2xl border border-border p-8 md:p-12">
-                <h1 className="font-serif text-2xl md:text-3xl font-bold text-foreground mb-8 text-center">
+              <div className="bg-card rounded-xl sm:rounded-2xl border border-border p-4 sm:p-8 md:p-12">
+                <h1 className="font-serif text-xl sm:text-2xl md:text-3xl font-bold text-foreground mb-6 sm:mb-8 text-center">
                   {currentQuestion.question}
                 </h1>
 
