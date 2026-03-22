@@ -154,7 +154,7 @@ const AIOverview = ({
 
         {/* Key Facts Box - AI Optimized */}
         <div className="bg-background/80 backdrop-blur-sm rounded-xl p-3 sm:p-5 mb-4 sm:mb-6 border border-border/50">
-          <p className="text-foreground leading-relaxed mb-4">
+          <p className="text-sm sm:text-base text-foreground leading-relaxed mb-3 sm:mb-4">
             A <strong>{sizeName.toLowerCase()} size bed</strong> measures <strong>{widthInches} inches wide by {lengthInches} inches long</strong> ({widthCm} × {lengthCm} cm), 
             offering {surfaceAreaSqIn.toLocaleString()} square inches of sleeping space. 
             {description}
