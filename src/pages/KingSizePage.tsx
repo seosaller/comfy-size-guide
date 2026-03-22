@@ -133,6 +133,7 @@ const KingSizePage = () => {
           ]} />
 
           {/* AI Overview Section */}
+          <div id="quick-answer">
           <AIOverview
             sizeName="King"
             widthInches={76}
