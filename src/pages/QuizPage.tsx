@@ -154,6 +154,8 @@ const QuizPage = () => {
       <Helmet>
         <title>What Mattress Size Do You Need? Take the 60-Second Quiz (2026)</title>
         <meta name="description" content="Answer four quick questions about who sleeps in the bed, height, room size, and budget — get a personalized mattress size recommendation in under a minute. Free, no sign-up." />
+        <link rel="alternate" hrefLang="en" href="https://www.kingsizebeddimensions.com/quiz" />
+        <link rel="alternate" hrefLang="x-default" href="https://www.kingsizebeddimensions.com/quiz" />
         
         <meta property="og:title" content="Mattress Size Quiz — Personalized Recommendations" />
         <meta property="og:description" content="Answer 4 quick questions and get a personalized mattress size recommendation in under a minute." />
@@ -165,6 +167,59 @@ const QuizPage = () => {
         <meta name="twitter:title" content="Mattress Size Quiz — Find Your Perfect Bed" />
         <meta name="twitter:description" content="4 quick questions to find your ideal mattress size. Free instant results." />
         <meta name="twitter:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
+
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "@id": "https://www.kingsizebeddimensions.com/quiz",
+            url: "https://www.kingsizebeddimensions.com/quiz",
+            name: "Mattress Size Quiz — Find Your Perfect Bed Size",
+            description: "Answer four quick questions about who sleeps in the bed, height, room size, and budget — get a personalized mattress size recommendation in under a minute.",
+            isPartOf: {
+              "@type": "WebSite",
+              "@id": "https://www.kingsizebeddimensions.com/#website",
+              name: "King Size Bed Dimensions",
+              url: "https://www.kingsizebeddimensions.com",
+            },
+            speakable: {
+              "@type": "SpeakableSpecification",
+              cssSelector: ["h1", ".quiz-description"],
+            },
+            lastReviewed: "2026-03-22",
+            inLanguage: "en-US",
+          })}
+        </script>
+
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Quiz",
+            name: "What Mattress Size Do You Need?",
+            description: "A 4-question interactive quiz that recommends the ideal mattress size based on sleeper count, height, room dimensions, and budget preferences.",
+            about: {
+              "@type": "Thing",
+              name: "Mattress Size Selection",
+            },
+            educationalAlignment: {
+              "@type": "AlignmentObject",
+              alignmentType: "teaches",
+              targetName: "Choosing the right mattress size for your needs",
+            },
+            hasPart: questions.map((q, i) => ({
+              "@type": "Question",
+              position: i + 1,
+              name: q.question,
+              answerCount: q.options.length,
+              suggestedAnswer: q.options.map((opt) => ({
+                "@type": "Answer",
+                text: opt.label,
+                ...(opt.description ? { description: opt.description } : {}),
+              })),
+            })),
+          })}
+        </script>
+
         <script type="application/ld+json">
           {JSON.stringify({
             "@context": "https://schema.org",
