@@ -147,7 +147,7 @@ const AIOverview = ({
       >
         <div className="flex items-center gap-2 mb-4">
           <div className="w-2 h-2 bg-accent rounded-full animate-pulse" />
-          <h2 className="font-serif text-xl md:text-2xl font-bold text-foreground">
+          <h2 className="font-serif text-lg sm:text-xl md:text-2xl font-bold text-foreground">
             Quick Answer: {sizeName} Bed Dimensions
           </h2>
         </div>
