@@ -81,7 +81,8 @@ const KingSizePage = () => {
       <Helmet>
         <title>King Size Bed Dimensions — 76×80 Inches Measured & Explained (2026)</title>
         <meta name="description" content="A King bed is 76 inches wide and 80 inches long (193×203 cm). That's 6,080 sq inches of sleep surface — equal to two Twin XLs. Room size, frame clearance, and King vs Cal King compared." />
-        
+        <link rel="alternate" hrefLang="en" href="https://www.kingsizebeddimensions.com/king-size-bed-dimensions" />
+        <link rel="alternate" hrefLang="x-default" href="https://www.kingsizebeddimensions.com/king-size-bed-dimensions" />
 
         <meta property="og:title" content="King Size Bed Dimensions: 76 × 80 Inches — Full Breakdown" />
         <meta property="og:description" content="Everything about King bed measurements — width, length, room fit, King vs Cal King, and tips for choosing the right mattress." />

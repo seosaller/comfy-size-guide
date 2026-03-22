@@ -24,7 +24,8 @@ const ComparePage = () => {
       <Helmet>
         <title>Compare Mattress Sizes Visually — Twin to King Side by Side (2026)</title>
         <meta name="description" content="See every US bed size overlaid to scale in one view. Toggle Twin, Full, Queen, King & Cal King on and off to compare width, length, and surface area instantly." />
-        
+        <link rel="alternate" hrefLang="en" href="https://www.kingsizebeddimensions.com/compare" />
+        <link rel="alternate" hrefLang="x-default" href="https://www.kingsizebeddimensions.com/compare" />
         <meta property="og:title" content="Compare All Mattress Sizes — Visual Overlay Tool" />
         <meta property="og:description" content="See every US mattress size overlaid to scale. Compare Twin through California King dimensions instantly." />
         <meta property="og:type" content="website" />

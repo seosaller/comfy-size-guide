@@ -80,7 +80,8 @@ const FullSizePage = () => {
       <Helmet>
         <title>Full/Double Bed Dimensions — 54×75 Inches Explained (2026 Guide)</title>
         <meta name="description" content="A Full (Double) mattress is 54 inches wide and 75 inches long (137×191 cm). Solid pick for solo sleepers who want extra room. Full vs Queen comparison, minimum room size, and sheet fit covered." />
-        
+        <link rel="alternate" hrefLang="en" href="https://www.kingsizebeddimensions.com/full-size-bed-dimensions" />
+        <link rel="alternate" hrefLang="x-default" href="https://www.kingsizebeddimensions.com/full-size-bed-dimensions" />
 
         <meta property="og:title" content="Full/Double Bed Dimensions: 54 × 75 Inches — Complete Breakdown" />
         <meta property="og:description" content="Full beds (also called Double) measure 54×75 inches. Great for single adults in compact rooms." />

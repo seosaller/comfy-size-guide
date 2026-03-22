@@ -53,7 +53,8 @@ const FAQPage = () => {
       <Helmet>
         <title>Mattress Size Questions Answered — Bed Dimensions FAQ (2026)</title>
         <meta name="description" content="Straight answers to the most searched bed size questions: King vs Cal King, Twin vs Twin XL, what fits a 10×10 room, do Full and Double mean the same thing, and more." />
-        
+        <link rel="alternate" hrefLang="en" href="https://www.kingsizebeddimensions.com/faq" />
+        <link rel="alternate" hrefLang="x-default" href="https://www.kingsizebeddimensions.com/faq" />
         <meta property="og:title" content="Mattress Size FAQ — Your Questions Answered" />
         <meta property="og:description" content="Get clear answers to common bed size questions — dimensions, room fit, sheet compatibility, and more." />
         <meta property="og:type" content="website" />

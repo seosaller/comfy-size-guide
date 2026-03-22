@@ -80,7 +80,8 @@ const QueenSizePage = () => {
       <Helmet>
         <title>Queen Bed Dimensions — 60×80 Inches, America's Best-Selling Size (2026)</title>
         <meta name="description" content="Queen beds are 60 inches wide by 80 inches long (152×203 cm), giving each partner 30 inches of personal width. Fits bedrooms 10×10 ft and up. Queen vs King and Full comparisons included." />
-        
+        <link rel="alternate" hrefLang="en" href="https://www.kingsizebeddimensions.com/queen-size-bed-dimensions" />
+        <link rel="alternate" hrefLang="x-default" href="https://www.kingsizebeddimensions.com/queen-size-bed-dimensions" />
 
         <meta property="og:title" content="Queen Size Bed Dimensions: 60 × 80 Inches — America's #1 Mattress" />
         <meta property="og:description" content="Queen beds measure 60 × 80 inches, fitting rooms 10×10 ft and up. See comparisons, room fit tips, and pros & cons." />
