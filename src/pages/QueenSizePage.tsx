@@ -251,7 +251,7 @@ const QueenSizePage = () => {
           </div>
 
           {/* Pros and Cons */}
-          <div className="grid md:grid-cols-2 gap-8 mb-12">
+          <div id="pros-cons" className="grid md:grid-cols-2 gap-8 mb-12">
             <div className="bg-green-500/5 rounded-xl border border-green-500/20 p-8">
               <h2 className="font-serif text-2xl font-bold text-foreground mb-6">
                 ✓ Pros
