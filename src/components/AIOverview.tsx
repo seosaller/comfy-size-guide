@@ -34,7 +34,38 @@ const AIOverview = ({
   faqs,
   relatedSizes = [],
 }: AIOverviewProps) => {
-  // JSON-LD Schema for Article (Informational content about mattress size)
+  const siteBase = "https://www.kingsizebeddimensions.com";
+  const pageSlug = `${sizeName.toLowerCase().replace(/\s+/g, "-").replace("/", "")}-size-bed-dimensions`;
+  const pageUrl = `${siteBase}/${pageSlug}`;
+
+  // JSON-LD Schema for WebPage with isPartOf
+  const webPageSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": pageUrl,
+    url: pageUrl,
+    name: `${sizeName} Size Bed Dimensions — Complete Guide`,
+    description: description,
+    isPartOf: {
+      "@type": "WebSite",
+      "@id": `${siteBase}/#website`,
+      name: "King Size Bed Dimensions",
+      url: siteBase,
+    },
+    about: {
+      "@type": "Thing",
+      name: `${sizeName} Size Mattress`,
+      description: `Standard ${sizeName.toLowerCase()} mattress measuring ${widthInches}" × ${lengthInches}" (${widthCm} × ${lengthCm} cm)`,
+    },
+    speakable: {
+      "@type": "SpeakableSpecification",
+      cssSelector: ["[aria-label='Quick Facts Overview']"],
+    },
+    lastReviewed: "2026-03-22",
+    inLanguage: "en-US",
+  };
+
+  // JSON-LD Schema for Article
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -43,16 +74,16 @@ const AIOverview = ({
     author: {
       "@type": "Organization",
       name: "King Size Bed Dimensions",
-      url: "https://www.kingsizebeddimensions.com",
+      url: siteBase,
     },
     publisher: {
       "@type": "Organization",
       name: "King Size Bed Dimensions",
-      url: "https://www.kingsizebeddimensions.com",
+      url: siteBase,
     },
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": `https://www.kingsizebeddimensions.com/${sizeName.toLowerCase().replace(/\s+/g, "-").replace("/", "")}-size-bed-dimensions`,
+      "@id": pageUrl,
     },
   };
 
@@ -60,6 +91,7 @@ const AIOverview = ({
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
+    "@id": `${pageUrl}#faq`,
     mainEntity: faqs.map((faq) => ({
       "@type": "Question",
       name: faq.question,
@@ -79,19 +111,19 @@ const AIOverview = ({
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://www.kingsizebeddimensions.com",
+        item: siteBase,
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Bed Sizes",
-        item: "https://www.kingsizebeddimensions.com/compare",
+        item: `${siteBase}/compare`,
       },
       {
         "@type": "ListItem",
         position: 3,
         name: `${sizeName} Size`,
-        item: `https://www.kingsizebeddimensions.com/${sizeName.toLowerCase().replace(/\s+/g, "-").replace("/", "")}-size-bed-dimensions`,
+        item: pageUrl,
       },
     ],
   };
@@ -102,6 +134,7 @@ const AIOverview = ({
   return (
     <>
       <Helmet>
+        <script type="application/ld+json">{JSON.stringify(webPageSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
