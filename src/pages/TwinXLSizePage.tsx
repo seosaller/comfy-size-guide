@@ -120,7 +120,18 @@ const TwinXLSizePage = () => {
             </p>
           </div>
 
+          <TableOfContents items={[
+            { id: "quick-answer", label: "Quick Answer & Key Facts" },
+            { id: "visual", label: "Bed Size Visual" },
+            { id: "specifications", label: "Twin XL Specifications" },
+            { id: "dimensions", label: "Dimensions in All Units" },
+            { id: "pros-cons", label: "Pros & Cons" },
+            { id: "comparisons", label: "Size Comparisons" },
+            { id: "recommendation", label: "Get a Recommendation" },
+          ]} />
+
           {/* AI Overview Section */}
+          <div id="quick-answer">
           <AIOverview
             sizeName="Twin XL"
             widthInches={38}
