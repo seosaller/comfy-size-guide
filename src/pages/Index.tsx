@@ -66,6 +66,33 @@ const Index = () => {
     },
   };
 
+  const siteBase = "https://www.kingsizebeddimensions.com";
+
+  const homePageSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${siteBase}/`,
+    url: `${siteBase}/`,
+    name: "Bed Dimensions Guide 2026 — King, Queen, Twin & All Mattress Sizes",
+    description: "Every standard US mattress size broken down — King (76×80), Queen (60×80), Full, Twin & Cal King. Dimensions in inches, feet, and CM with free room calculator and visual comparison.",
+    isPartOf: {
+      "@type": "WebSite",
+      "@id": `${siteBase}/#website`,
+      name: "King Size Bed Dimensions",
+      url: siteBase,
+    },
+    speakable: {
+      "@type": "SpeakableSpecification",
+      cssSelector: [
+        "h1",
+        ".hero-description",
+        "[aria-label='Mattress Size Quick Facts']",
+      ],
+    },
+    lastReviewed: "2026-03-22",
+    inLanguage: "en-US",
+  };
+
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -74,7 +101,7 @@ const Index = () => {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://www.kingsizebeddimensions.com",
+        item: siteBase,
       },
     ],
   };
@@ -210,11 +237,12 @@ const Index = () => {
         <meta property="og:site_name" content="King Size Bed Dimensions" />
 
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="King Size Bed Dimensions — Mattress Size Chart 2025" />
+        <meta name="twitter:title" content="King Size Bed Dimensions — Mattress Size Chart 2026" />
         <meta name="twitter:description" content="Accurate dimensions for every US mattress size. Interactive visual comparison and room calculator." />
         <meta name="twitter:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
         <meta name="twitter:image:alt" content="All US mattress sizes compared side by side with dimensions" />
 
+        <script type="application/ld+json">{JSON.stringify(homePageSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(websiteSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(organizationSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
