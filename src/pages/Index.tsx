@@ -225,8 +225,8 @@ const Index = () => {
         <meta name="description" content="Every standard US mattress size broken down — King (76×80), Queen (60×80), Full, Twin & Cal King. Dimensions in inches, feet, and CM with free room calculator and visual comparison." />
         <meta name="keywords" content="king size bed dimensions, mattress size chart 2026, bed dimensions in inches, queen vs king mattress, california king size, twin xl dimensions, mattress comparison" />
         <link rel="canonical" href="https://www.kingsizebeddimensions.com/" />
-        <link rel="alternate" hreflang="en" href="https://www.kingsizebeddimensions.com/" />
-        <link rel="alternate" hreflang="x-default" href="https://www.kingsizebeddimensions.com/" />
+        <link rel="alternate" hrefLang="en" href="https://www.kingsizebeddimensions.com/" />
+        <link rel="alternate" hrefLang="x-default" href="https://www.kingsizebeddimensions.com/" />
 
         <meta property="og:title" content="Bed Dimensions Guide 2026 — Every Mattress Size Measured" />
         <meta property="og:description" content="King, Queen, Full, Twin & Cal King — all dimensions in inches, feet, and CM. Free room calculator and visual comparison tools." />
