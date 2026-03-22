@@ -60,6 +60,50 @@ const CalculatorPage = () => {
         <script type="application/ld+json">
           {JSON.stringify({
             "@context": "https://schema.org",
+            "@type": "WebPage",
+            "@id": "https://www.kingsizebeddimensions.com/calculator",
+            url: "https://www.kingsizebeddimensions.com/calculator",
+            name: "Bedroom Size Calculator — Will Your Mattress Fit?",
+            description: "Plug in your bedroom dimensions in feet or meters and instantly see which mattress sizes fit with proper walking clearance. Works for Twin through California King.",
+            isPartOf: {
+              "@type": "WebSite",
+              "@id": "https://www.kingsizebeddimensions.com/#website",
+              name: "King Size Bed Dimensions",
+              url: "https://www.kingsizebeddimensions.com",
+            },
+            speakable: {
+              "@type": "SpeakableSpecification",
+              cssSelector: ["h1"],
+            },
+            lastReviewed: "2026-03-22",
+            inLanguage: "en-US",
+          })}
+        </script>
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "SoftwareApplication",
+            name: "Bedroom Mattress Fit Calculator",
+            description: "Free interactive tool that checks whether Twin, Full, Queen, King, or California King mattresses fit your room with proper walking clearance around the bed.",
+            url: "https://www.kingsizebeddimensions.com/calculator",
+            applicationCategory: "UtilitiesApplication",
+            operatingSystem: "Web browser",
+            offers: {
+              "@type": "Offer",
+              price: "0",
+              priceCurrency: "USD",
+            },
+            featureList: "Room dimension input in feet or meters, Walking clearance calculation, Nightstand space allowance, Fit rating for all 6 US mattress sizes",
+            author: {
+              "@type": "Organization",
+              name: "King Size Bed Dimensions",
+              url: "https://www.kingsizebeddimensions.com",
+            },
+          })}
+        </script>
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             itemListElement: [
               { "@type": "ListItem", position: 1, name: "Home", item: "https://www.kingsizebeddimensions.com" },
