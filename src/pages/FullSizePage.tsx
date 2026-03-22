@@ -2,6 +2,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import BedVisual from "@/components/BedVisual";
 import AIOverview from "@/components/AIOverview";
+import TableOfContents from "@/components/TableOfContents";
 import { getMattressSizeById } from "@/data/mattressSizes";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
@@ -120,7 +121,18 @@ const FullSizePage = () => {
             </p>
           </div>
 
+          <TableOfContents items={[
+            { id: "quick-answer", label: "Quick Answer & Key Facts" },
+            { id: "visual", label: "Bed Size Visual" },
+            { id: "specifications", label: "Full/Double Specifications" },
+            { id: "dimensions", label: "Dimensions in All Units" },
+            { id: "pros-cons", label: "Pros & Cons" },
+            { id: "comparisons", label: "Size Comparisons" },
+            { id: "recommendation", label: "Get a Recommendation" },
+          ]} />
+
           {/* AI Overview Section */}
+          <div id="quick-answer">
           <AIOverview
             sizeName="Full/Double"
             widthInches={54}
@@ -135,9 +147,10 @@ const FullSizePage = () => {
             faqs={faqs}
             relatedSizes={relatedSizes}
           />
+          </div>
 
           {/* Bed Visual */}
-          <div className="flex justify-center mb-12">
+          <div id="visual" className="flex justify-center mb-12">
             <div className="bg-card rounded-2xl border border-border p-8 shadow-soft">
               <BedVisual size={size} />
             </div>
@@ -173,7 +186,7 @@ const FullSizePage = () => {
           </div>
 
           {/* Detailed Info */}
-          <div className="grid lg:grid-cols-2 gap-8 mb-12">
+          <div id="specifications" className="grid lg:grid-cols-2 gap-8 mb-12">
             <div className="bg-card rounded-xl border border-border p-8">
               <h2 className="font-serif text-2xl font-bold text-foreground mb-6">
                 Full Size Specifications
@@ -188,7 +201,7 @@ const FullSizePage = () => {
               </ul>
             </div>
 
-            <div className="bg-card rounded-xl border border-border p-8">
+            <div id="dimensions" className="bg-card rounded-xl border border-border p-8">
               <h2 className="font-serif text-2xl font-bold text-foreground mb-6">
                 Dimensions in All Units
               </h2>
@@ -218,7 +231,7 @@ const FullSizePage = () => {
           </div>
 
           {/* Pros and Cons */}
-          <div className="grid md:grid-cols-2 gap-8 mb-12">
+          <div id="pros-cons" className="grid md:grid-cols-2 gap-8 mb-12">
             <div className="bg-green-500/5 rounded-xl border border-green-500/20 p-8">
               <h2 className="font-serif text-2xl font-bold text-foreground mb-6">
                 ✓ Pros
@@ -248,7 +261,7 @@ const FullSizePage = () => {
           </div>
 
           {/* Internal Linking Section */}
-          <div className="bg-card rounded-xl border border-border p-8 mb-12">
+          <div id="comparisons" className="bg-card rounded-xl border border-border p-8 mb-12">
             <h2 className="font-serif text-2xl font-bold text-foreground mb-6">
               Full/Double vs Other Mattress Sizes
             </h2>
@@ -275,7 +288,7 @@ const FullSizePage = () => {
           </div>
 
           {/* CTA */}
-          <div className="bg-secondary/30 rounded-2xl p-8 md:p-12 text-center">
+          <div id="recommendation" className="bg-secondary/30 rounded-2xl p-8 md:p-12 text-center">
             <h2 className="font-serif text-2xl md:text-3xl font-bold text-foreground mb-4">
               Is Full Size Right For You?
             </h2>
