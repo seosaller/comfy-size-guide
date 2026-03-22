@@ -175,7 +175,7 @@ const TwinXLSizePage = () => {
           </div>
 
           {/* Detailed Info */}
-          <div className="grid lg:grid-cols-2 gap-8 mb-12">
+          <div id="specifications" className="grid lg:grid-cols-2 gap-8 mb-12">
             <div className="bg-card rounded-xl border border-border p-8">
               <h2 className="font-serif text-2xl font-bold text-foreground mb-6">
                 Twin XL Size Specifications
