@@ -259,7 +259,7 @@ const Index = () => {
           <div className="absolute inset-0 bg-gradient-to-b from-secondary/50 to-transparent" />
           <div className="container mx-auto px-4 relative">
             <div className="text-center max-w-3xl mx-auto mb-6 animate-slide-up">
-              <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-4 leading-tight">
+              <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-4 leading-tight">
                 Find Your Perfect{" "}
                 <span className="text-accent">Mattress Size</span>
               </h1>
