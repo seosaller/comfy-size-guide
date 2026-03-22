@@ -161,22 +161,22 @@ const AIOverview = ({
           </p>
           
           {/* Dimensions Summary */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-4">
-            <div className="text-center p-3 bg-muted/30 rounded-lg">
-              <p className="text-xs text-muted-foreground uppercase tracking-wide">Inches</p>
-              <p className="font-bold text-foreground">{widthInches}" × {lengthInches}"</p>
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-4 mt-3 sm:mt-4">
+            <div className="text-center p-2 sm:p-3 bg-muted/30 rounded-lg">
+              <p className="text-[10px] sm:text-xs text-muted-foreground uppercase tracking-wide">Inches</p>
+              <p className="font-bold text-sm sm:text-base text-foreground">{widthInches}" × {lengthInches}"</p>
             </div>
-            <div className="text-center p-3 bg-muted/30 rounded-lg">
-              <p className="text-xs text-muted-foreground uppercase tracking-wide">Feet</p>
-              <p className="font-bold text-foreground">{widthFeet}' × {lengthFeet}'</p>
+            <div className="text-center p-2 sm:p-3 bg-muted/30 rounded-lg">
+              <p className="text-[10px] sm:text-xs text-muted-foreground uppercase tracking-wide">Feet</p>
+              <p className="font-bold text-sm sm:text-base text-foreground">{widthFeet}' × {lengthFeet}'</p>
             </div>
-            <div className="text-center p-3 bg-muted/30 rounded-lg">
-              <p className="text-xs text-muted-foreground uppercase tracking-wide">Centimeters</p>
-              <p className="font-bold text-foreground">{widthCm} × {lengthCm} cm</p>
+            <div className="text-center p-2 sm:p-3 bg-muted/30 rounded-lg">
+              <p className="text-[10px] sm:text-xs text-muted-foreground uppercase tracking-wide">Centimeters</p>
+              <p className="font-bold text-sm sm:text-base text-foreground">{widthCm} × {lengthCm} cm</p>
             </div>
-            <div className="text-center p-3 bg-muted/30 rounded-lg">
-              <p className="text-xs text-muted-foreground uppercase tracking-wide">Surface Area</p>
-              <p className="font-bold text-foreground">{surfaceAreaSqFt} sq ft</p>
+            <div className="text-center p-2 sm:p-3 bg-muted/30 rounded-lg">
+              <p className="text-[10px] sm:text-xs text-muted-foreground uppercase tracking-wide">Surface Area</p>
+              <p className="font-bold text-sm sm:text-base text-foreground">{surfaceAreaSqFt} sq ft</p>
             </div>
           </div>
         </div>

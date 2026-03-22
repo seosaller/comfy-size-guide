@@ -378,38 +378,38 @@ const Index = () => {
                         index % 2 === 0 ? "bg-card" : "bg-secondary/20"
                       }`}
                     >
-                      <td className="px-6 py-4">
-                        <div className="flex items-center gap-3">
-                          <div
-                            className="w-3 h-8 rounded-full"
-                            style={{ backgroundColor: size.color }}
-                          />
-                          <span className="font-semibold text-foreground">{size.name}</span>
-                        </div>
-                      </td>
-                      <td className="px-6 py-4 text-center">
-                        <span className="text-foreground font-medium">
-                          {unit === "imperial" ? `${size.width}"` : `${size.widthCm} cm`}
-                        </span>
-                      </td>
-                      <td className="px-6 py-4 text-center">
-                        <span className="text-foreground font-medium">
-                          {unit === "imperial" ? `${size.length}"` : `${size.lengthCm} cm`}
-                        </span>
-                      </td>
-                      <td className="px-6 py-4 text-center hidden md:table-cell">
-                        <span className="text-foreground">
-                          {unit === "imperial" 
-                            ? `${(size.width * size.length).toLocaleString()} sq in`
-                            : `${(size.widthCm * size.lengthCm).toLocaleString()} sq cm`
-                          }
-                        </span>
-                      </td>
-                      <td className="px-6 py-4 hidden lg:table-cell">
-                        <span className="text-muted-foreground">
-                          {size.bestFor.slice(0, 2).join(", ")}
-                        </span>
-                      </td>
+                       <td className="px-3 sm:px-6 py-3 sm:py-4">
+                         <div className="flex items-center gap-2 sm:gap-3">
+                           <div
+                             className="w-2 sm:w-3 h-6 sm:h-8 rounded-full flex-shrink-0"
+                             style={{ backgroundColor: size.color }}
+                           />
+                           <span className="font-semibold text-foreground text-xs sm:text-sm">{size.name}</span>
+                         </div>
+                       </td>
+                       <td className="px-3 sm:px-6 py-3 sm:py-4 text-center">
+                         <span className="text-foreground font-medium text-xs sm:text-sm">
+                           {unit === "imperial" ? `${size.width}"` : `${size.widthCm} cm`}
+                         </span>
+                       </td>
+                       <td className="px-3 sm:px-6 py-3 sm:py-4 text-center">
+                         <span className="text-foreground font-medium text-xs sm:text-sm">
+                           {unit === "imperial" ? `${size.length}"` : `${size.lengthCm} cm`}
+                         </span>
+                       </td>
+                       <td className="px-3 sm:px-6 py-3 sm:py-4 text-center hidden md:table-cell">
+                         <span className="text-foreground text-xs sm:text-sm">
+                           {unit === "imperial" 
+                             ? `${(size.width * size.length).toLocaleString()} sq in`
+                             : `${(size.widthCm * size.lengthCm).toLocaleString()} sq cm`
+                           }
+                         </span>
+                       </td>
+                       <td className="px-3 sm:px-6 py-3 sm:py-4 hidden lg:table-cell">
+                         <span className="text-muted-foreground text-xs sm:text-sm">
+                           {size.bestFor.slice(0, 2).join(", ")}
+                         </span>
+                       </td>
                     </tr>
                   ))}
                 </tbody>
