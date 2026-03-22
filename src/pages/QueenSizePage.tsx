@@ -281,7 +281,7 @@ const QueenSizePage = () => {
           </div>
 
           {/* Internal Linking Section */}
-          <div className="bg-card rounded-xl border border-border p-8 mb-12">
+          <div id="comparisons" className="bg-card rounded-xl border border-border p-8 mb-12">
             <h2 className="font-serif text-2xl font-bold text-foreground mb-6">
               Queen vs Other Mattress Sizes
             </h2>
