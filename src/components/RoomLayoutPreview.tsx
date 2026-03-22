@@ -10,7 +10,7 @@ const RoomLayoutPreview: React.FC = () => {
   const mattressWidthFt = selectedSize.width / 12;
   const mattressLengthFt = selectedSize.length / 12;
 
-  const maxContainerSize = 320;
+  const maxContainerSize = typeof window !== "undefined" && window.innerWidth < 640 ? 240 : 320;
   const scale = maxContainerSize / Math.max(roomWidth, roomLength);
 
   const roomWidthPx = roomWidth * scale;

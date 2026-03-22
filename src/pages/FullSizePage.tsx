@@ -113,7 +113,7 @@ const FullSizePage = () => {
                 style={{ backgroundColor: size.color }}
               />
             </div>
-            <h1 className="font-serif text-4xl md:text-5xl font-bold text-foreground mb-4">
+            <h1 className="font-serif text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-4">
               Full Size Bed Dimensions
             </h1>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
@@ -151,23 +151,23 @@ const FullSizePage = () => {
 
           {/* Bed Visual */}
           <div id="visual" className="flex justify-center mb-12">
-            <div className="bg-card rounded-2xl border border-border p-8 shadow-soft">
+            <div className="bg-card rounded-xl sm:rounded-2xl border border-border p-4 sm:p-8 shadow-soft overflow-x-hidden">
               <BedVisual size={size} />
             </div>
           </div>
-          <div className="grid md:grid-cols-3 gap-6 mb-12">
-            <div className="bg-card rounded-xl border border-border p-6 text-center">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 mb-8 sm:mb-12">
+            <div className="bg-card rounded-xl border border-border p-4 sm:p-6 text-center">
               <Ruler className="w-8 h-8 text-accent mx-auto mb-3" />
               <h3 className="font-semibold text-foreground mb-1">Dimensions</h3>
               <p className="text-2xl font-bold text-foreground">54" × 75"</p>
               <p className="text-sm text-muted-foreground">137 × 191 cm</p>
             </div>
-            <div className="bg-card rounded-xl border border-border p-6 text-center">
+            <div className="bg-card rounded-xl border border-border p-4 sm:p-6 text-center">
               <Users className="w-8 h-8 text-accent mx-auto mb-3" />
               <h3 className="font-semibold text-foreground mb-1">Best For</h3>
               <p className="text-muted-foreground">Single adults, teens, guest rooms</p>
             </div>
-            <div className="bg-card rounded-xl border border-border p-6 text-center">
+            <div className="bg-card rounded-xl border border-border p-4 sm:p-6 text-center">
               <Home className="w-8 h-8 text-accent mx-auto mb-3" />
               <h3 className="font-semibold text-foreground mb-1">Min Room Size</h3>
               <p className="text-2xl font-bold text-foreground">10' × 10'</p>
@@ -186,8 +186,8 @@ const FullSizePage = () => {
           </div>
 
           {/* Detailed Info */}
-          <div id="specifications" className="grid lg:grid-cols-2 gap-8 mb-12">
-            <div className="bg-card rounded-xl border border-border p-8">
+          <div id="specifications" className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 mb-8 sm:mb-12">
+            <div className="bg-card rounded-xl border border-border p-4 sm:p-8">
               <h2 className="font-serif text-2xl font-bold text-foreground mb-6">
                 Full Size Specifications
               </h2>
@@ -201,7 +201,7 @@ const FullSizePage = () => {
               </ul>
             </div>
 
-            <div id="dimensions" className="bg-card rounded-xl border border-border p-8">
+            <div id="dimensions" className="bg-card rounded-xl border border-border p-4 sm:p-8">
               <h2 className="font-serif text-2xl font-bold text-foreground mb-6">
                 Dimensions in All Units
               </h2>
@@ -231,7 +231,7 @@ const FullSizePage = () => {
           </div>
 
           {/* Pros and Cons */}
-          <div id="pros-cons" className="grid md:grid-cols-2 gap-8 mb-12">
+          <div id="pros-cons" className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 mb-8 sm:mb-12">
             <div className="bg-green-500/5 rounded-xl border border-green-500/20 p-8">
               <h2 className="font-serif text-2xl font-bold text-foreground mb-6">
                 ✓ Pros
@@ -261,7 +261,7 @@ const FullSizePage = () => {
           </div>
 
           {/* Internal Linking Section */}
-          <div id="comparisons" className="bg-card rounded-xl border border-border p-8 mb-12">
+          <div id="comparisons" className="bg-card rounded-xl border border-border p-4 sm:p-8 mb-12">
             <h2 className="font-serif text-2xl font-bold text-foreground mb-6">
               Full/Double vs Other Mattress Sizes
             </h2>
@@ -288,7 +288,7 @@ const FullSizePage = () => {
           </div>
 
           {/* CTA */}
-          <div id="recommendation" className="bg-secondary/30 rounded-2xl p-8 md:p-12 text-center">
+          <div id="recommendation" className="bg-secondary/30 rounded-2xl p-5 sm:p-8 md:p-12 text-center">
             <h2 className="font-serif text-2xl md:text-3xl font-bold text-foreground mb-4">
               Is Full Size Right For You?
             </h2>

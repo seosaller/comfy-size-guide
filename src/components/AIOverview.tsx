@@ -142,41 +142,41 @@ const AIOverview = ({
 
       {/* AI Overview Section - Optimized for AI Search Engines */}
       <section 
-        className="bg-gradient-to-br from-accent/5 via-primary/5 to-secondary/10 rounded-2xl border border-accent/20 p-6 md:p-8 mb-12"
+        className="bg-gradient-to-br from-accent/5 via-primary/5 to-secondary/10 rounded-xl sm:rounded-2xl border border-accent/20 p-4 sm:p-6 md:p-8 mb-8 sm:mb-12"
         aria-label="Quick Facts Overview"
       >
         <div className="flex items-center gap-2 mb-4">
           <div className="w-2 h-2 bg-accent rounded-full animate-pulse" />
-          <h2 className="font-serif text-xl md:text-2xl font-bold text-foreground">
+          <h2 className="font-serif text-lg sm:text-xl md:text-2xl font-bold text-foreground">
             Quick Answer: {sizeName} Bed Dimensions
           </h2>
         </div>
 
         {/* Key Facts Box - AI Optimized */}
-        <div className="bg-background/80 backdrop-blur-sm rounded-xl p-5 mb-6 border border-border/50">
-          <p className="text-foreground leading-relaxed mb-4">
+        <div className="bg-background/80 backdrop-blur-sm rounded-xl p-3 sm:p-5 mb-4 sm:mb-6 border border-border/50">
+          <p className="text-sm sm:text-base text-foreground leading-relaxed mb-3 sm:mb-4">
             A <strong>{sizeName.toLowerCase()} size bed</strong> measures <strong>{widthInches} inches wide by {lengthInches} inches long</strong> ({widthCm} × {lengthCm} cm), 
             offering {surfaceAreaSqIn.toLocaleString()} square inches of sleeping space. 
             {description}
           </p>
           
           {/* Dimensions Summary */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-4">
-            <div className="text-center p-3 bg-muted/30 rounded-lg">
-              <p className="text-xs text-muted-foreground uppercase tracking-wide">Inches</p>
-              <p className="font-bold text-foreground">{widthInches}" × {lengthInches}"</p>
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-4 mt-3 sm:mt-4">
+            <div className="text-center p-2 sm:p-3 bg-muted/30 rounded-lg">
+              <p className="text-[10px] sm:text-xs text-muted-foreground uppercase tracking-wide">Inches</p>
+              <p className="font-bold text-sm sm:text-base text-foreground">{widthInches}" × {lengthInches}"</p>
             </div>
-            <div className="text-center p-3 bg-muted/30 rounded-lg">
-              <p className="text-xs text-muted-foreground uppercase tracking-wide">Feet</p>
-              <p className="font-bold text-foreground">{widthFeet}' × {lengthFeet}'</p>
+            <div className="text-center p-2 sm:p-3 bg-muted/30 rounded-lg">
+              <p className="text-[10px] sm:text-xs text-muted-foreground uppercase tracking-wide">Feet</p>
+              <p className="font-bold text-sm sm:text-base text-foreground">{widthFeet}' × {lengthFeet}'</p>
             </div>
-            <div className="text-center p-3 bg-muted/30 rounded-lg">
-              <p className="text-xs text-muted-foreground uppercase tracking-wide">Centimeters</p>
-              <p className="font-bold text-foreground">{widthCm} × {lengthCm} cm</p>
+            <div className="text-center p-2 sm:p-3 bg-muted/30 rounded-lg">
+              <p className="text-[10px] sm:text-xs text-muted-foreground uppercase tracking-wide">Centimeters</p>
+              <p className="font-bold text-sm sm:text-base text-foreground">{widthCm} × {lengthCm} cm</p>
             </div>
-            <div className="text-center p-3 bg-muted/30 rounded-lg">
-              <p className="text-xs text-muted-foreground uppercase tracking-wide">Surface Area</p>
-              <p className="font-bold text-foreground">{surfaceAreaSqFt} sq ft</p>
+            <div className="text-center p-2 sm:p-3 bg-muted/30 rounded-lg">
+              <p className="text-[10px] sm:text-xs text-muted-foreground uppercase tracking-wide">Surface Area</p>
+              <p className="font-bold text-sm sm:text-base text-foreground">{surfaceAreaSqFt} sq ft</p>
             </div>
           </div>
         </div>
@@ -233,11 +233,11 @@ const AIOverview = ({
                 key={index} 
                 className="group bg-background/60 rounded-lg border border-border/50 overflow-hidden"
               >
-                <summary className="flex items-center justify-between cursor-pointer p-4 font-medium text-foreground hover:bg-muted/30 transition-colors">
-                  <span>{faq.question}</span>
-                  <span className="text-accent group-open:rotate-180 transition-transform">▼</span>
+                <summary className="flex items-center justify-between cursor-pointer p-3 sm:p-4 font-medium text-sm sm:text-base text-foreground hover:bg-muted/30 transition-colors">
+                  <span className="pr-2">{faq.question}</span>
+                  <span className="text-accent group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
                 </summary>
-                <div className="p-4 pt-0 text-muted-foreground border-t border-border/50">
+                <div className="p-3 sm:p-4 pt-0 text-sm sm:text-base text-muted-foreground border-t border-border/50">
                   {faq.answer}
                 </div>
               </details>

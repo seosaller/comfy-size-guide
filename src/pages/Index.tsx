@@ -259,16 +259,16 @@ const Index = () => {
           <div className="absolute inset-0 bg-gradient-to-b from-secondary/50 to-transparent" />
           <div className="container mx-auto px-4 relative">
             <div className="text-center max-w-3xl mx-auto mb-6 animate-slide-up">
-              <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-4 leading-tight">
+              <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-4 leading-tight">
                 Find Your Perfect{" "}
                 <span className="text-accent">Mattress Size</span>
               </h1>
-              <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
+              <p className="text-base sm:text-lg md:text-xl text-muted-foreground leading-relaxed">
                 Compare all standard mattress dimensions, visualize sizes in your room, and discover which size is right for you.
               </p>
             </div>
 
-            <div className="flex flex-wrap justify-center gap-4 animate-fade-in" style={{ animationDelay: "0.2s" }}>
+            <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-3 sm:gap-4 animate-fade-in" style={{ animationDelay: "0.2s" }}>
               <Link to="/quiz">
                 <Button variant="warm" size="lg">
                   Take the Size Quiz
@@ -363,11 +363,11 @@ const Index = () => {
               <table className="w-full bg-card rounded-xl border border-border overflow-hidden">
                 <thead>
                   <tr className="bg-primary text-primary-foreground">
-                    <th className="px-6 py-4 text-left font-semibold">Size</th>
-                    <th className="px-6 py-4 text-center font-semibold">Width</th>
-                    <th className="px-6 py-4 text-center font-semibold">Length</th>
-                    <th className="px-6 py-4 text-center font-semibold hidden md:table-cell">Surface Area</th>
-                    <th className="px-6 py-4 text-left font-semibold hidden lg:table-cell">Best For</th>
+                     <th className="px-3 sm:px-6 py-3 sm:py-4 text-left font-semibold text-xs sm:text-sm">Size</th>
+                     <th className="px-3 sm:px-6 py-3 sm:py-4 text-center font-semibold text-xs sm:text-sm">Width</th>
+                     <th className="px-3 sm:px-6 py-3 sm:py-4 text-center font-semibold text-xs sm:text-sm">Length</th>
+                     <th className="px-3 sm:px-6 py-3 sm:py-4 text-center font-semibold hidden md:table-cell text-xs sm:text-sm">Surface Area</th>
+                     <th className="px-3 sm:px-6 py-3 sm:py-4 text-left font-semibold hidden lg:table-cell text-xs sm:text-sm">Best For</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -378,38 +378,38 @@ const Index = () => {
                         index % 2 === 0 ? "bg-card" : "bg-secondary/20"
                       }`}
                     >
-                      <td className="px-6 py-4">
-                        <div className="flex items-center gap-3">
-                          <div
-                            className="w-3 h-8 rounded-full"
-                            style={{ backgroundColor: size.color }}
-                          />
-                          <span className="font-semibold text-foreground">{size.name}</span>
-                        </div>
-                      </td>
-                      <td className="px-6 py-4 text-center">
-                        <span className="text-foreground font-medium">
-                          {unit === "imperial" ? `${size.width}"` : `${size.widthCm} cm`}
-                        </span>
-                      </td>
-                      <td className="px-6 py-4 text-center">
-                        <span className="text-foreground font-medium">
-                          {unit === "imperial" ? `${size.length}"` : `${size.lengthCm} cm`}
-                        </span>
-                      </td>
-                      <td className="px-6 py-4 text-center hidden md:table-cell">
-                        <span className="text-foreground">
-                          {unit === "imperial" 
-                            ? `${(size.width * size.length).toLocaleString()} sq in`
-                            : `${(size.widthCm * size.lengthCm).toLocaleString()} sq cm`
-                          }
-                        </span>
-                      </td>
-                      <td className="px-6 py-4 hidden lg:table-cell">
-                        <span className="text-muted-foreground">
-                          {size.bestFor.slice(0, 2).join(", ")}
-                        </span>
-                      </td>
+                       <td className="px-3 sm:px-6 py-3 sm:py-4">
+                         <div className="flex items-center gap-2 sm:gap-3">
+                           <div
+                             className="w-2 sm:w-3 h-6 sm:h-8 rounded-full flex-shrink-0"
+                             style={{ backgroundColor: size.color }}
+                           />
+                           <span className="font-semibold text-foreground text-xs sm:text-sm">{size.name}</span>
+                         </div>
+                       </td>
+                       <td className="px-3 sm:px-6 py-3 sm:py-4 text-center">
+                         <span className="text-foreground font-medium text-xs sm:text-sm">
+                           {unit === "imperial" ? `${size.width}"` : `${size.widthCm} cm`}
+                         </span>
+                       </td>
+                       <td className="px-3 sm:px-6 py-3 sm:py-4 text-center">
+                         <span className="text-foreground font-medium text-xs sm:text-sm">
+                           {unit === "imperial" ? `${size.length}"` : `${size.lengthCm} cm`}
+                         </span>
+                       </td>
+                       <td className="px-3 sm:px-6 py-3 sm:py-4 text-center hidden md:table-cell">
+                         <span className="text-foreground text-xs sm:text-sm">
+                           {unit === "imperial" 
+                             ? `${(size.width * size.length).toLocaleString()} sq in`
+                             : `${(size.widthCm * size.lengthCm).toLocaleString()} sq cm`
+                           }
+                         </span>
+                       </td>
+                       <td className="px-3 sm:px-6 py-3 sm:py-4 hidden lg:table-cell">
+                         <span className="text-muted-foreground text-xs sm:text-sm">
+                           {size.bestFor.slice(0, 2).join(", ")}
+                         </span>
+                       </td>
                     </tr>
                   ))}
                 </tbody>
@@ -531,11 +531,11 @@ const Index = () => {
                       key={index}
                       className="group bg-background/60 rounded-lg border border-border/50 overflow-hidden"
                     >
-                      <summary className="flex items-center justify-between cursor-pointer p-4 font-medium text-foreground hover:bg-muted/30 transition-colors">
+                      <summary className="flex items-center justify-between cursor-pointer p-3 sm:p-4 font-medium text-sm sm:text-base text-foreground hover:bg-muted/30 transition-colors">
                         <span>{faq.question}</span>
                         <span className="text-accent group-open:rotate-180 transition-transform">▼</span>
                       </summary>
-                      <div className="p-4 pt-0 text-muted-foreground border-t border-border/50">
+                      <div className="p-3 sm:p-4 pt-0 text-sm sm:text-base text-muted-foreground border-t border-border/50">
                         {faq.answer}
                       </div>
                     </details>
@@ -558,12 +558,12 @@ const Index = () => {
               </p>
             </div>
 
-            <div className="grid md:grid-cols-3 gap-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6">
               {features.map((feature) => (
                 <Link
                   key={feature.link}
                   to={feature.link}
-                  className="group p-8 bg-card rounded-2xl border border-border hover:border-accent/50 transition-all duration-300 hover-lift"
+                  className="group p-5 sm:p-8 bg-card rounded-xl sm:rounded-2xl border border-border hover:border-accent/50 transition-all duration-300 hover-lift"
                 >
                   <div className="w-14 h-14 bg-accent/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-accent/20 transition-colors">
                     <feature.icon className="w-7 h-7 text-accent" />
