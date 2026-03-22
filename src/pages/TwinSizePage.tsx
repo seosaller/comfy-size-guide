@@ -81,7 +81,8 @@ const TwinSizePage = () => {
       <Helmet>
         <title>Twin Bed Dimensions — 38×75 Inches, Smallest Standard Size (2026)</title>
         <meta name="description" content="Twin mattresses measure 38×75 inches (97×191 cm). Best for kids ages 3–13, bunk beds, and tight spaces. Twin vs Twin XL differences, room requirements, and when to upgrade explained." />
-        
+        <link rel="alternate" hrefLang="en" href="https://www.kingsizebeddimensions.com/twin-size-bed-dimensions" />
+        <link rel="alternate" hrefLang="x-default" href="https://www.kingsizebeddimensions.com/twin-size-bed-dimensions" />
 
         <meta property="og:title" content="Twin Bed Dimensions: 38 × 75 Inches — Compact & Affordable" />
         <meta property="og:description" content="Twin beds measure 38×75 inches. Perfect for children, teens, bunk beds, and small rooms." />
