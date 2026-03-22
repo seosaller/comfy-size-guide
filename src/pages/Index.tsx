@@ -558,12 +558,12 @@ const Index = () => {
               </p>
             </div>
 
-            <div className="grid md:grid-cols-3 gap-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6">
               {features.map((feature) => (
                 <Link
                   key={feature.link}
                   to={feature.link}
-                  className="group p-8 bg-card rounded-2xl border border-border hover:border-accent/50 transition-all duration-300 hover-lift"
+                  className="group p-5 sm:p-8 bg-card rounded-xl sm:rounded-2xl border border-border hover:border-accent/50 transition-all duration-300 hover-lift"
                 >
                   <div className="w-14 h-14 bg-accent/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-accent/20 transition-colors">
                     <feature.icon className="w-7 h-7 text-accent" />
