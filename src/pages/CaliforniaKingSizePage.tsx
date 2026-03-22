@@ -196,7 +196,7 @@ const CaliforniaKingSizePage = () => {
               </ul>
             </div>
 
-            <div className="bg-card rounded-xl border border-border p-8">
+            <div id="dimensions" className="bg-card rounded-xl border border-border p-8">
               <h2 className="font-serif text-2xl font-bold text-foreground mb-6">
                 Dimensions in All Units
               </h2>
