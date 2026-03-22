@@ -284,7 +284,7 @@ const KingSizePage = () => {
           </div>
 
           {/* CTA */}
-          <div className="bg-secondary/30 rounded-2xl p-8 md:p-12 text-center">
+          <div id="recommendation" className="bg-secondary/30 rounded-2xl p-8 md:p-12 text-center">
             <h2 className="font-serif text-2xl md:text-3xl font-bold text-foreground mb-4">
               Not Sure If King Size Is Right For You?
             </h2>
