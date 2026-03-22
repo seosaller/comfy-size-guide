@@ -328,7 +328,7 @@ const QuizPage = () => {
                 <div className="w-20 h-20 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-6">
                   <Moon className="w-10 h-10 text-accent" />
                 </div>
-                <h1 className="font-serif text-3xl md:text-4xl font-bold text-foreground mb-4">
+                <h1 className="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-foreground mb-4">
                   Your Perfect Mattress Size
                 </h1>
                 <p className="text-lg text-muted-foreground">
