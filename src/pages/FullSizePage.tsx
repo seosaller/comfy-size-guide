@@ -113,7 +113,7 @@ const FullSizePage = () => {
                 style={{ backgroundColor: size.color }}
               />
             </div>
-            <h1 className="font-serif text-4xl md:text-5xl font-bold text-foreground mb-4">
+            <h1 className="font-serif text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-4">
               Full Size Bed Dimensions
             </h1>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
