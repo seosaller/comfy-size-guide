@@ -531,7 +531,7 @@ const Index = () => {
                       key={index}
                       className="group bg-background/60 rounded-lg border border-border/50 overflow-hidden"
                     >
-                      <summary className="flex items-center justify-between cursor-pointer p-4 font-medium text-foreground hover:bg-muted/30 transition-colors">
+                      <summary className="flex items-center justify-between cursor-pointer p-3 sm:p-4 font-medium text-sm sm:text-base text-foreground hover:bg-muted/30 transition-colors">
                         <span>{faq.question}</span>
                         <span className="text-accent group-open:rotate-180 transition-transform">▼</span>
                       </summary>
