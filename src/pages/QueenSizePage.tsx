@@ -153,9 +153,10 @@ const QueenSizePage = () => {
             faqs={faqs}
             relatedSizes={relatedSizes}
           />
+          </div>
 
           {/* Bed Visual */}
-          <div className="flex justify-center mb-12">
+          <div id="visual" className="flex justify-center mb-12">
             <div className="bg-card rounded-2xl border border-border p-8 shadow-soft">
               <BedVisual size={size} />
             </div>
