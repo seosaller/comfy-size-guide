@@ -233,11 +233,11 @@ const AIOverview = ({
                 key={index} 
                 className="group bg-background/60 rounded-lg border border-border/50 overflow-hidden"
               >
-                <summary className="flex items-center justify-between cursor-pointer p-4 font-medium text-foreground hover:bg-muted/30 transition-colors">
-                  <span>{faq.question}</span>
-                  <span className="text-accent group-open:rotate-180 transition-transform">▼</span>
+                <summary className="flex items-center justify-between cursor-pointer p-3 sm:p-4 font-medium text-sm sm:text-base text-foreground hover:bg-muted/30 transition-colors">
+                  <span className="pr-2">{faq.question}</span>
+                  <span className="text-accent group-open:rotate-180 transition-transform flex-shrink-0">▼</span>
                 </summary>
-                <div className="p-4 pt-0 text-muted-foreground border-t border-border/50">
+                <div className="p-3 sm:p-4 pt-0 text-sm sm:text-base text-muted-foreground border-t border-border/50">
                   {faq.answer}
                 </div>
               </details>
