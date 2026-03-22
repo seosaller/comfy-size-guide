@@ -263,7 +263,7 @@ const Index = () => {
                 Find Your Perfect{" "}
                 <span className="text-accent">Mattress Size</span>
               </h1>
-              <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
+              <p className="text-base sm:text-lg md:text-xl text-muted-foreground leading-relaxed">
                 Compare all standard mattress dimensions, visualize sizes in your room, and discover which size is right for you.
               </p>
             </div>
