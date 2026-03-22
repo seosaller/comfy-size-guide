@@ -142,7 +142,7 @@ const AIOverview = ({
 
       {/* AI Overview Section - Optimized for AI Search Engines */}
       <section 
-        className="bg-gradient-to-br from-accent/5 via-primary/5 to-secondary/10 rounded-2xl border border-accent/20 p-6 md:p-8 mb-12"
+        className="bg-gradient-to-br from-accent/5 via-primary/5 to-secondary/10 rounded-xl sm:rounded-2xl border border-accent/20 p-4 sm:p-6 md:p-8 mb-8 sm:mb-12"
         aria-label="Quick Facts Overview"
       >
         <div className="flex items-center gap-2 mb-4">
