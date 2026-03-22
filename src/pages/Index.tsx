@@ -268,7 +268,7 @@ const Index = () => {
               </p>
             </div>
 
-            <div className="flex flex-wrap justify-center gap-4 animate-fade-in" style={{ animationDelay: "0.2s" }}>
+            <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-3 sm:gap-4 animate-fade-in" style={{ animationDelay: "0.2s" }}>
               <Link to="/quiz">
                 <Button variant="warm" size="lg">
                   Take the Size Quiz
