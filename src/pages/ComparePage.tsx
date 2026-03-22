@@ -39,6 +39,69 @@ const ComparePage = () => {
         <script type="application/ld+json">
           {JSON.stringify({
             "@context": "https://schema.org",
+            "@type": "WebPage",
+            "@id": "https://www.kingsizebeddimensions.com/compare",
+            url: "https://www.kingsizebeddimensions.com/compare",
+            name: "Compare Mattress Sizes Visually — Twin to King Side by Side",
+            description: "See every US bed size overlaid to scale in one view. Toggle Twin, Full, Queen, King & Cal King on and off to compare width, length, and surface area instantly.",
+            isPartOf: {
+              "@type": "WebSite",
+              "@id": "https://www.kingsizebeddimensions.com/#website",
+              name: "King Size Bed Dimensions",
+              url: "https://www.kingsizebeddimensions.com",
+            },
+            speakable: {
+              "@type": "SpeakableSpecification",
+              cssSelector: ["h1"],
+            },
+            lastReviewed: "2026-03-22",
+            inLanguage: "en-US",
+          })}
+        </script>
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Dataset",
+            name: "US Standard Mattress Size Dimensions",
+            description: "Complete dataset of all 6 standard US mattress sizes with width, length, and surface area in both imperial and metric units.",
+            url: "https://www.kingsizebeddimensions.com/compare",
+            keywords: ["mattress sizes", "bed dimensions", "Twin", "Full", "Queen", "King", "California King", "mattress comparison"],
+            creator: {
+              "@type": "Organization",
+              name: "King Size Bed Dimensions",
+              url: "https://www.kingsizebeddimensions.com",
+            },
+            variableMeasured: [
+              { "@type": "PropertyValue", name: "Width", unitCode: "INH", description: "Mattress width in inches" },
+              { "@type": "PropertyValue", name: "Length", unitCode: "INH", description: "Mattress length in inches" },
+              { "@type": "PropertyValue", name: "Width (metric)", unitCode: "CMT", description: "Mattress width in centimeters" },
+              { "@type": "PropertyValue", name: "Length (metric)", unitCode: "CMT", description: "Mattress length in centimeters" },
+            ],
+            measurementTechnique: "US standard mattress industry specifications",
+            license: "https://creativecommons.org/licenses/by/4.0/",
+            isAccessibleForFree: true,
+          })}
+        </script>
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "ItemList",
+            name: "US Mattress Size Comparison",
+            description: "All 6 standard US mattress sizes compared by dimensions.",
+            numberOfItems: 6,
+            itemListElement: [
+              { "@type": "ListItem", position: 1, name: "Twin — 38\" × 75\" (97 × 191 cm)", url: "https://www.kingsizebeddimensions.com/twin-size-bed-dimensions" },
+              { "@type": "ListItem", position: 2, name: "Twin XL — 38\" × 80\" (97 × 203 cm)", url: "https://www.kingsizebeddimensions.com/twin-xl-size-bed-dimensions" },
+              { "@type": "ListItem", position: 3, name: "Full/Double — 54\" × 75\" (137 × 191 cm)", url: "https://www.kingsizebeddimensions.com/full-size-bed-dimensions" },
+              { "@type": "ListItem", position: 4, name: "Queen — 60\" × 80\" (152 × 203 cm)", url: "https://www.kingsizebeddimensions.com/queen-size-bed-dimensions" },
+              { "@type": "ListItem", position: 5, name: "King — 76\" × 80\" (193 × 203 cm)", url: "https://www.kingsizebeddimensions.com/king-size-bed-dimensions" },
+              { "@type": "ListItem", position: 6, name: "California King — 72\" × 84\" (183 × 213 cm)", url: "https://www.kingsizebeddimensions.com/california-king-size-bed-dimensions" },
+            ],
+          })}
+        </script>
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             itemListElement: [
               { "@type": "ListItem", position: 1, name: "Home", item: "https://www.kingsizebeddimensions.com" },
