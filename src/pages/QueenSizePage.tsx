@@ -182,7 +182,7 @@ const QueenSizePage = () => {
           </div>
 
           {/* Why Queen is Popular */}
-          <div className="bg-accent/5 rounded-xl border border-accent/20 p-8 mb-12">
+          <div id="popularity" className="bg-accent/5 rounded-xl border border-accent/20 p-8 mb-12">
             <h2 className="font-serif text-2xl font-bold text-foreground mb-4 text-center">
               Why Queen Size Is #1
             </h2>
