@@ -363,11 +363,11 @@ const Index = () => {
               <table className="w-full bg-card rounded-xl border border-border overflow-hidden">
                 <thead>
                   <tr className="bg-primary text-primary-foreground">
-                    <th className="px-6 py-4 text-left font-semibold">Size</th>
-                    <th className="px-6 py-4 text-center font-semibold">Width</th>
-                    <th className="px-6 py-4 text-center font-semibold">Length</th>
-                    <th className="px-6 py-4 text-center font-semibold hidden md:table-cell">Surface Area</th>
-                    <th className="px-6 py-4 text-left font-semibold hidden lg:table-cell">Best For</th>
+                     <th className="px-3 sm:px-6 py-3 sm:py-4 text-left font-semibold text-xs sm:text-sm">Size</th>
+                     <th className="px-3 sm:px-6 py-3 sm:py-4 text-center font-semibold text-xs sm:text-sm">Width</th>
+                     <th className="px-3 sm:px-6 py-3 sm:py-4 text-center font-semibold text-xs sm:text-sm">Length</th>
+                     <th className="px-3 sm:px-6 py-3 sm:py-4 text-center font-semibold hidden md:table-cell text-xs sm:text-sm">Surface Area</th>
+                     <th className="px-3 sm:px-6 py-3 sm:py-4 text-left font-semibold hidden lg:table-cell text-xs sm:text-sm">Best For</th>
                   </tr>
                 </thead>
                 <tbody>
