@@ -126,7 +126,19 @@ const QueenSizePage = () => {
             </p>
           </div>
 
+          <TableOfContents items={[
+            { id: "quick-answer", label: "Quick Answer & Key Facts" },
+            { id: "visual", label: "Bed Size Visual" },
+            { id: "popularity", label: "Why Queen Size Is #1" },
+            { id: "specifications", label: "Queen Size Specifications" },
+            { id: "dimensions", label: "Dimensions in All Units" },
+            { id: "pros-cons", label: "Pros & Cons" },
+            { id: "comparisons", label: "Size Comparisons" },
+            { id: "recommendation", label: "Get a Recommendation" },
+          ]} />
+
           {/* AI Overview Section */}
+          <div id="quick-answer">
           <AIOverview
             sizeName="Queen"
             widthInches={60}
