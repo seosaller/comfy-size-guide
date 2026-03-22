@@ -535,7 +535,7 @@ const Index = () => {
                         <span>{faq.question}</span>
                         <span className="text-accent group-open:rotate-180 transition-transform">▼</span>
                       </summary>
-                      <div className="p-4 pt-0 text-muted-foreground border-t border-border/50">
+                      <div className="p-3 sm:p-4 pt-0 text-sm sm:text-base text-muted-foreground border-t border-border/50">
                         {faq.answer}
                       </div>
                     </details>
