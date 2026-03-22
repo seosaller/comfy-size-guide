@@ -65,7 +65,7 @@ const OverlayVisual = ({
   };
 
   // Responsive scale - smaller for mobile to fit screen
-  const mobileScale = 3.2;
+  const mobileScale = 2.4;
   const desktopScale = 2.2;
   
   const maxLength = Math.max(...mattressSizes.map((s) => s.length));
