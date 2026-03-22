@@ -268,15 +268,15 @@ const Index = () => {
               </p>
             </div>
 
-            <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-3 sm:gap-4 animate-fade-in" style={{ animationDelay: "0.2s" }}>
-              <Link to="/quiz">
-                <Button variant="warm" size="lg">
+            <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3 sm:gap-4 animate-fade-in" style={{ animationDelay: "0.2s" }}>
+              <Link to="/quiz" className="w-auto">
+                <Button variant="warm" size="lg" className="w-full sm:w-auto">
                   Take the Size Quiz
                   <ArrowRight className="w-5 h-5" />
                 </Button>
               </Link>
-              <Link to="/compare">
-                <Button variant="outline" size="lg">
+              <Link to="/compare" className="w-auto">
+                <Button variant="outline" size="lg" className="w-full sm:w-auto">
                   Compare Sizes
                 </Button>
               </Link>
