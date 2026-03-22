@@ -2,6 +2,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import BedVisual from "@/components/BedVisual";
 import AIOverview from "@/components/AIOverview";
+import TableOfContents from "@/components/TableOfContents";
 import { getMattressSizeById } from "@/data/mattressSizes";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
