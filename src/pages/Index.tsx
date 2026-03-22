@@ -237,11 +237,12 @@ const Index = () => {
         <meta property="og:site_name" content="King Size Bed Dimensions" />
 
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="King Size Bed Dimensions — Mattress Size Chart 2025" />
+        <meta name="twitter:title" content="King Size Bed Dimensions — Mattress Size Chart 2026" />
         <meta name="twitter:description" content="Accurate dimensions for every US mattress size. Interactive visual comparison and room calculator." />
         <meta name="twitter:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
         <meta name="twitter:image:alt" content="All US mattress sizes compared side by side with dimensions" />
 
+        <script type="application/ld+json">{JSON.stringify(homePageSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(websiteSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(organizationSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
