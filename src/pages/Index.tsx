@@ -66,6 +66,33 @@ const Index = () => {
     },
   };
 
+  const siteBase = "https://www.kingsizebeddimensions.com";
+
+  const homePageSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${siteBase}/`,
+    url: `${siteBase}/`,
+    name: "Bed Dimensions Guide 2026 — King, Queen, Twin & All Mattress Sizes",
+    description: "Every standard US mattress size broken down — King (76×80), Queen (60×80), Full, Twin & Cal King. Dimensions in inches, feet, and CM with free room calculator and visual comparison.",
+    isPartOf: {
+      "@type": "WebSite",
+      "@id": `${siteBase}/#website`,
+      name: "King Size Bed Dimensions",
+      url: siteBase,
+    },
+    speakable: {
+      "@type": "SpeakableSpecification",
+      cssSelector: [
+        "h1",
+        ".hero-description",
+        "[aria-label='Mattress Size Quick Facts']",
+      ],
+    },
+    lastReviewed: "2026-03-22",
+    inLanguage: "en-US",
+  };
+
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -74,7 +101,7 @@ const Index = () => {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://www.kingsizebeddimensions.com",
+        item: siteBase,
       },
     ],
   };
