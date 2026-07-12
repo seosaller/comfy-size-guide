@@ -42,11 +42,16 @@ const RichTextEditor = ({ value, onChange }: Props) => {
     input.onchange = async () => {
       const file = input.files?.[0];
       if (!file) return;
-      const path = `inline/${Date.now()}-${file.name}`;
-      const { error } = await supabase.storage.from("blog-images").upload(path, file);
+      const safeName = file.name.replace(/[^a-z0-9.\-_]/gi, "_");
+      const path = `inline/${Date.now()}-${safeName}`;
+      const { error } = await supabase.storage.from("blog-images").upload(path, file, { upsert: true });
       if (error) return toast.error(error.message);
-      const { data } = supabase.storage.from("blog-images").getPublicUrl(path);
-      editor.chain().focus().setImage({ src: data.publicUrl }).run();
+      const { data, error: signedError } = await supabase.storage
+        .from("blog-images")
+        .createSignedUrl(path, 60 * 60 * 24 * 365 * 10);
+      if (signedError || !data?.signedUrl) return toast.error(signedError?.message || "Image uploaded but preview URL failed");
+      editor.chain().focus().setImage({ src: data.signedUrl }).run();
+      toast.success("Image added");
     };
     input.click();
   };
