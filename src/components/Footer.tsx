@@ -1,9 +1,10 @@
 import { Link } from "react-router-dom";
 import { Mail, MapPin } from "lucide-react";
-import footerLogo from "@/assets/footer-logo.png";
+import { useSiteSettings } from "@/hooks/useSiteSettings";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
+  const { footerLogo } = useSiteSettings();
 
   const footerLinks = {
     tools: [
