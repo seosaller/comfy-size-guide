@@ -21,6 +21,7 @@ const Footer = () => {
       { name: "California King Dimensions", path: "/california-king-size-bed-dimensions" },
     ],
     resources: [
+      { name: "Blog", path: "/blog" },
       { name: "How to Use", path: "/how-to-use" },
       { name: "FAQ", path: "/faq" },
       { name: "About Us", path: "/about" },

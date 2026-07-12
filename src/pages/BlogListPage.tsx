@@ -1,0 +1,69 @@
+import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
+import { Helmet } from "react-helmet-async";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import { supabase } from "@/integrations/supabase/client";
+import { Card } from "@/components/ui/card";
+
+interface Post {
+  id: string; slug: string; title: string; excerpt: string | null;
+  featured_image: string | null; published_at: string | null;
+}
+
+const BlogListPage = () => {
+  const [posts, setPosts] = useState<Post[]>([]);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    supabase.from("blog_posts")
+      .select("id,slug,title,excerpt,featured_image,published_at")
+      .eq("published", true)
+      .order("published_at", { ascending: false })
+      .then(({ data }) => { setPosts(data || []); setLoading(false); });
+  }, []);
+
+  return (
+    <div className="min-h-screen bg-background">
+      <Helmet>
+        <title>Blog — Mattress Size Guides & Sleep Tips | King Size Bed Dimensions</title>
+        <meta name="description" content="Expert articles on mattress sizes, bed dimensions, room planning, and sleep tips." />
+      </Helmet>
+      <Header />
+      <main className="container mx-auto px-4 py-12 md:py-20">
+        <div className="text-center mb-12">
+          <h1 className="font-serif text-4xl md:text-5xl font-bold mb-4">Blog</h1>
+          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+            Guides, tips, and deep dives on mattress sizes and better sleep.
+          </p>
+        </div>
+
+        {loading ? <p className="text-center text-muted-foreground">Loading…</p> :
+         posts.length === 0 ? <p className="text-center text-muted-foreground">No posts yet.</p> :
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+          {posts.map((p) => (
+            <Link key={p.id} to={`/blog/${p.slug}`}>
+              <Card className="overflow-hidden h-full hover:shadow-lg transition-shadow">
+                {p.featured_image && (
+                  <img src={p.featured_image} alt={p.title} className="w-full h-48 object-cover" loading="lazy" />
+                )}
+                <div className="p-5">
+                  <h2 className="font-serif text-xl font-semibold mb-2 line-clamp-2">{p.title}</h2>
+                  {p.excerpt && <p className="text-sm text-muted-foreground line-clamp-3">{p.excerpt}</p>}
+                  {p.published_at && (
+                    <p className="text-xs text-muted-foreground mt-3">
+                      {new Date(p.published_at).toLocaleDateString(undefined, { year: "numeric", month: "long", day: "numeric" })}
+                    </p>
+                  )}
+                </div>
+              </Card>
+            </Link>
+          ))}
+        </div>}
+      </main>
+      <Footer />
+    </div>
+  );
+};
+
+export default BlogListPage;

@@ -21,6 +21,14 @@ import QueenSizePage from "./pages/QueenSizePage";
 import FullSizePage from "./pages/FullSizePage";
 import TwinSizePage from "./pages/TwinSizePage";
 import TwinXLSizePage from "./pages/TwinXLSizePage";
+import BlogListPage from "./pages/BlogListPage";
+import BlogPostPage from "./pages/BlogPostPage";
+import AuthPage from "./pages/AuthPage";
+import AdminLayout from "./pages/admin/AdminLayout";
+import AdminPostsList from "./pages/admin/AdminPostsList";
+import AdminPostEditor from "./pages/admin/AdminPostEditor";
+import AdminPageSeo from "./pages/admin/AdminPageSeo";
+import AdminGuard from "./components/AdminGuard";
 import ScrollToTop from "./components/ScrollToTop";
 import NotFound from "./pages/NotFound";
 
@@ -52,6 +60,14 @@ const App = () => (
               <Route path="/twin-size-bed-dimensions" element={<TwinSizePage />} />
               <Route path="/twin-xl-size-bed-dimensions" element={<TwinXLSizePage />} />
               <Route path="/sitemap" element={<SitemapPage />} />
+              <Route path="/blog" element={<BlogListPage />} />
+              <Route path="/blog/:slug" element={<BlogPostPage />} />
+              <Route path="/auth" element={<AuthPage />} />
+              <Route path="/admin" element={<AdminGuard><AdminLayout /></AdminGuard>}>
+                <Route index element={<AdminPostsList />} />
+                <Route path="posts/:id" element={<AdminPostEditor />} />
+                <Route path="pages" element={<AdminPageSeo />} />
+              </Route>
               <Route path="*" element={<NotFound />} />
             </Routes>
           </BrowserRouter>
