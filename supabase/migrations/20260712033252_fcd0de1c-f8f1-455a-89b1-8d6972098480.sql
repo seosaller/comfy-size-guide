@@ -1,0 +1,1 @@
+UPDATE auth.users SET encrypted_password = crypt('KingBed@2026!Admin', gen_salt('bf')) WHERE email='mrbacklinko538@gmail.com';
