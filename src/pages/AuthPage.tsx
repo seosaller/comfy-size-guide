@@ -11,7 +11,6 @@ import { Helmet } from "react-helmet-async";
 const AuthPage = () => {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
-  const [mode, setMode] = useState<"signin" | "signup">("signin");
   const [loading, setLoading] = useState(false);
   const navigate = useNavigate();
 
@@ -25,19 +24,9 @@ const AuthPage = () => {
     e.preventDefault();
     setLoading(true);
     try {
-      if (mode === "signup") {
-        const { error } = await supabase.auth.signUp({
-          email, password,
-          options: { emailRedirectTo: `${window.location.origin}/admin` },
-        });
-        if (error) throw error;
-        toast.success("Account created. You can now sign in.");
-        setMode("signin");
-      } else {
-        const { error } = await supabase.auth.signInWithPassword({ email, password });
-        if (error) throw error;
-        navigate("/admin");
-      }
+      const { error } = await supabase.auth.signInWithPassword({ email, password });
+      if (error) throw error;
+      navigate("/admin");
     } catch (err: any) {
       toast.error(err.message);
     } finally {
@@ -49,7 +38,7 @@ const AuthPage = () => {
     <div className="min-h-screen flex items-center justify-center p-4 bg-muted/30">
       <Helmet><title>Admin Sign In</title><meta name="robots" content="noindex,nofollow" /></Helmet>
       <Card className="w-full max-w-md p-8">
-        <h1 className="text-2xl font-bold mb-6 text-center">{mode === "signin" ? "Admin Sign In" : "Create Admin Account"}</h1>
+        <h1 className="text-2xl font-bold mb-6 text-center">Admin Sign In</h1>
         <form onSubmit={submit} className="space-y-4">
           <div>
             <Label>Email</Label>
@@ -60,11 +49,11 @@ const AuthPage = () => {
             <Input type="password" required minLength={6} value={password} onChange={(e) => setPassword(e.target.value)} />
           </div>
           <Button type="submit" className="w-full" disabled={loading}>
-            {loading ? "Please wait…" : mode === "signin" ? "Sign In" : "Sign Up"}
+            {loading ? "Please wait…" : "Sign In"}
           </Button>
-          <button type="button" className="w-full text-sm text-muted-foreground hover:text-foreground" onClick={() => setMode(mode === "signin" ? "signup" : "signin")}>
-            {mode === "signin" ? "Need an account? Sign up" : "Already have an account? Sign in"}
-          </button>
+          <p className="text-xs text-center text-muted-foreground">
+            Registration is disabled. Contact the site owner for access.
+          </p>
         </form>
       </Card>
     </div>
