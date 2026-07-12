@@ -2,13 +2,14 @@ import { Link, useLocation } from "react-router-dom";
 import { useState, useEffect, useRef } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logo from "@/assets/logo.png";
+import { useSiteSettings } from "@/hooks/useSiteSettings";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [visible, setVisible] = useState(true);
   const lastScrollY = useRef(0);
   const location = useLocation();
+  const { headerLogo, headerLogoSize } = useSiteSettings();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -36,7 +37,7 @@ const Header = () => {
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 group">
-            <img src={logo} alt="King Size Bed Dimensions" className="h-12 sm:h-16 md:h-20 w-auto transition-transform group-hover:scale-105" />
+            <img src={headerLogo} alt="King Size Bed Dimensions" style={{ height: `${headerLogoSize}px` }} className="w-auto transition-transform group-hover:scale-105" />
           </Link>
 
           {/* Desktop Navigation */}

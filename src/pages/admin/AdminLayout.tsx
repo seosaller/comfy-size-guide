@@ -1,7 +1,7 @@
 import { Link, NavLink, Outlet, useNavigate } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { supabase } from "@/integrations/supabase/client";
-import { FileText, Settings, LogOut, Home } from "lucide-react";
+import { FileText, Settings, LogOut, Home, Sliders } from "lucide-react";
 
 const AdminLayout = () => {
   const navigate = useNavigate();
@@ -16,6 +16,7 @@ const AdminLayout = () => {
         <Link to="/admin" className="font-serif text-xl font-bold mb-4">Admin</Link>
         <NavLink to="/admin" end className={linkCls}><FileText className="w-4 h-4" /> Blog Posts</NavLink>
         <NavLink to="/admin/pages" className={linkCls}><Settings className="w-4 h-4" /> Page SEO</NavLink>
+        <NavLink to="/admin/settings" className={linkCls}><Sliders className="w-4 h-4" /> Site Settings</NavLink>
         <Link to="/" className="flex items-center gap-2 px-3 py-2 rounded-md text-sm hover:bg-muted"><Home className="w-4 h-4" /> View Site</Link>
         <div className="mt-auto">
           <Button variant="outline" size="sm" className="w-full" onClick={signOut}>
