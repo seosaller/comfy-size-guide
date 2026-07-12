@@ -2,6 +2,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Moon, Target, Heart, Lightbulb } from "lucide-react";
 import { Helmet } from "react-helmet-async";
+import PageSeo from "@/components/PageSeo";
 
 const AboutPage = () => {
   const values = [
@@ -45,6 +46,7 @@ const AboutPage = () => {
           })}
         </script>
       </Helmet>
+      <PageSeo pageKey="about" />
       <Header />
 
       <main className="py-12 md:py-20">

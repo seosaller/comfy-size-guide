@@ -8,6 +8,7 @@ import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Ruler, Users, Home, Check, Star } from "lucide-react";
 import { Helmet } from "react-helmet-async";
+import PageSeo from "@/components/PageSeo";
 
 const QueenSizePage = () => {
   const size = getMattressSizeById("queen")!;
@@ -98,6 +99,7 @@ const QueenSizePage = () => {
         <meta name="twitter:description" content="Queen is the most popular US mattress at 60×80 inches. Fits 10×10 ft rooms." />
         <meta name="twitter:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
       </Helmet>
+      <PageSeo pageKey="queen" />
       <Header />
 
       <main className="py-12 md:py-20">

@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, MousePointer, Scale, Calculator, HelpCircle, BookOpen } from "lucide-react";
 import { Helmet } from "react-helmet-async";
+import PageSeo from "@/components/PageSeo";
 
 const HowToUsePage = () => {
   const steps = [
@@ -76,6 +77,7 @@ const HowToUsePage = () => {
           })}
         </script>
       </Helmet>
+      <PageSeo pageKey="how-to-use" />
       <Header />
 
       <main className="py-12 md:py-20">

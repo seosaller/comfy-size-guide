@@ -5,6 +5,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, ArrowLeft, Check, Moon } from "lucide-react";
 import { Helmet } from "react-helmet-async";
+import PageSeo from "@/components/PageSeo";
 
 interface Question {
   id: string;
@@ -231,6 +232,7 @@ const QuizPage = () => {
           })}
         </script>
       </Helmet>
+      <PageSeo pageKey="quiz" />
       <Header />
 
       <main className="py-12 md:py-20">

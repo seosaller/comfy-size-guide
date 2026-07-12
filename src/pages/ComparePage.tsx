@@ -6,6 +6,7 @@ import { useState } from "react";
 import { Eye, EyeOff } from "lucide-react";
 import MattressVisual from "@/components/MattressVisual";
 import { Helmet } from "react-helmet-async";
+import PageSeo from "@/components/PageSeo";
 
 const ComparePage = () => {
   const [selectedSizes, setSelectedSizes] = useState<string[]>(["twin", "queen", "king"]);
@@ -110,6 +111,7 @@ const ComparePage = () => {
           })}
         </script>
       </Helmet>
+      <PageSeo pageKey="compare" />
       <Header />
 
       <main className="py-12 md:py-20">

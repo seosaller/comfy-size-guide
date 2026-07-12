@@ -8,6 +8,7 @@ import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Ruler, Users, Home, Check } from "lucide-react";
 import { Helmet } from "react-helmet-async";
+import PageSeo from "@/components/PageSeo";
 
 const CaliforniaKingSizePage = () => {
   const size = getMattressSizeById("california-king")!;
@@ -103,6 +104,7 @@ const CaliforniaKingSizePage = () => {
         <meta name="twitter:description" content="Cal King beds are 4 inches longer than standard King. See dimensions, room fit, and comparisons." />
         <meta name="twitter:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
       </Helmet>
+      <PageSeo pageKey="california-king" />
       <Header />
 
       <main className="py-12 md:py-20">

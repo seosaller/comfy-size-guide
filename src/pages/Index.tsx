@@ -13,6 +13,7 @@ import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import { ArrowRight, Scale, Calculator, HelpCircle } from "lucide-react";
 import { Helmet } from "react-helmet-async";
+import PageSeo from "@/components/PageSeo";
 
 const Index = () => {
   const [selectedSize, setSelectedSize] = useState<string>("queen");
@@ -251,6 +252,7 @@ const Index = () => {
         <script type="application/ld+json">{JSON.stringify(itemListSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
       </Helmet>
+      <PageSeo pageKey="home" />
       <Header />
 
       <main>

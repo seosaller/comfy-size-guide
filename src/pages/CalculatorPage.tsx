@@ -5,6 +5,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Check, X, AlertTriangle } from "lucide-react";
 import { Helmet } from "react-helmet-async";
+import PageSeo from "@/components/PageSeo";
 
 const CalculatorPage = () => {
   const [roomWidth, setRoomWidth] = useState<string>("12");
@@ -112,6 +113,7 @@ const CalculatorPage = () => {
           })}
         </script>
       </Helmet>
+      <PageSeo pageKey="calculator" />
       <Header />
 
       <main className="py-12 md:py-20">

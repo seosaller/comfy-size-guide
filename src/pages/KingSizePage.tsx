@@ -8,6 +8,7 @@ import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Ruler, Users, Home, Check } from "lucide-react";
 import { Helmet } from "react-helmet-async";
+import PageSeo from "@/components/PageSeo";
 
 const KingSizePage = () => {
   const size = getMattressSizeById("king")!;
@@ -99,6 +100,7 @@ const KingSizePage = () => {
         <meta name="twitter:description" content="King beds measure 76 inches wide by 80 inches long. See room requirements, comparisons, and buying tips." />
         <meta name="twitter:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
       </Helmet>
+      <PageSeo pageKey="king" />
       <Header />
 
       <main className="py-12 md:py-20">
