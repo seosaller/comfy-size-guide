@@ -548,6 +548,45 @@ const Index = () => {
           </div>
         </section>
 
+        {/* Internal Linking Hub — SEO */}
+        <section className="py-12 md:py-20 bg-secondary/20" aria-label="Explore Mattress Size Guides">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto">
+              <h2 className="font-serif text-3xl md:text-4xl font-bold text-foreground mb-4 text-center">
+                Explore Every Mattress Size in Detail
+              </h2>
+              <p className="text-muted-foreground text-center mb-10 max-w-2xl mx-auto">
+                Dive deeper into each standard US bed size — dimensions, ideal room size, pros, cons, and buyer tips.
+              </p>
+
+              <div className="grid md:grid-cols-2 gap-6 text-foreground leading-relaxed">
+                <p>
+                  Starting small? The <Link to="/twin-size-bed-dimensions" className="text-accent font-semibold hover:underline">Twin bed dimensions guide (38" × 75")</Link> covers kids' rooms and bunk setups, while the <Link to="/twin-xl-size-bed-dimensions" className="text-accent font-semibold hover:underline">Twin XL size (38" × 80")</Link> adds 5 inches for taller teens and college dorms.
+                </p>
+                <p>
+                  Need more sleeping surface for one? The <Link to="/full-size-bed-dimensions" className="text-accent font-semibold hover:underline">Full/Double bed dimensions (54" × 75")</Link> fit single adults and compact guest rooms without demanding a large bedroom.
+                </p>
+                <p>
+                  Sharing a bed? The <Link to="/queen-size-bed-dimensions" className="text-accent font-semibold hover:underline">Queen size bed dimensions (60" × 80")</Link> remain America's most popular pick — a balanced fit for couples in a standard 10 × 10 ft room.
+                </p>
+                <p>
+                  Want maximum width? Read the full <Link to="/king-size-bed-dimensions" className="text-accent font-semibold hover:underline">King size bed dimensions guide (76" × 80")</Link>, or if you're over 6 feet tall, the <Link to="/california-king-size-bed-dimensions" className="text-accent font-semibold hover:underline">California King dimensions (72" × 84")</Link> add the extra length taller sleepers need.
+                </p>
+              </div>
+
+              <div className="mt-10 p-6 bg-card rounded-2xl border border-border">
+                <h3 className="font-serif text-xl font-semibold mb-3">Not sure which size fits your space?</h3>
+                <p className="text-muted-foreground mb-4">
+                  Use our <Link to="/compare" className="text-accent font-medium hover:underline">side-by-side mattress size comparison tool</Link> to overlay any two sizes, or try the <Link to="/calculator" className="text-accent font-medium hover:underline">bedroom size calculator</Link> to check clearance around the bed. Still undecided? Take the <Link to="/quiz" className="text-accent font-medium hover:underline">2-minute mattress size quiz</Link> for a personalized recommendation, or browse the <Link to="/faq" className="text-accent font-medium hover:underline">bed size FAQ</Link> and <Link to="/blog" className="text-accent font-medium hover:underline">sleep & sizing blog</Link> for expert answers.
+                </p>
+                <p className="text-sm text-muted-foreground">
+                  New to mattress shopping? Start with our <Link to="/how-to-use" className="text-accent hover:underline">how-to-use guide</Link>, or read <Link to="/about" className="text-accent hover:underline">about our size chart methodology</Link>.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* Features Grid */}
         <section className="py-12 md:py-20">
           <div className="container mx-auto px-4">
