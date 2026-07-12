@@ -41,11 +41,16 @@ const AdminPostEditor = () => {
   const upd = (k: keyof typeof form) => (v: any) => setForm((f) => ({ ...f, [k]: v }));
 
   const uploadFeatured = async (file: File) => {
-    const path = `featured/${Date.now()}-${file.name}`;
-    const { error } = await supabase.storage.from("blog-images").upload(path, file);
+    const safeName = file.name.replace(/[^a-z0-9.\-_]/gi, "_");
+    const path = `featured/${Date.now()}-${safeName}`;
+    const { error } = await supabase.storage.from("blog-images").upload(path, file, { upsert: true });
     if (error) return toast.error(error.message);
-    const { data } = supabase.storage.from("blog-images").getPublicUrl(path);
-    upd("featured_image")(data.publicUrl);
+    const { data, error: signedError } = await supabase.storage
+      .from("blog-images")
+      .createSignedUrl(path, 60 * 60 * 24 * 365 * 10);
+    if (signedError || !data?.signedUrl) return toast.error(signedError?.message || "Image uploaded but preview URL failed");
+    upd("featured_image")(data.signedUrl);
+    toast.success("Featured image uploaded");
   };
 
   const save = async () => {
