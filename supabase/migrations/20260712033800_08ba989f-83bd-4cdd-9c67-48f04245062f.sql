@@ -1,0 +1,1 @@
+UPDATE public.page_seo SET canonical_url = 'https://www.kingsizebeddimensions.com/' WHERE page_key = 'home' AND (canonical_url IS NULL OR canonical_url = '');
