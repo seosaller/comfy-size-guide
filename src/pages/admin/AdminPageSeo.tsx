@@ -17,6 +17,19 @@ interface Row {
 const AdminPageSeo = () => {
   const [rows, setRows] = useState<Row[]>([]);
   const [saving, setSaving] = useState<string | null>(null);
+  const [uploading, setUploading] = useState<string | null>(null);
+
+  const uploadOg = async (r: Row, file: File) => {
+    setUploading(r.id);
+    const path = `og/${r.page_key}-${Date.now()}-${file.name.replace(/[^a-z0-9.\-_]/gi, "_")}`;
+    const { error: upErr } = await supabase.storage.from("blog-images").upload(path, file, { upsert: true });
+    if (upErr) { setUploading(null); return toast.error(upErr.message); }
+    const { data, error: sErr } = await supabase.storage.from("blog-images").createSignedUrl(path, 60 * 60 * 24 * 365 * 10);
+    setUploading(null);
+    if (sErr || !data) return toast.error(sErr?.message || "Failed to sign URL");
+    update(r.id, "og_image", data.signedUrl);
+    toast.success("Image uploaded. Click Save to persist.");
+  };
 
   useEffect(() => {
     supabase.from("page_seo").select("*").order("path").then(({ data }) => setRows((data as Row[]) || []));
@@ -72,14 +85,21 @@ const AdminPageSeo = () => {
               <Textarea rows={2} value={r.description || ""} onChange={(e) => update(r.id, "description", e.target.value)} />
             </div>
             <div>
-              <Label>Social Sharing Image (OG Image URL)</Label>
+              <Label>Social Sharing Image (upload, 1200×630 recommended)</Label>
               <Input
-                value={r.og_image || ""}
-                onChange={(e) => update(r.id, "og_image", e.target.value)}
-                placeholder="https://example.com/og-image.jpg (absolute URL, 1200×630 recommended)"
+                type="file"
+                accept="image/*"
+                disabled={uploading === r.id}
+                onChange={(e) => e.target.files?.[0] && uploadOg(r, e.target.files[0])}
               />
+              {uploading === r.id && <p className="text-xs text-muted-foreground mt-1">Uploading…</p>}
               {r.og_image && (
-                <img src={r.og_image} alt="OG preview" className="mt-2 h-24 rounded border object-cover" />
+                <div className="mt-2 flex items-center gap-3">
+                  <img src={r.og_image} alt="OG preview" className="h-24 rounded border object-cover" />
+                  <Button type="button" size="sm" variant="outline" onClick={() => update(r.id, "og_image", null)}>
+                    Remove
+                  </Button>
+                </div>
               )}
             </div>
           </Card>
