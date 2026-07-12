@@ -28,7 +28,8 @@ const AdminPageSeo = () => {
   const save = async (r: Row) => {
     setSaving(r.id);
     const { error } = await supabase.from("page_seo").update({
-      title: r.title, description: r.description, canonical_url: r.canonical_url, force_index: r.force_index,
+      title: r.title, description: r.description, canonical_url: r.canonical_url,
+      force_index: r.force_index, og_image: r.og_image,
     }).eq("id", r.id);
     setSaving(null);
     if (error) return toast.error(error.message);
