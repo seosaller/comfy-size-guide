@@ -11,6 +11,7 @@ import { toast } from "sonner";
 interface Row {
   id: string; page_key: string; path: string;
   title: string | null; description: string | null; canonical_url: string | null; force_index: boolean;
+  og_image: string | null;
 }
 
 const AdminPageSeo = () => {
