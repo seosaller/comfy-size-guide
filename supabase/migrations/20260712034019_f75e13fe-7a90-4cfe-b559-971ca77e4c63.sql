@@ -1,0 +1,1 @@
+UPDATE public.page_seo SET title=NULL, description=NULL WHERE page_key='calculator';
