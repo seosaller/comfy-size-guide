@@ -71,6 +71,17 @@ const AdminPageSeo = () => {
               <Label>Meta Description</Label>
               <Textarea rows={2} value={r.description || ""} onChange={(e) => update(r.id, "description", e.target.value)} />
             </div>
+            <div>
+              <Label>Social Sharing Image (OG Image URL)</Label>
+              <Input
+                value={r.og_image || ""}
+                onChange={(e) => update(r.id, "og_image", e.target.value)}
+                placeholder="https://example.com/og-image.jpg (absolute URL, 1200×630 recommended)"
+              />
+              {r.og_image && (
+                <img src={r.og_image} alt="OG preview" className="mt-2 h-24 rounded border object-cover" />
+              )}
+            </div>
           </Card>
         ))}
       </div>
