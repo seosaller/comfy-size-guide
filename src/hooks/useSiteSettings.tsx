@@ -36,13 +36,17 @@ export const SiteSettingsProvider = ({ children }: { children: ReactNode }) => {
   // Sync favicon into <head>
   useEffect(() => {
     if (!settings.favicon) return;
-    let link: HTMLLinkElement | null = document.querySelector("link[rel~='icon']");
-    if (!link) {
-      link = document.createElement("link");
-      link.rel = "icon";
-      document.head.appendChild(link);
-    }
-    link.href = settings.favicon;
+    const iconSelectors = [
+      "link[rel='icon']",
+      "link[rel='shortcut icon']",
+      "link[rel='apple-touch-icon']",
+    ];
+
+    iconSelectors.forEach((selector) => {
+      document.querySelectorAll<HTMLLinkElement>(selector).forEach((link) => {
+        link.href = settings.favicon as string;
+      });
+    });
   }, [settings.favicon]);
 
   const value: Ctx = {
