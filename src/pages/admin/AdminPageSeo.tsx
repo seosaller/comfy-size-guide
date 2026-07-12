@@ -17,6 +17,19 @@ interface Row {
 const AdminPageSeo = () => {
   const [rows, setRows] = useState<Row[]>([]);
   const [saving, setSaving] = useState<string | null>(null);
+  const [uploading, setUploading] = useState<string | null>(null);
+
+  const uploadOg = async (r: Row, file: File) => {
+    setUploading(r.id);
+    const path = `og/${r.page_key}-${Date.now()}-${file.name.replace(/[^a-z0-9.\-_]/gi, "_")}`;
+    const { error: upErr } = await supabase.storage.from("blog-images").upload(path, file, { upsert: true });
+    if (upErr) { setUploading(null); return toast.error(upErr.message); }
+    const { data, error: sErr } = await supabase.storage.from("blog-images").createSignedUrl(path, 60 * 60 * 24 * 365 * 10);
+    setUploading(null);
+    if (sErr || !data) return toast.error(sErr?.message || "Failed to sign URL");
+    update(r.id, "og_image", data.signedUrl);
+    toast.success("Image uploaded. Click Save to persist.");
+  };
 
   useEffect(() => {
     supabase.from("page_seo").select("*").order("path").then(({ data }) => setRows((data as Row[]) || []));
