@@ -8,6 +8,7 @@ import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Ruler, Users, Home, Check } from "lucide-react";
 import { Helmet } from "react-helmet-async";
+import PageSeo from "@/components/PageSeo";
 
 const TwinXLSizePage = () => {
   const size = getMattressSizeById("twin-xl")!;
@@ -97,6 +98,7 @@ const TwinXLSizePage = () => {
         <meta name="twitter:description" content="Twin XL beds are the college dorm standard. Two Twin XLs equal one King." />
         <meta name="twitter:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
       </Helmet>
+      <PageSeo pageKey="twin-xl" />
       <Header />
 
       <main className="py-12 md:py-20">

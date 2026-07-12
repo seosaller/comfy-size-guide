@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import Footer from "@/components/Footer";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Helmet } from "react-helmet-async";
+import PageSeo from "@/components/PageSeo";
 
 const faqs = [
   {
@@ -87,6 +88,7 @@ const FAQPage = () => {
           })}
         </script>
       </Helmet>
+      <PageSeo pageKey="faq" />
       <Header />
 
       <main className="py-12 md:py-20">

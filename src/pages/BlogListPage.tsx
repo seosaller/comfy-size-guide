@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
+import PageSeo from "@/components/PageSeo";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { supabase } from "@/integrations/supabase/client";
@@ -29,6 +30,7 @@ const BlogListPage = () => {
         <title>Blog — Mattress Size Guides & Sleep Tips | King Size Bed Dimensions</title>
         <meta name="description" content="Expert articles on mattress sizes, bed dimensions, room planning, and sleep tips." />
       </Helmet>
+      <PageSeo pageKey="blog" />
       <Header />
       <main className="container mx-auto px-4 py-12 md:py-20">
         <div className="text-center mb-12">

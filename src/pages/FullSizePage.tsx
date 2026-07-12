@@ -8,6 +8,7 @@ import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Ruler, Users, Home, Check } from "lucide-react";
 import { Helmet } from "react-helmet-async";
+import PageSeo from "@/components/PageSeo";
 
 const FullSizePage = () => {
   const size = getMattressSizeById("full")!;
@@ -98,6 +99,7 @@ const FullSizePage = () => {
         <meta name="twitter:description" content="Full beds measure 54×75 inches. Ideal for single adults and guest rooms." />
         <meta name="twitter:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
       </Helmet>
+      <PageSeo pageKey="full" />
       <Header />
 
       <main className="py-12 md:py-20">

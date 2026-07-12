@@ -13,6 +13,7 @@ import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import { ArrowRight, Scale, Calculator, HelpCircle } from "lucide-react";
 import { Helmet } from "react-helmet-async";
+import PageSeo from "@/components/PageSeo";
 
 const Index = () => {
   const [selectedSize, setSelectedSize] = useState<string>("queen");
@@ -224,7 +225,7 @@ const Index = () => {
         <title>Bed Dimensions Guide 2026 — King, Queen, Twin & All Mattress Sizes</title>
         <meta name="description" content="Every standard US mattress size broken down — King (76×80), Queen (60×80), Full, Twin & Cal King. Dimensions in inches, feet, and CM with free room calculator and visual comparison." />
         <meta name="keywords" content="king size bed dimensions, mattress size chart 2026, bed dimensions in inches, queen vs king mattress, california king size, twin xl dimensions, mattress comparison" />
-        <link rel="canonical" href="https://www.kingsizebeddimensions.com/" />
+        
         <link rel="alternate" hrefLang="en" href="https://www.kingsizebeddimensions.com/" />
         <link rel="alternate" hrefLang="x-default" href="https://www.kingsizebeddimensions.com/" />
 
@@ -251,6 +252,7 @@ const Index = () => {
         <script type="application/ld+json">{JSON.stringify(itemListSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
       </Helmet>
+      <PageSeo pageKey="home" />
       <Header />
 
       <main>

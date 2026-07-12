@@ -8,6 +8,7 @@ import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Ruler, Users, Home, Check } from "lucide-react";
 import { Helmet } from "react-helmet-async";
+import PageSeo from "@/components/PageSeo";
 
 const TwinSizePage = () => {
   const size = getMattressSizeById("twin")!;
@@ -99,6 +100,7 @@ const TwinSizePage = () => {
         <meta name="twitter:description" content="Twin beds are 38×75 inches — the most affordable standard size for kids and teens." />
         <meta name="twitter:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
       </Helmet>
+      <PageSeo pageKey="twin" />
       <Header />
 
       <main className="py-12 md:py-20">
