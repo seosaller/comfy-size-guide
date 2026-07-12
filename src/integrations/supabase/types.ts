@@ -74,6 +74,7 @@ export type Database = {
           description: string | null
           force_index: boolean
           id: string
+          og_image: string | null
           page_key: string
           path: string
           title: string | null
@@ -84,6 +85,7 @@ export type Database = {
           description?: string | null
           force_index?: boolean
           id?: string
+          og_image?: string | null
           page_key: string
           path: string
           title?: string | null
@@ -94,6 +96,7 @@ export type Database = {
           description?: string | null
           force_index?: boolean
           id?: string
+          og_image?: string | null
           page_key?: string
           path?: string
           title?: string | null
