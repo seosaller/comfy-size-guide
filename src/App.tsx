@@ -5,6 +5,8 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { HelmetProvider } from "react-helmet-async";
 import { UnitProvider } from "@/hooks/useUnitToggle";
+import { SiteSettingsProvider } from "@/hooks/useSiteSettings";
+import AdminSettings from "./pages/admin/AdminSettings";
 import Index from "./pages/Index";
 import ComparePage from "./pages/ComparePage";
 import CalculatorPage from "./pages/CalculatorPage";
@@ -38,6 +40,7 @@ const App = () => (
   <HelmetProvider>
     <QueryClientProvider client={queryClient}>
       <UnitProvider>
+       <SiteSettingsProvider>
         <TooltipProvider>
           <Toaster />
           <Sonner />
@@ -67,11 +70,13 @@ const App = () => (
                 <Route index element={<AdminPostsList />} />
                 <Route path="posts/:id" element={<AdminPostEditor />} />
                 <Route path="pages" element={<AdminPageSeo />} />
+                <Route path="settings" element={<AdminSettings />} />
               </Route>
               <Route path="*" element={<NotFound />} />
             </Routes>
           </BrowserRouter>
         </TooltipProvider>
+       </SiteSettingsProvider>
       </UnitProvider>
     </QueryClientProvider>
   </HelmetProvider>
