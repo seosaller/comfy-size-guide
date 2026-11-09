@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { mattressSizes } from "@/data/mattressSizes";
@@ -44,8 +45,9 @@ const CalculatorPage = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>Will Your Mattress Fit? Free Room Size Calculator (2026)</title>
-        <meta name="description" content="Plug in your bedroom dimensions in feet or meters and instantly see which mattress sizes fit with proper walking clearance. Works for Twin through California King." />
+        <link rel="canonical" href="https://www.kingsizebeddimensions.com/calculator" />
+        <title>Bedroom Fit Calculator | Will Your Mattress Fit?</title>
+        <meta name="description" content="Enter your room width and length to estimate fit for six U.S. mattress sizes. Check the frame and furniture before buying." />
         <link rel="alternate" hrefLang="en" href="https://www.kingsizebeddimensions.com/calculator" />
         <link rel="alternate" hrefLang="x-default" href="https://www.kingsizebeddimensions.com/calculator" />
         <meta property="og:title" content="Bedroom Size Calculator — Check Mattress Fit Instantly" />
@@ -72,12 +74,7 @@ const CalculatorPage = () => {
               name: "King Size Bed Dimensions",
               url: "https://www.kingsizebeddimensions.com",
             },
-            speakable: {
-              "@type": "SpeakableSpecification",
-              cssSelector: ["h1"],
-            },
-            lastReviewed: "2026-03-22",
-            inLanguage: "en-US",
+                    inLanguage: "en-US",
           })}
         </script>
         <script type="application/ld+json">
@@ -123,7 +120,7 @@ const CalculatorPage = () => {
               Room Size Calculator
             </h1>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Enter your room dimensions to see which mattress sizes will fit comfortably with proper clearance for walking and furniture.
+              Enter the width and length of your room to see which bare mattress sizes fit in the orientation shown.
             </p>
           </div>
 
@@ -185,7 +182,7 @@ const CalculatorPage = () => {
               </div>
 
               <p className="text-sm text-muted-foreground mt-4">
-                We recommend at least 2 feet (60 cm) of clearance on each side for comfortable movement.
+                The estimate reserves 24 inches on each side and 44 inches along the room’s length for walking space and furniture.
               </p>
             </div>
           </div>
@@ -291,6 +288,7 @@ const CalculatorPage = () => {
             </div>
           </div>
         </div>
+      <p className="mx-auto my-6 max-w-3xl px-4 text-muted-foreground">The results use mattress sizes. To check the real layout, measure the outside of the bed frame and mark it on the floor. If you are deciding between two beds, use the <Link to="/compare" className="underline underline-offset-2">side-by-side mattress comparison</Link>. For doors, drawers and delivery access, see the <Link to="/how-to-use" className="underline underline-offset-2">guide to measuring a bedroom</Link>.</p>
       </main>
 
       <Footer />
