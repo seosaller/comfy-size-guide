@@ -36,7 +36,7 @@ const KingSizePage = () => {
         <section id="quick-answer" aria-label="Quick answer" className="my-6 rounded-xl border bg-card p-5 md:p-7">
           <p className="text-lg">
             A standard U.S. king mattress is <strong>{size.width} inches wide and {size.length} inches long</strong>,
-            or about <strong>{size.widthCm} × {size.lengthCm} cm</strong>. A king gives you 16 more inches of width than a queen and keeps the same length.
+            or about <strong>{size.widthCm} × {size.lengthCm} cm</strong>. That is 6 feet 4 inches wide and 6 feet 8 inches long.
           </p>
         </section>
         <TableOfContents items={[
@@ -60,12 +60,12 @@ const KingSizePage = () => {
         </section>
         <section id="specifications" className="my-8">
           <h2 className="mb-3 font-serif text-2xl font-bold">Will it fit your room?</h2>
-          <p>A 12-foot-wide room leaves 68 inches across the room after you subtract the bare mattress. Centered, that is 34 inches on each side before the frame and furniture. Measure the outside width of the frame, especially if it has an upholstered edge.</p>
+          <p>In a 12 × 12-foot room, a centered king mattress leaves 34 inches on each side and 64 inches at the foot if the head is against the wall. Those numbers are for the mattress alone. A frame that is 82 inches wide and 86 inches long would leave 31 inches on each side and 58 inches at the foot in the same room.</p>
           <p className="mt-3">Try the <Link to="/calculator" className="underline">bedroom fit calculator</Link>, then mark the frame footprint on your floor with painter’s tape. Open the doors and drawers to see how much space you can actually use.</p>
         </section>
         <section id="comparisons" className="my-8">
           <h2 className="mb-3 font-serif text-2xl font-bold">Sizes to compare</h2>
-          <p>Compare this mattress with a <Link to="/queen-size-bed-dimensions" className="underline">Queen mattress</Link> or a <Link to="/california-king-size-bed-dimensions" className="underline">California King mattress</Link>. The <Link to="/compare" className="underline">side-by-side size tool</Link> shows the difference to scale.</p>
+          <p>A <Link to="/queen-size-bed-dimensions" className="underline">queen mattress</Link> is 16 inches narrower than a king and the same length. A <Link to="/california-king-size-bed-dimensions" className="underline">California king</Link> is 4 inches narrower and 4 inches longer. Choose based on where you need the extra room, then use the <Link to="/compare" className="underline">side-by-side mattress comparison</Link> to see the difference to scale.</p>
         </section>
         <section id="recommendation" className="my-8">
           <h2 className="mb-3 font-serif text-2xl font-bold">What to check before buying</h2>
@@ -76,10 +76,14 @@ const KingSizePage = () => {
           <h2 className="mb-3 font-serif text-2xl font-bold">Common questions</h2>
           <h3 className="font-semibold">Will two regular twins make a king?</h3>
           <p className="mt-2">Two regular twins are 76 inches wide together and only 75 inches long. Two Twin XL mattresses reach the full 80-inch king length.</p>
+          <h3 className="mt-5 font-semibold">Can a king bed fit in a 10 × 10-foot room?</h3>
+          <p className="mt-2">The mattress fits on paper. Centered, it leaves 22 inches on each side before the frame and furniture. If you need access on both sides, a queen leaves 30 inches on each side in the same room.</p>
+          <h3 className="mt-5 font-semibold">How wide is a king bed frame?</h3>
+          <p className="mt-2">The outside width depends on the frame. Check the seller’s overall width, including the headboard or side rails. For mattress fit, check the inside opening as well.</p>
           <p className="mt-3">See more <Link to="/faq" className="underline">mattress size questions</Link>.</p>
         </section>
         <p className="border-t pt-4 text-sm text-muted-foreground">
-          Size references include the <a className="underline" href="https://casper.com/pages/mattress-size-comparison-guide">Casper U.S. mattress size guide</a> and the <a className="underline" href="https://www.nestbedding.com/pages/mattress-size-guide">Nest Bedding size chart</a>.
+          Size references include the <a className="underline" href="https://casper.com/pages/mattress-size-comparison-guide">Casper U.S. mattress size guide</a> and the <a className="underline" href="https://www.nestbedding.com/pages/mattress-size-guide">Nest Bedding size chart</a>. For an example of model variation, <a className="underline" href="https://www.serta.com/collections/shop-king-size-mattress">Serta lists a king at about 76 × 79.5 inches</a>.
           Read <Link to="/about" className="underline">how we present dimensions and room estimates</Link>.
         </p>
       </main>

@@ -13,8 +13,20 @@ const CalculatorPage = () => {
   const [roomLength, setRoomLength] = useState<string>("14");
   const [unit, setUnit] = useState<"feet" | "meters">("feet");
 
-  const roomWidthInches = unit === "feet" ? parseFloat(roomWidth) * 12 : parseFloat(roomWidth) * 39.37;
-  const roomLengthInches = unit === "feet" ? parseFloat(roomLength) * 12 : parseFloat(roomLength) * 39.37;
+  const changeUnit = (nextUnit: "feet" | "meters") => {
+    if (unit === nextUnit) return;
+    const multiplier = nextUnit === "meters" ? 0.3048 : 1 / 0.3048;
+    const convert = (value: string) => value ? String(Number((Number(value) * multiplier).toFixed(4))) : "";
+    setRoomWidth(convert(roomWidth));
+    setRoomLength(convert(roomLength));
+    setUnit(nextUnit);
+  };
+
+  const roomWidthInches = unit === "feet" ? parseFloat(roomWidth) * 12 : parseFloat(roomWidth) / 0.0254;
+  const roomLengthInches = unit === "feet" ? parseFloat(roomLength) * 12 : parseFloat(roomLength) / 0.0254;
+
+  const validDimensions = Number.isFinite(roomWidthInches) && Number.isFinite(roomLengthInches)
+    && roomWidthInches > 0 && roomLengthInches > 0;
 
   const minClearance = 24; // inches on each side for walking
   const nightstandSpace = 20; // inches for nightstand
@@ -133,7 +145,8 @@ const CalculatorPage = () => {
 
               <div className="flex gap-4 mb-6">
                 <button
-                  onClick={() => setUnit("feet")}
+                  onClick={() => changeUnit("feet")}
+                  aria-pressed={unit === "feet"}
                   className={`flex-1 py-2 rounded-lg border-2 transition-all ${
                     unit === "feet"
                       ? "border-accent bg-accent/10 text-foreground"
@@ -143,7 +156,8 @@ const CalculatorPage = () => {
                   Feet
                 </button>
                 <button
-                  onClick={() => setUnit("meters")}
+                  onClick={() => changeUnit("meters")}
+                  aria-pressed={unit === "meters"}
                   className={`flex-1 py-2 rounded-lg border-2 transition-all ${
                     unit === "meters"
                       ? "border-accent bg-accent/10 text-foreground"
@@ -156,11 +170,14 @@ const CalculatorPage = () => {
 
               <div className="grid grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-sm font-medium text-foreground mb-2">
+                  <label htmlFor="room-width" className="block text-sm font-medium text-foreground mb-2">
                     Room Width ({unit})
                   </label>
                   <input
+                    id="room-width"
                     type="number"
+                    min="0"
+                    step="any"
                     value={roomWidth}
                     onChange={(e) => setRoomWidth(e.target.value)}
                     className="w-full px-4 py-3 rounded-lg border border-border bg-background text-foreground focus:outline-none focus:ring-2 focus:ring-accent"
@@ -168,11 +185,14 @@ const CalculatorPage = () => {
                   />
                 </div>
                 <div>
-                  <label className="block text-sm font-medium text-foreground mb-2">
+                  <label htmlFor="room-length" className="block text-sm font-medium text-foreground mb-2">
                     Room Length ({unit})
                   </label>
                   <input
+                    id="room-length"
                     type="number"
+                    min="0"
+                    step="any"
                     value={roomLength}
                     onChange={(e) => setRoomLength(e.target.value)}
                     className="w-full px-4 py-3 rounded-lg border border-border bg-background text-foreground focus:outline-none focus:ring-2 focus:ring-accent"
@@ -187,9 +207,10 @@ const CalculatorPage = () => {
             </div>
           </div>
 
+          {!validDimensions && <p className="mb-6 text-center" role="status">Enter a width and length greater than zero to see results.</p>}
           {/* Results */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
-            {mattressSizes.map((size) => {
+            {validDimensions && mattressSizes.map((size) => {
               const fit = calculateFit(size.width, size.length);
 
               return (
@@ -213,6 +234,11 @@ const CalculatorPage = () => {
                       <p className="text-sm text-muted-foreground">
                         {size.width}" × {size.length}"
                       </p>
+                      {fit !== "no" && (
+                        <p className="mt-1 text-sm text-muted-foreground">
+                          {((roomWidthInches - size.width) / 2).toFixed(1)} in per side and {(roomLengthInches - size.length).toFixed(1)} in at the foot before the frame.
+                        </p>
+                      )}
                     </div>
                     <div
                       className={`w-10 h-10 rounded-full flex items-center justify-center ${
@@ -271,11 +297,11 @@ const CalculatorPage = () => {
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
               <div className="flex items-center gap-3">
                 <div className="w-4 h-4 rounded-full bg-green-500" />
-                <span className="text-sm text-foreground">Excellent - 3+ feet clearance</span>
+                <span className="text-sm text-foreground">Extra room on the sides and at the foot</span>
               </div>
               <div className="flex items-center gap-3">
                 <div className="w-4 h-4 rounded-full bg-accent" />
-                <span className="text-sm text-foreground">Good - 2+ feet clearance</span>
+                <span className="text-sm text-foreground">Meets the calculator’s clearance allowances</span>
               </div>
               <div className="flex items-center gap-3">
                 <div className="w-4 h-4 rounded-full bg-yellow-500" />

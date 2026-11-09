@@ -26,6 +26,7 @@ const Footer = () => {
       { name: "How to Use", path: "/how-to-use" },
       { name: "FAQ", path: "/faq" },
       { name: "About Us", path: "/about" },
+      { name: "Sitemap", path: "/sitemap" },
     ],
     legal: [
       { name: "Privacy Policy", path: "/privacy" },
@@ -43,7 +44,7 @@ const Footer = () => {
               <img src={footerLogo} alt="King Size Bed Dimensions" className="h-16 w-auto" />
             </Link>
             <p className="text-primary-foreground/70 text-sm leading-relaxed mb-6">
-              Your ultimate guide to finding the perfect mattress size.
+              U.S. mattress measurements and tools for planning your bedroom.
             </p>
             <div className="flex flex-col gap-2 text-sm text-primary-foreground/70">
               <div className="flex items-center gap-2">

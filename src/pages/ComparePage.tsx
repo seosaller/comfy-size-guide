@@ -133,6 +133,28 @@ const ComparePage = () => {
             />
           </div>
 
+          <section className="mx-auto mb-8 max-w-3xl text-center" aria-label="Common mattress comparisons">
+            <h2 className="mb-3 font-serif text-2xl font-semibold">Compare two sizes</h2>
+            <div className="flex flex-wrap justify-center gap-2">
+              {[
+                { label: "Queen vs. king", sizes: ["queen", "king"] },
+                { label: "King vs. California king", sizes: ["king", "california-king"] },
+                { label: "Full vs. queen", sizes: ["full", "queen"] },
+                { label: "Twin vs. Twin XL", sizes: ["twin", "twin-xl"] },
+              ].map(({ label, sizes }) => (
+                <button
+                  key={label}
+                  type="button"
+                  onClick={() => setSelectedSizes(sizes)}
+                  aria-pressed={selectedSizes.length === sizes.length && sizes.every((size) => selectedSizes.includes(size))}
+                  className="rounded-lg border border-border px-3 py-2 text-sm hover:bg-muted aria-pressed:border-accent aria-pressed:bg-accent/10"
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+          </section>
+
           {/* Size Toggles */}
           <div className="flex flex-wrap justify-center gap-3 mb-12">
             {mattressSizes.map((size) => {
@@ -141,6 +163,7 @@ const ComparePage = () => {
                 <button
                   key={size.id}
                   onClick={() => toggleSize(size.id)}
+                  aria-pressed={isSelected}
                   className={`flex items-center gap-2 px-4 py-2 rounded-full border-2 transition-all duration-300 ${
                     isSelected
                       ? "border-accent bg-accent/10 text-foreground"

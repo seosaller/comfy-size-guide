@@ -1,12 +1,12 @@
+import { lazy, Suspense, type ComponentProps } from "react";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-import { HelmetProvider } from "react-helmet-async";
+import { Routes, Route } from "react-router-dom";
+import { Helmet, HelmetProvider } from "react-helmet-async";
 import { UnitProvider } from "@/hooks/useUnitToggle";
 import { SiteSettingsProvider } from "@/hooks/useSiteSettings";
-import AdminSettings from "./pages/admin/AdminSettings";
 import Index from "./pages/Index";
 import ComparePage from "./pages/ComparePage";
 import CalculatorPage from "./pages/CalculatorPage";
@@ -26,47 +26,58 @@ import TwinXLSizePage from "./pages/TwinXLSizePage";
 import BlogListPage from "./pages/BlogListPage";
 import BlogPostPage from "./pages/BlogPostPage";
 import AuthPage from "./pages/AuthPage";
-import AdminLayout from "./pages/admin/AdminLayout";
-import AdminPostsList from "./pages/admin/AdminPostsList";
-import AdminPostEditor from "./pages/admin/AdminPostEditor";
-import AdminPageSeo from "./pages/admin/AdminPageSeo";
 import AdminGuard from "./components/AdminGuard";
 import ScrollToTop from "./components/ScrollToTop";
 import NotFound from "./pages/NotFound";
 
+const AdminSettings = lazy(() => import("./pages/admin/AdminSettings"));
+const AdminLayout = lazy(() => import("./pages/admin/AdminLayout"));
+const AdminPostsList = lazy(() => import("./pages/admin/AdminPostsList"));
+const AdminPostEditor = lazy(() => import("./pages/admin/AdminPostEditor"));
+const AdminPageSeo = lazy(() => import("./pages/admin/AdminPageSeo"));
+
+export const publicPages = [
+  { path: "/", Page: Index },
+  { path: "/compare", Page: ComparePage },
+  { path: "/calculator", Page: CalculatorPage },
+  { path: "/quiz", Page: QuizPage },
+  { path: "/faq", Page: FAQPage },
+  { path: "/how-to-use", Page: HowToUsePage },
+  { path: "/about", Page: AboutPage },
+  { path: "/privacy", Page: PrivacyPage },
+  { path: "/terms", Page: TermsPage },
+  { path: "/king-size-bed-dimensions", Page: KingSizePage },
+  { path: "/california-king-size-bed-dimensions", Page: CaliforniaKingSizePage },
+  { path: "/queen-size-bed-dimensions", Page: QueenSizePage },
+  { path: "/full-size-bed-dimensions", Page: FullSizePage },
+  { path: "/twin-size-bed-dimensions", Page: TwinSizePage },
+  { path: "/twin-xl-size-bed-dimensions", Page: TwinXLSizePage },
+  { path: "/sitemap", Page: SitemapPage },
+  { path: "/blog", Page: BlogListPage },
+];
+
 const queryClient = new QueryClient();
 
-const App = () => (
-  <HelmetProvider>
+const App = ({ helmetContext }: { helmetContext?: ComponentProps<typeof HelmetProvider>["context"] }) => (
+  <HelmetProvider context={helmetContext}>
+    <Helmet>
+      <meta property="og:type" content="website" />
+      <meta property="og:site_name" content="King Size Bed Dimensions" />
+      <meta property="og:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
+      <meta name="twitter:card" content="summary_large_image" />
+    </Helmet>
     <QueryClientProvider client={queryClient}>
       <UnitProvider>
        <SiteSettingsProvider>
         <TooltipProvider>
           <Toaster />
           <Sonner />
-          <BrowserRouter>
             <ScrollToTop />
             <Routes>
-              <Route path="/" element={<Index />} />
-              <Route path="/compare" element={<ComparePage />} />
-              <Route path="/calculator" element={<CalculatorPage />} />
-              <Route path="/quiz" element={<QuizPage />} />
-              <Route path="/faq" element={<FAQPage />} />
-              <Route path="/how-to-use" element={<HowToUsePage />} />
-              <Route path="/about" element={<AboutPage />} />
-              <Route path="/privacy" element={<PrivacyPage />} />
-              <Route path="/terms" element={<TermsPage />} />
-              <Route path="/king-size-bed-dimensions" element={<KingSizePage />} />
-              <Route path="/california-king-size-bed-dimensions" element={<CaliforniaKingSizePage />} />
-              <Route path="/queen-size-bed-dimensions" element={<QueenSizePage />} />
-              <Route path="/full-size-bed-dimensions" element={<FullSizePage />} />
-              <Route path="/twin-size-bed-dimensions" element={<TwinSizePage />} />
-              <Route path="/twin-xl-size-bed-dimensions" element={<TwinXLSizePage />} />
-              <Route path="/sitemap" element={<SitemapPage />} />
-              <Route path="/blog" element={<BlogListPage />} />
+              {publicPages.map(({ path, Page }) => <Route key={path} path={path} element={<Page />} />)}
               <Route path="/blog/:slug" element={<BlogPostPage />} />
               <Route path="/auth" element={<AuthPage />} />
-              <Route path="/admin" element={<AdminGuard><AdminLayout /></AdminGuard>}>
+              <Route path="/admin" element={<AdminGuard><Suspense fallback={<p>Loading admin…</p>}><AdminLayout /></Suspense></AdminGuard>}>
                 <Route index element={<AdminPostsList />} />
                 <Route path="posts/:id" element={<AdminPostEditor />} />
                 <Route path="pages" element={<AdminPageSeo />} />
@@ -74,7 +85,6 @@ const App = () => (
               </Route>
               <Route path="*" element={<NotFound />} />
             </Routes>
-          </BrowserRouter>
         </TooltipProvider>
        </SiteSettingsProvider>
       </UnitProvider>
