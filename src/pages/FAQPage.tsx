@@ -7,8 +7,8 @@ import PageSeo from "@/components/PageSeo";
 
 const faqs = [
   {
-    question: "What is the most popular mattress size?",
-    answer: "Queen size (60\" × 80\") is the most popular mattress size in the United States. It offers a great balance of sleeping space for couples while fitting comfortably in most bedrooms. About 47% of mattress purchases are Queen size.",
+    question: "How much wider is a king than a queen?",
+    answer: "A U.S. king is 16 inches wider than a queen. Both are 80 inches long, so upgrading to a king mainly changes the space you need across the room.",
   },
   {
     question: "What's the difference between King and California King?",
@@ -16,11 +16,11 @@ const faqs = [
   },
   {
     question: "What size mattress fits in a 10x10 room?",
-    answer: "A 10×10 foot room (100 sq ft) can comfortably fit up to a Queen size mattress with adequate clearance for walking and furniture. A Full size would leave more room for additional furniture. A King mattress would technically fit but leave very limited walking space.",
+    answer: "In a 10-foot-wide room, a centered queen mattress leaves 30 inches on each side before you add the frame or furniture. A full leaves 33 inches on each side. Check doors, drawers and the actual frame footprint before you buy.",
   },
   {
     question: "What's the difference between Twin and Twin XL?",
-    answer: "Twin and Twin XL have the same width (38\"), but Twin XL is 5 inches longer (80\" vs 75\"). Twin XL is the standard size for college dormitories and is better suited for taller teenagers or adults. Two Twin XL mattresses equal one King size mattress.",
+    answer: "Twin and Twin XL have the same width (38\"), but Twin XL is 5 inches longer (80\" vs 75\"). Many dorms use Twin XL, so check with your housing office before buying sheets. Two Twin XL mattresses equal one King size mattress.",
   },
   {
     question: "Is Full the same as Double?",
@@ -28,15 +28,15 @@ const faqs = [
   },
   {
     question: "What size bed do I need for two adults?",
-    answer: "For two adults, a Queen (60\" × 80\") is the minimum recommended size, providing 30 inches of width per person. A King (76\" × 80\") offers 38 inches per person, which is closer to the space of a Twin bed for each sleeper.",
+    answer: "A queen gives two adults about 30 inches of width each. A King (76\" × 80\") offers 38 inches per person, which is closer to the space of a Twin bed for each sleeper.",
   },
   {
     question: "How much clearance should I leave around my bed?",
-    answer: "We recommend at least 24 inches (2 feet) of clearance on each side of the bed for comfortable walking. If you're placing nightstands, account for their width as well. At the foot of the bed, 24-36 inches is ideal for easy movement.",
+    answer: "Try leaving at least 24 inches where you walk as a starting point. Test the layout with the actual frame footprint, and leave extra room where drawers open or where you need more space to move.",
   },
   {
     question: "Are mattress sizes the same worldwide?",
-    answer: "No, mattress sizes vary by country. US sizes differ from UK, European, and Australian standards. For example, a UK King (60\" × 78\") is closer to a US Queen. Always check the exact dimensions when purchasing internationally.",
+    answer: "No, mattress sizes vary by country. US sizes differ from UK, European, and Australian standards. Always check the exact dimensions when purchasing internationally.",
   },
   {
     question: "What size mattress is best for a guest room?",
@@ -52,8 +52,9 @@ const FAQPage = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>Mattress Size Questions Answered — Bed Dimensions FAQ (2026)</title>
-        <meta name="description" content="Straight answers to the most searched bed size questions: King vs Cal King, Twin vs Twin XL, what fits a 10×10 room, do Full and Double mean the same thing, and more." />
+        <link rel="canonical" href="https://www.kingsizebeddimensions.com/faq" />
+        <title>Mattress Size FAQ | Dimensions, Room Fit and Sheets</title>
+        <meta name="description" content="Get answers about king vs. California king, twin vs. Twin XL, bed fit in a 10 × 10 room and which fitted sheets to buy." />
         <link rel="alternate" hrefLang="en" href="https://www.kingsizebeddimensions.com/faq" />
         <link rel="alternate" hrefLang="x-default" href="https://www.kingsizebeddimensions.com/faq" />
         <meta property="og:title" content="Mattress Size FAQ — Your Questions Answered" />
@@ -122,6 +123,7 @@ const FAQPage = () => {
             </Accordion>
           </div>
         </div>
+      <p className="mx-auto my-6 max-w-3xl px-4 text-muted-foreground">To put those measurements into practice, try the <Link to="/calculator" className="underline underline-offset-2">bedroom fit calculator</Link> or see the <Link to="/compare" className="underline underline-offset-2">side-by-side mattress comparison</Link>.</p>
       </main>
 
       <Footer />
