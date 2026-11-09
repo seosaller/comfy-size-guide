@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Moon, Target, Heart, Lightbulb } from "lucide-react";
@@ -9,25 +10,26 @@ const AboutPage = () => {
     {
       icon: Target,
       title: "Accuracy First",
-      description: "We provide precise, verified measurements from official sources so you can make informed decisions.",
+      description: "We check common U.S. mattress sizes against published size charts.",
     },
     {
       icon: Heart,
       title: "User-Focused",
-      description: "Every tool we build is designed with your needs in mind - simple, intuitive, and genuinely helpful.",
+      description: "Our tools let you compare mattress footprints and estimate the floor space left over.",
     },
     {
       icon: Lightbulb,
-      title: "Always Improving",
-      description: "We continuously update our tools and content based on user feedback and industry changes.",
+      title: "Corrections",
+      description: "If you find a number or link that looks wrong, send us the page and the product or source you checked.",
     },
   ];
 
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>About King Size Bed Dimensions — Who We Are (2026)</title>
-        <meta name="description" content="We built this site because finding accurate mattress measurements shouldn't be hard. Verified dimensions, interactive tools, and zero fluff — that's our promise." />
+        <link rel="canonical" href="https://www.kingsizebeddimensions.com/about" />
+        <title>About King Size Bed Dimensions | Sources and Methods</title>
+        <meta name="description" content="See where our U.S. mattress dimensions come from, how we convert units and how to report a correction." />
         
         <meta property="og:title" content="About King Size Bed Dimensions" />
         <meta property="og:description" content="Accurate mattress dimensions and interactive tools to help you choose the right bed size." />
@@ -60,7 +62,7 @@ const AboutPage = () => {
               About King Size Bed Dimensions
             </h1>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Your trusted resource for mattress size information, comparison tools, and buying guidance.
+              A reference for comparing U.S. mattress sizes and planning space around a bed.
             </p>
           </div>
 
@@ -68,18 +70,11 @@ const AboutPage = () => {
           <div className="max-w-3xl mx-auto mb-20">
             <div className="prose prose-lg">
               <h2 className="font-serif text-2xl md:text-3xl font-bold text-foreground mb-6">
-                Our Story
+                Where the measurements come from
               </h2>
               <div className="space-y-4 text-muted-foreground leading-relaxed">
-                <p>
-                  Buying a mattress should be simple, but navigating the world of mattress sizes can be surprisingly confusing. Twin, Twin XL, Full, Double, Queen, King, California King - what do they all mean, and which one is right for you?
-                </p>
-                <p>
-                  We created King Size Bed Dimensions to cut through the confusion. Our mission is to provide clear, accurate, and easy-to-understand mattress size information that helps you make the right choice for your sleep needs.
-                </p>
-                <p>
-                  Whether you're buying your first mattress, upgrading to a larger size, or trying to figure out if that King bed will fit in your bedroom, we've got the tools and information you need.
-                </p>
+                <p>The <Link to="/" className="underline underline-offset-2">U.S. mattress size chart</Link> uses the typical sizes published by <a className="underline" href="https://casper.com/pages/mattress-size-comparison-guide">Casper</a> and <a className="underline" href="https://www.nestbedding.com/pages/mattress-size-guide">Nest Bedding</a>. Product measurements can vary. Use the maker’s specifications when buying a mattress, frame or fitted sheet.</p>
+                <p>We list width before length. To convert inches to centimeters, we multiply by 2.54 and round to the nearest whole centimeter. The <Link to="/calculator" className="underline underline-offset-2">bedroom fit calculator</Link> uses typical mattress footprints and fixed clearance allowances. Confirm the space around the frame in your own room.</p>
               </div>
             </div>
           </div>
