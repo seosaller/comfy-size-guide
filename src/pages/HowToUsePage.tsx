@@ -25,7 +25,7 @@ const HowToUsePage = () => {
     {
       icon: Calculator,
       title: "3. Check Your Room Fit",
-      description: "Enter your bedroom dimensions in our Room Calculator. We'll show you which mattress sizes fit with proper clearance for walking and furniture placement.",
+      description: "Enter your bedroom dimensions in our Room Calculator. Use the result as an estimate and leave room for the frame, doors and furniture.",
       link: "/calculator",
       linkText: "Use Room Calculator",
     },
@@ -49,16 +49,17 @@ const HowToUsePage = () => {
     "Measure your bedroom before shopping - include doorways and stairs for delivery access",
     "Consider who will be sleeping on the mattress (single, couple, with pets)",
     "Account for nightstands and other bedroom furniture in your space planning",
-    "Taller individuals (6'+ or 183cm+) should consider Twin XL, Queen, King, or California King",
+    "If you need extra length, compare 75-inch mattresses with 80-inch models and the 84-inch California king",
     "Two Twin XL mattresses equal one King - great for adjustable bases",
-    "Allow 2-3 feet of walking space on at least two sides of the bed",
+    "Tape the frame footprint onto the floor and open every nearby door and drawer",
   ];
 
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>How to Pick the Right Mattress Size — Step-by-Step (2026)</title>
-        <meta name="description" content="Use our free size chart, visual comparison tool, room calculator, and personalized quiz to figure out exactly which bed fits your space and sleep style." />
+        <link rel="canonical" href="https://www.kingsizebeddimensions.com/how-to-use" />
+        <title>How to Measure Your Room for a New Bed</title>
+        <meta name="description" content="Measure your room, compare mattress sizes and check the space around your frame, doors and drawers before ordering a bed." />
         
         <meta property="og:title" content="How to Use Our Mattress Size Tools" />
         <meta property="og:description" content="Step-by-step guide to our size chart, comparison tool, room calculator, and quiz." />
@@ -84,10 +85,10 @@ const HowToUsePage = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h1 className="font-serif text-4xl md:text-5xl font-bold text-foreground mb-4">
-              How to Use King Size Bed Dimensions
+              How to Measure Your Room for a New Bed
             </h1>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Follow these simple steps to find your perfect mattress size. Our tools make it easy to compare, calculate, and decide with confidence.
+              Start with the room. Measure wall to wall where the bed will sit, then write down the outside width and length of the frame you want to buy.
             </p>
           </div>
 
@@ -125,7 +126,7 @@ const HowToUsePage = () => {
           <div className="max-w-4xl mx-auto">
             <div className="bg-secondary/30 rounded-2xl p-8 md:p-12">
               <h2 className="font-serif text-2xl md:text-3xl font-bold text-foreground mb-6 text-center">
-                Pro Tips for Choosing Your Mattress Size
+                Checks Before You Order
               </h2>
               <ul className="space-y-4">
                 {tips.map((tip, index) => (
