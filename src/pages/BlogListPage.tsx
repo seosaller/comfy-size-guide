@@ -27,16 +27,17 @@ const BlogListPage = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>Blog — Mattress Size Guides & Sleep Tips | King Size Bed Dimensions</title>
-        <meta name="description" content="Expert articles on mattress sizes, bed dimensions, room planning, and sleep tips." />
+        <link rel="canonical" href="https://www.kingsizebeddimensions.com/blog" />
+        <title>Mattress Size and Bedroom Planning Blog</title>
+        <meta name="description" content="Read practical guides on choosing mattress sizes, checking room fit and buying sheets that fit." />
       </Helmet>
       <PageSeo pageKey="blog" />
       <Header />
       <main className="container mx-auto px-4 py-12 md:py-20">
         <div className="text-center mb-12">
-          <h1 className="font-serif text-4xl md:text-5xl font-bold mb-4">Blog</h1>
+          <h1 className="font-serif text-4xl md:text-5xl font-bold mb-4">Mattress Size and Bedroom Planning Blog</h1>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Guides, tips, and deep dives on mattress sizes and better sleep.
+            Start with the <Link to="/" className="underline underline-offset-2">U.S. mattress size chart</Link> if you need measurements. Use the articles below when you have a room layout, frame or bedding question.
           </p>
         </div>
 
