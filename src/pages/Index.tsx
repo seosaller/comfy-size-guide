@@ -29,7 +29,7 @@ const Index = () => {
     {
       icon: Calculator,
       title: "Room Calculator",
-      description: "Check if your desired mattress fits perfectly in your bedroom.",
+      description: "See how much space a mattress leaves in your bedroom.",
       link: "/calculator",
     },
     {
@@ -46,11 +46,6 @@ const Index = () => {
     name: "King Size Bed Dimensions",
     url: "https://www.kingsizebeddimensions.com",
     description: "Complete mattress size guide with accurate dimensions for Twin, Full, Queen, King & California King beds. Interactive comparison tools, room calculator, and personalized size quiz.",
-    potentialAction: {
-      "@type": "SearchAction",
-      target: "https://www.kingsizebeddimensions.com/?q={search_term_string}",
-      "query-input": "required name=search_term_string",
-    },
   };
 
   const organizationSchema = {
@@ -74,7 +69,7 @@ const Index = () => {
     "@type": "WebPage",
     "@id": `${siteBase}/`,
     url: `${siteBase}/`,
-    name: "Bed Dimensions Guide 2026 — King, Queen, Twin & All Mattress Sizes",
+    name: "U.S. Mattress Size Chart",
     description: "Every standard US mattress size broken down — King (76×80), Queen (60×80), Full, Twin & Cal King. Dimensions in inches, feet, and CM with free room calculator and visual comparison.",
     isPartOf: {
       "@type": "WebSite",
@@ -82,15 +77,6 @@ const Index = () => {
       name: "King Size Bed Dimensions",
       url: siteBase,
     },
-    speakable: {
-      "@type": "SpeakableSpecification",
-      cssSelector: [
-        "h1",
-        ".hero-description",
-        "[aria-label='Mattress Size Quick Facts']",
-      ],
-    },
-    lastReviewed: "2026-03-22",
     inLanguage: "en-US",
   };
 
@@ -189,16 +175,16 @@ const Index = () => {
       answer: "The six standard US mattress sizes are: Twin (38×75\"), Twin XL (38×80\"), Full/Double (54×75\"), Queen (60×80\"), King (76×80\"), and California King (72×84\"). Each serves different needs from children's beds to spacious couple's mattresses.",
     },
     {
-      question: "Which mattress size is most popular?",
-      answer: "Queen size (60\" × 80\") is the most popular mattress size in the United States, making up roughly 47% of all mattress purchases. It strikes the right balance between sleeping space for two adults and room compatibility for standard-sized bedrooms (10×10 ft minimum).",
+      question: "How much room does each person get on a queen?",
+      answer: "A queen is 60 inches wide, which gives each person about 30 inches if they split the width evenly. A king gives each person 38 inches.",
     },
     {
       question: "How do I choose the right mattress size for my room?",
-      answer: "Measure your bedroom dimensions first, then ensure at least 2 feet (60 cm) of walking space on each side of the bed. A Twin fits rooms 7×10 ft or larger, Full needs 10×10 ft, Queen requires 10×10 ft, and King or California King need at least 12×12 ft. Use our Room Calculator for instant recommendations.",
+      answer: "Measure the room and the outside dimensions of the frame. Leave enough room for your walking route and check that doors and drawers can still open.",
     },
     {
       question: "What is the difference between King and California King beds?",
-      answer: "A King bed measures 76×80 inches — it's the widest standard mattress, giving couples maximum shoulder-to-shoulder room. A California King measures 72×84 inches — 4 inches narrower but 4 inches longer, making it better for sleepers over 6 feet tall. Both need a room of at least 12×12 feet.",
+      answer: "A King bed measures 76×80 inches — it's the widest standard mattress, giving couples maximum shoulder-to-shoulder room. A California King measures 72×84 inches — 4 inches narrower but 4 inches longer, giving sleepers extra room at the foot.",
     },
     {
       question: "Can two Twin XL mattresses make a King?",
@@ -222,14 +208,15 @@ const Index = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>Bed Dimensions Guide 2026 — King, Queen, Twin & All Mattress Sizes</title>
-        <meta name="description" content="Every standard US mattress size broken down — King (76×80), Queen (60×80), Full, Twin & Cal King. Dimensions in inches, feet, and CM with free room calculator and visual comparison." />
-        <meta name="keywords" content="king size bed dimensions, mattress size chart 2026, bed dimensions in inches, queen vs king mattress, california king size, twin xl dimensions, mattress comparison" />
+        <link rel="canonical" href="https://www.kingsizebeddimensions.com/" />
+        <title>U.S. Mattress Size Chart | Twin, Queen, King and More</title>
+        <meta name="description" content="Compare six U.S. mattress sizes in inches and centimeters. Check king vs. California king, see how sizes differ and estimate the space around your bed." />
+
         
         <link rel="alternate" hrefLang="en" href="https://www.kingsizebeddimensions.com/" />
         <link rel="alternate" hrefLang="x-default" href="https://www.kingsizebeddimensions.com/" />
 
-        <meta property="og:title" content="Bed Dimensions Guide 2026 — Every Mattress Size Measured" />
+        <meta property="og:title" content="U.S. Mattress Size Chart" />
         <meta property="og:description" content="King, Queen, Full, Twin & Cal King — all dimensions in inches, feet, and CM. Free room calculator and visual comparison tools." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.kingsizebeddimensions.com/" />
@@ -240,7 +227,7 @@ const Index = () => {
         <meta property="og:site_name" content="King Size Bed Dimensions" />
 
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="King Size Bed Dimensions — Mattress Size Chart 2026" />
+        <meta name="twitter:title" content="U.S. Mattress Size Chart" />
         <meta name="twitter:description" content="Accurate dimensions for every US mattress size. Interactive visual comparison and room calculator." />
         <meta name="twitter:image" content="https://www.kingsizebeddimensions.com/og-image.jpg" />
         <meta name="twitter:image:alt" content="All US mattress sizes compared side by side with dimensions" />
@@ -262,11 +249,10 @@ const Index = () => {
           <div className="container mx-auto px-4 relative">
             <div className="text-center max-w-3xl mx-auto mb-6 animate-slide-up">
               <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-4 leading-tight">
-                Find Your Perfect{" "}
-                <span className="text-accent">Mattress Size</span>
+                U.S. Mattress Size Chart
               </h1>
               <p className="text-base sm:text-lg md:text-xl text-muted-foreground leading-relaxed">
-                Compare all standard mattress dimensions, visualize sizes in your room, and discover which size is right for you.
+                A standard U.S. <Link to="/king-size-bed-dimensions" className="underline underline-offset-2">king mattress</Link> is 76 × 80 inches. A <Link to="/queen-size-bed-dimensions" className="underline underline-offset-2">queen</Link> is 60 × 80 inches, and a <Link to="/california-king-size-bed-dimensions" className="underline underline-offset-2">California king</Link> is 72 × 84 inches. All sizes below are listed width first.
               </p>
             </div>
 
@@ -474,7 +460,7 @@ const Index = () => {
                         <td className="py-2 text-center text-foreground">60" × 80"</td>
                         <td className="py-2 text-center text-foreground">152 × 203</td>
                         <td className="py-2 text-center text-foreground hidden md:table-cell">10' × 10'</td>
-                        <td className="py-2 text-muted-foreground hidden lg:table-cell">Couples (most popular, 47% of sales)</td>
+                        <td className="py-2 text-muted-foreground hidden lg:table-cell">Couples or solo sleepers</td>
                       </tr>
                       <tr className="border-b border-border/50">
                         <td className="py-2 font-medium text-foreground">King</td>
@@ -567,7 +553,7 @@ const Index = () => {
                   Need more sleeping surface for one? The <Link to="/full-size-bed-dimensions" className="text-accent font-semibold hover:underline">Full/Double bed dimensions (54" × 75")</Link> fit single adults and compact guest rooms without demanding a large bedroom.
                 </p>
                 <p>
-                  Sharing a bed? The <Link to="/queen-size-bed-dimensions" className="text-accent font-semibold hover:underline">Queen size bed dimensions (60" × 80")</Link> remain America's most popular pick — a balanced fit for couples in a standard 10 × 10 ft room.
+                  Sharing a bed? The <Link to="/queen-size-bed-dimensions" className="text-accent font-semibold hover:underline">Queen size bed dimensions (60" × 80")</Link> give two sleepers about 30 inches each if they split the width evenly.
                 </p>
                 <p>
                   Want maximum width? Read the full <Link to="/king-size-bed-dimensions" className="text-accent font-semibold hover:underline">King size bed dimensions guide (76" × 80")</Link>, or if you're over 6 feet tall, the <Link to="/california-king-size-bed-dimensions" className="text-accent font-semibold hover:underline">California King dimensions (72" × 84")</Link> add the extra length taller sleepers need.
@@ -622,6 +608,7 @@ const Index = () => {
             </div>
           </div>
         </section>
+      <p className="mx-auto my-6 max-w-3xl px-4 text-muted-foreground">The chart shows typical U.S. mattress sizes. Actual dimensions can vary by model. Read <Link to="/about" className="underline underline-offset-2">how we check mattress dimensions</Link> and use the maker’s measurements before ordering a frame or fitted sheets.</p>
       </main>
 
       <Footer />
