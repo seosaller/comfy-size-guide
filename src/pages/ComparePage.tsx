@@ -23,8 +23,9 @@ const ComparePage = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>Compare Mattress Sizes Visually — Twin to King Side by Side (2026)</title>
-        <meta name="description" content="See every US bed size overlaid to scale in one view. Toggle Twin, Full, Queen, King & Cal King on and off to compare width, length, and surface area instantly." />
+        <link rel="canonical" href="https://www.kingsizebeddimensions.com/compare" />
+        <title>Compare Mattress Sizes Side by Side | Twin to King</title>
+        <meta name="description" content="See six U.S. mattress sizes at the same scale. Compare widths and lengths for queen vs. king, twin vs. Twin XL and more." />
         <link rel="alternate" hrefLang="en" href="https://www.kingsizebeddimensions.com/compare" />
         <link rel="alternate" hrefLang="x-default" href="https://www.kingsizebeddimensions.com/compare" />
         <meta property="og:title" content="Compare All Mattress Sizes — Visual Overlay Tool" />
@@ -51,12 +52,7 @@ const ComparePage = () => {
               name: "King Size Bed Dimensions",
               url: "https://www.kingsizebeddimensions.com",
             },
-            speakable: {
-              "@type": "SpeakableSpecification",
-              cssSelector: ["h1"],
-            },
-            lastReviewed: "2026-03-22",
-            inLanguage: "en-US",
+                    inLanguage: "en-US",
           })}
         </script>
         <script type="application/ld+json">
@@ -280,6 +276,7 @@ const ComparePage = () => {
             </div>
           )}
         </div>
+      <p className="mx-auto my-6 max-w-3xl px-4 text-muted-foreground">A king adds 16 inches of width to a queen. A California king adds 4 inches of length to a standard king and gives up 4 inches of width. Once you have a shortlist, use the <Link to="/calculator" className="underline underline-offset-2">bedroom fit calculator</Link> and check the frame’s outside measurements.</p>
       </main>
 
       <Footer />
