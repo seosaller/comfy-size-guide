@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Helmet } from "react-helmet-async";
@@ -6,6 +7,7 @@ const TermsPage = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
+        <link rel="canonical" href="https://www.kingsizebeddimensions.com/terms" />
         <title>Terms of Service — King Size Bed Dimensions</title>
         <meta name="description" content="Terms of service for King Size Bed Dimensions website." />
         <meta name="robots" content="index, follow" />
@@ -119,6 +121,7 @@ const TermsPage = () => {
             </div>
           </div>
         </div>
+      <p className="mx-auto my-6 max-w-3xl px-4 text-muted-foreground">Read the <Link to="/privacy" className="underline underline-offset-2">privacy policy</Link> for information about cookies and how the site handles data.</p>
       </main>
 
       <Footer />
