@@ -1,3 +1,4 @@
+import FrameFitCheck from "@/components/FrameFitCheck";
 import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -288,6 +289,8 @@ const CalculatorPage = () => {
               );
             })}
           </div>
+
+          <FrameFitCheck roomWidthInches={roomWidthInches} roomLengthInches={roomLengthInches} />
 
           {/* Legend */}
           <div className="mt-12 p-6 bg-secondary/30 rounded-xl">

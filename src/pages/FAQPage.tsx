@@ -7,6 +7,14 @@ import PageSeo from "@/components/PageSeo";
 
 const faqs = [
   {
+    question: "Are bed frame dimensions the same as mattress dimensions?",
+    answer: "The mattress size tells you how much sleeping surface you have. The frame’s outside width and length tell you how much floor space it takes. Use the frame’s inside opening to check mattress fit and its outside measurements to plan the room.",
+  },
+  {
+    question: "What fitted sheet depth do I need?",
+    answer: "Measure from the bottom of the mattress to the top of any topper you leave on the bed. Compare that number with the maximum mattress depth on the fitted sheet label.",
+  },
+  {
     question: "How much wider is a king than a queen?",
     answer: "A U.S. king is 16 inches wider than a queen. Both are 80 inches long, so upgrading to a king mainly changes the space you need across the room.",
   },

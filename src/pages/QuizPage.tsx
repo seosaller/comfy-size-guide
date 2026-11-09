@@ -255,8 +255,10 @@ const QuizPage = () => {
               {/* Question */}
               <div className="bg-card rounded-xl sm:rounded-2xl border border-border p-4 sm:p-8 md:p-12">
                 <h1 className="font-serif text-xl sm:text-2xl md:text-3xl font-bold text-foreground mb-6 sm:mb-8 text-center">
-                  {currentQuestion.question}
+                  Mattress Size Quiz
                 </h1>
+                <p className="mb-4 text-center text-muted-foreground">Use your sleeping setup and room size to narrow down the options.</p>
+                <h2 className="mb-5 text-center font-serif text-xl font-semibold">{currentQuestion.question}</h2>
 
                 <div className="space-y-4">
                   {currentQuestion.options.map((option) => (

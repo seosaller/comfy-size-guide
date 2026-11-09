@@ -80,6 +80,8 @@ const KingSizePage = () => {
           <p className="mt-2">The mattress fits on paper. Centered, it leaves 22 inches on each side before the frame and furniture. If you need access on both sides, a queen leaves 30 inches on each side in the same room.</p>
           <h3 className="mt-5 font-semibold">How wide is a king bed frame?</h3>
           <p className="mt-2">The outside width depends on the frame. Check the seller’s overall width, including the headboard or side rails. For mattress fit, check the inside opening as well.</p>
+          <h3 className="mt-5 font-semibold">Does a split king take up more floor space?</h3>
+          <p className="mt-2">A typical split king has the same mattress footprint as a standard king. The two pieces make it possible to use separate fitted sheets. If you are buying an adjustable setup, check the outside dimensions and compatibility of both bases before ordering.</p>
           <p className="mt-3">See more <Link to="/faq" className="underline">mattress size questions</Link>.</p>
         </section>
         <p className="border-t pt-4 text-sm text-muted-foreground">

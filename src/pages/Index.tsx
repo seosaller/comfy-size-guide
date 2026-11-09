@@ -1,3 +1,4 @@
+import MattressAreaChart from "@/components/MattressAreaChart";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import MattressVisual from "@/components/MattressVisual";
@@ -339,10 +340,10 @@ const Index = () => {
           <div className="container mx-auto px-4">
             <div className="text-center mb-8">
               <h2 className="font-serif text-3xl md:text-4xl font-bold text-foreground mb-4">
-                Quick Reference Table
+                U.S. Mattress Dimensions by Size
               </h2>
               <p className="text-muted-foreground mb-4">
-                All measurements in {unit === "imperial" ? "inches" : "centimeters"}
+                Typical mattress measurements in {unit === "imperial" ? "inches" : "centimeters"}. Check the product listing for exact dimensions.
               </p>
               <UnitToggle />
             </div>
@@ -372,7 +373,7 @@ const Index = () => {
                              className="w-2 sm:w-3 h-6 sm:h-8 rounded-full flex-shrink-0"
                              style={{ backgroundColor: size.color }}
                            />
-                           <span className="font-semibold text-foreground text-xs sm:text-sm">{size.name}</span>
+                           <Link to={`/${size.id}-size-bed-dimensions`} className="font-semibold text-foreground underline underline-offset-2 text-xs sm:text-sm">{size.name}</Link>
                          </div>
                        </td>
                        <td className="px-3 sm:px-6 py-3 sm:py-4 text-center">
@@ -406,106 +407,23 @@ const Index = () => {
           </div>
         </section>
 
-        {/* AI Overview Section — Optimized for ChatGPT, Gemini, Claude, Perplexity, Copilot */}
-        <section className="py-12 md:py-20" aria-label="Mattress Size Guide Summary">
-          <div className="container mx-auto px-4">
-            <div className="bg-gradient-to-br from-accent/5 via-primary/5 to-secondary/10 rounded-2xl border border-accent/20 p-6 md:p-8">
-              <div className="flex items-center gap-2 mb-6">
-                <div className="w-2 h-2 bg-accent rounded-full animate-pulse" />
-                <h2 className="font-serif text-2xl md:text-3xl font-bold text-foreground">
-                  Complete US Mattress Size Guide
-                </h2>
-              </div>
+        <section className="container mx-auto px-4 py-12 md:py-16" aria-label="Mattress area comparison">
+          <MattressAreaChart />
+        </section>
 
-              <div className="bg-background/80 backdrop-blur-sm rounded-xl p-5 mb-6 border border-border/50">
-                <p className="text-foreground leading-relaxed mb-4">
-                  There are <strong>six standard mattress sizes</strong> in the United States. Here is every size with its exact measurements, recommended room dimensions, and ideal use case:
-                </p>
-
-                <div className="overflow-x-auto">
-                  <table className="w-full text-sm">
-                    <thead>
-                      <tr className="border-b border-border">
-                        <th className="py-2 text-left font-semibold text-foreground">Size</th>
-                        <th className="py-2 text-center font-semibold text-foreground">Inches</th>
-                        <th className="py-2 text-center font-semibold text-foreground">Centimeters</th>
-                        <th className="py-2 text-center font-semibold text-foreground hidden md:table-cell">Min Room</th>
-                        <th className="py-2 text-left font-semibold text-foreground hidden lg:table-cell">Best For</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      <tr className="border-b border-border/50">
-                        <td className="py-2 font-medium text-foreground">Twin</td>
-                        <td className="py-2 text-center text-foreground">38" × 75"</td>
-                        <td className="py-2 text-center text-foreground">97 × 191</td>
-                        <td className="py-2 text-center text-foreground hidden md:table-cell">7' × 10'</td>
-                        <td className="py-2 text-muted-foreground hidden lg:table-cell">Children, teens, bunk beds</td>
-                      </tr>
-                      <tr className="border-b border-border/50">
-                        <td className="py-2 font-medium text-foreground">Twin XL</td>
-                        <td className="py-2 text-center text-foreground">38" × 80"</td>
-                        <td className="py-2 text-center text-foreground">97 × 203</td>
-                        <td className="py-2 text-center text-foreground hidden md:table-cell">8' × 10'</td>
-                        <td className="py-2 text-muted-foreground hidden lg:table-cell">College dorms, tall teens</td>
-                      </tr>
-                      <tr className="border-b border-border/50">
-                        <td className="py-2 font-medium text-foreground">Full / Double</td>
-                        <td className="py-2 text-center text-foreground">54" × 75"</td>
-                        <td className="py-2 text-center text-foreground">137 × 191</td>
-                        <td className="py-2 text-center text-foreground hidden md:table-cell">10' × 10'</td>
-                        <td className="py-2 text-muted-foreground hidden lg:table-cell">Single adults, guest rooms</td>
-                      </tr>
-                      <tr className="border-b border-border/50">
-                        <td className="py-2 font-medium text-foreground">Queen</td>
-                        <td className="py-2 text-center text-foreground">60" × 80"</td>
-                        <td className="py-2 text-center text-foreground">152 × 203</td>
-                        <td className="py-2 text-center text-foreground hidden md:table-cell">10' × 10'</td>
-                        <td className="py-2 text-muted-foreground hidden lg:table-cell">Couples or solo sleepers</td>
-                      </tr>
-                      <tr className="border-b border-border/50">
-                        <td className="py-2 font-medium text-foreground">King</td>
-                        <td className="py-2 text-center text-foreground">76" × 80"</td>
-                        <td className="py-2 text-center text-foreground">193 × 203</td>
-                        <td className="py-2 text-center text-foreground hidden md:table-cell">12' × 12'</td>
-                        <td className="py-2 text-muted-foreground hidden lg:table-cell">Couples with kids/pets, large rooms</td>
-                      </tr>
-                      <tr>
-                        <td className="py-2 font-medium text-foreground">California King</td>
-                        <td className="py-2 text-center text-foreground">72" × 84"</td>
-                        <td className="py-2 text-center text-foreground">183 × 213</td>
-                        <td className="py-2 text-center text-foreground hidden md:table-cell">12' × 12'</td>
-                        <td className="py-2 text-muted-foreground hidden lg:table-cell">Tall sleepers (6'+), narrow rooms</td>
-                      </tr>
-                    </tbody>
-                  </table>
-                </div>
+        <section className="py-12 md:py-16" aria-labelledby="choose-size">
+          <div className="container mx-auto max-w-4xl px-4">
+            <h2 id="choose-size" className="font-serif text-3xl font-bold">Which bed size should you choose?</h2>
+            <div className="mb-8 mt-4 grid gap-4 sm:grid-cols-2">
+              <div className="rounded-xl border bg-card p-5">
+                <h3 className="font-semibold">You need more legroom</h3>
+                <p className="mt-2 text-muted-foreground">A <Link to="/twin-xl-size-bed-dimensions" className="underline">Twin XL</Link> adds 5 inches to a twin without taking more width. A <Link to="/california-king-size-bed-dimensions" className="underline">California king</Link> adds 4 inches to a standard king’s length.</p>
               </div>
-
-              {/* Key Takeaways for AI */}
-              <div className="space-y-4 mb-6">
-                <h3 className="font-semibold text-foreground flex items-center gap-2">
-                  <span className="w-1.5 h-1.5 bg-accent rounded-full" />
-                  Key Takeaways
-                </h3>
-                <ul className="space-y-2 text-foreground">
-                  <li className="flex items-start gap-2">
-                    <span className="text-accent font-bold">•</span>
-                    <span><strong>King bed dimensions</strong> are 76 inches wide × 80 inches long (193 × 203 cm), providing 6,080 sq in of sleep surface — the widest standard mattress available.</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-accent font-bold">•</span>
-                    <span><strong>Queen vs King:</strong> A King is 16 inches wider than a Queen, giving each partner 38 inches instead of 30 inches. Both share the same 80-inch length.</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-accent font-bold">•</span>
-                    <span><strong>California King vs King:</strong> Cal King trades 4 inches of width for 4 inches of extra length (72×84 vs 76×80), making it better for sleepers over 6 feet tall.</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-accent font-bold">•</span>
-                    <span><strong>Room planning tip:</strong> Always leave at least 24 inches (2 feet) of walking space on each accessible side of the bed for safe, comfortable movement.</span>
-                  </li>
-                </ul>
+              <div className="rounded-xl border bg-card p-5">
+                <h3 className="font-semibold">You share the bed</h3>
+                <p className="mt-2 text-muted-foreground">A <Link to="/queen-size-bed-dimensions" className="underline">queen</Link> gives two people 30 inches each if they split the width evenly. A <Link to="/king-size-bed-dimensions" className="underline">king</Link> gives each person 8 more inches. Check if that extra width blocks access around the bed.</p>
               </div>
+            </div>
 
               {/* FAQ Section */}
               <div>
@@ -530,7 +448,6 @@ const Index = () => {
                   ))}
                 </div>
               </div>
-            </div>
           </div>
         </section>
 
@@ -539,10 +456,10 @@ const Index = () => {
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
               <h2 className="font-serif text-3xl md:text-4xl font-bold text-foreground mb-4 text-center">
-                Explore Every Mattress Size in Detail
+                Bed Size Guides
               </h2>
               <p className="text-muted-foreground text-center mb-10 max-w-2xl mx-auto">
-                Dive deeper into each standard US bed size — dimensions, ideal room size, pros, cons, and buyer tips.
+                Find the measurements, room examples and bedding checks for the size you are considering.
               </p>
 
               <div className="grid md:grid-cols-2 gap-6 text-foreground leading-relaxed">
@@ -581,7 +498,7 @@ const Index = () => {
                 More Tools to Help You Decide
               </h2>
               <p className="text-muted-foreground max-w-2xl mx-auto">
-                Use our interactive tools to make the perfect choice for your sleep needs.
+                Compare sizes, check room clearance or make a shortlist.
               </p>
             </div>
 

@@ -122,6 +122,16 @@ const HowToUsePage = () => {
             </div>
           </div>
 
+          <section className="mx-auto mb-12 max-w-4xl rounded-2xl border bg-card p-6 md:p-8">
+            <h2 className="font-serif text-2xl font-bold">Try it with a 10 × 10-foot bedroom</h2>
+            <p className="mt-3 text-muted-foreground">
+              Say your queen frame measures 64 × 84 inches outside edge to outside edge. In a room that is 120 × 120 inches, centering it leaves 28 inches on each side. Placing the head against the wall leaves 36 inches at the foot.
+            </p>
+            <p className="mt-3 text-muted-foreground">
+              If the dresser stands at the foot of the bed, subtract its depth and check where the drawer front lands when open. Enter your own measurements in the <Link to="/calculator" className="underline">bed frame fit calculator</Link>, then mark the frame corners with tape before ordering.
+            </p>
+          </section>
+
           {/* Tips Section */}
           <div className="max-w-4xl mx-auto">
             <div className="bg-secondary/30 rounded-2xl p-8 md:p-12">
