@@ -30,6 +30,7 @@ const sections = [
       { to: "/faq", label: "Frequently Asked Questions" },
       { to: "/how-to-use", label: "How to Use Our Tools" },
       { to: "/about", label: "About Us" },
+      { to: "/blog", label: "Mattress and Room Planning Blog" },
     ],
   },
   {
@@ -45,8 +46,9 @@ const SitemapPage = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
+        <link rel="canonical" href="https://www.kingsizebeddimensions.com/sitemap" />
         <title>Sitemap — King Size Bed Dimensions</title>
-        <meta name="description" content="Complete sitemap of King Size Bed Dimensions. Find all pages including mattress size guides, comparison tools, calculators, and FAQs." />
+        <meta name="description" content="Find mattress size guides, comparison tools, room planning articles and site policies." />
         
         <meta property="og:title" content="Sitemap — King Size Bed Dimensions" />
         <meta property="og:description" content="Browse all pages on King Size Bed Dimensions." />
@@ -73,7 +75,7 @@ const SitemapPage = () => {
               Sitemap
             </h1>
             <p className="text-muted-foreground mb-12">
-              A complete list of all pages on King Size Bed Dimensions.
+              Find the bed size guides, room planning tools and site policies in one place.
             </p>
 
             <div className="space-y-10">
