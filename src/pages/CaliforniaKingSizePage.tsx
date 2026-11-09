@@ -76,6 +76,8 @@ const CaliforniaKingSizePage = () => {
           <h2 className="mb-3 font-serif text-2xl font-bold">Common questions</h2>
           <h3 className="font-semibold">Is a California king bigger than a king?</h3>
           <p className="mt-2">It is longer. A standard king has slightly more sleeping surface overall and gives each person 2 extra inches of width if the bed is split down the middle.</p>
+          <h3 className="mt-5 font-semibold">Can you use a California king mattress on a standard king frame?</h3>
+          <p className="mt-2">Check the frame’s inside dimensions. A California king is 4 inches narrower and 4 inches longer than a standard king. A frame designed for one size usually leaves a gap or comes up short with the other. A split California king also uses different halves from a split king.</p>
           <p className="mt-3">See more <Link to="/faq" className="underline">mattress size questions</Link>.</p>
         </section>
         <p className="border-t pt-4 text-sm text-muted-foreground">

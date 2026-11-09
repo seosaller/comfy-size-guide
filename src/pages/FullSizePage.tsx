@@ -76,6 +76,8 @@ const FullSizePage = () => {
           <h2 className="mb-3 font-serif text-2xl font-bold">Common questions</h2>
           <h3 className="font-semibold">Can two adults share a full bed?</h3>
           <p className="mt-2">A full gives two adults about 27 inches each if they divide the width evenly. A queen adds 3 inches per person and 5 inches of length.</p>
+          <h3 className="mt-5 font-semibold">How do you tell a full from a Full XL?</h3>
+          <p className="mt-2">Measure from head to foot. A typical full is 75 inches long. Full XL is usually 80 inches long, so a standard full fitted sheet and a fixed full frame may come up short.</p>
           <p className="mt-3">See more <Link to="/faq" className="underline">mattress size questions</Link>.</p>
         </section>
         <p className="border-t pt-4 text-sm text-muted-foreground">

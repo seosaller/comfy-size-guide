@@ -76,6 +76,8 @@ const QueenSizePage = () => {
           <h2 className="mb-3 font-serif text-2xl font-bold">Common questions</h2>
           <h3 className="font-semibold">How much space does each person get on a queen?</h3>
           <p className="mt-2">Two people sharing the width evenly get about 30 inches each. A standard king offers 38 inches each.</p>
+          <h3 className="mt-5 font-semibold">Will a queen mattress fit on a full bed frame?</h3>
+          <p className="mt-2">A typical queen is 6 inches wider and 5 inches longer than a full. Check whether your frame specifically supports both sizes. If it is made for a full only, plan to replace the frame along with the mattress.</p>
           <p className="mt-3">See more <Link to="/faq" className="underline">mattress size questions</Link>.</p>
         </section>
         <p className="border-t pt-4 text-sm text-muted-foreground">

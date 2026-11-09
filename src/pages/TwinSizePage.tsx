@@ -76,6 +76,8 @@ const TwinSizePage = () => {
           <h2 className="mb-3 font-serif text-2xl font-bold">Common questions</h2>
           <h3 className="font-semibold">Will twin sheets fit a Twin XL?</h3>
           <p className="mt-2">A Twin XL is the same width and 5 inches longer. Choose a Twin XL fitted sheet so the corners can reach.</p>
+          <h3 className="mt-5 font-semibold">Will a twin fit a trundle or daybed?</h3>
+          <p className="mt-2">Match the actual mattress width and length to the space inside the frame. For a trundle, also check how much height is available when it slides under the main bed. Bedding or a topper can make the trundle harder to close.</p>
           <p className="mt-3">See more <Link to="/faq" className="underline">mattress size questions</Link>.</p>
         </section>
         <p className="border-t pt-4 text-sm text-muted-foreground">

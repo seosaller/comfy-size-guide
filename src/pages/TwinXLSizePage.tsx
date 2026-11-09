@@ -76,6 +76,8 @@ const TwinXLSizePage = () => {
           <h2 className="mb-3 font-serif text-2xl font-bold">Common questions</h2>
           <h3 className="font-semibold">Do two Twin XL mattresses make a king?</h3>
           <p className="mt-2">Two standard Twin XL mattresses have the same combined footprint as a king, 76 × 80 inches. If you want a split adjustable setup, check that the base and mattresses are compatible.</p>
+          <h3 className="mt-5 font-semibold">What sheets fit a Twin XL dorm bed?</h3>
+          <p className="mt-2">Start with a Twin XL fitted sheet, then check the sheet’s pocket depth against the mattress plus any topper. Ask the residence hall for the bed size first because mattresses can vary by building.</p>
           <p className="mt-3">See more <Link to="/faq" className="underline">mattress size questions</Link>.</p>
         </section>
         <p className="border-t pt-4 text-sm text-muted-foreground">
