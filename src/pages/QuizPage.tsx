@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { mattressSizes } from "@/data/mattressSizes";
@@ -153,8 +154,9 @@ const QuizPage = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>What Mattress Size Do You Need? Take the 60-Second Quiz (2026)</title>
-        <meta name="description" content="Answer four quick questions about who sleeps in the bed, height, room size, and budget — get a personalized mattress size recommendation in under a minute. Free, no sign-up." />
+        <link rel="canonical" href="https://www.kingsizebeddimensions.com/quiz" />
+        <title>Mattress Size Quiz | Find a Size to Try</title>
+        <meta name="description" content="Answer a few questions about your room and sleeping setup to narrow down which U.S. mattress sizes to compare." />
         <link rel="alternate" hrefLang="en" href="https://www.kingsizebeddimensions.com/quiz" />
         <link rel="alternate" hrefLang="x-default" href="https://www.kingsizebeddimensions.com/quiz" />
         
@@ -183,12 +185,7 @@ const QuizPage = () => {
               name: "King Size Bed Dimensions",
               url: "https://www.kingsizebeddimensions.com",
             },
-            speakable: {
-              "@type": "SpeakableSpecification",
-              cssSelector: ["h1", ".quiz-description"],
-            },
-            lastReviewed: "2026-03-22",
-            inLanguage: "en-US",
+                    inLanguage: "en-US",
           })}
         </script>
 
@@ -404,6 +401,7 @@ const QuizPage = () => {
             </div>
           )}
         </div>
+      <p className="mx-auto my-6 max-w-3xl px-4 text-muted-foreground">Use the quiz to make a shortlist. Check the result against the <Link to="/" className="underline underline-offset-2">U.S. mattress size chart</Link>, then use the <Link to="/calculator" className="underline underline-offset-2">bedroom fit calculator</Link> before buying a frame.</p>
       </main>
 
       <Footer />
