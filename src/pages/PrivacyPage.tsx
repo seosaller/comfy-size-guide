@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Helmet } from "react-helmet-async";
@@ -6,6 +7,7 @@ const PrivacyPage = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
+        <link rel="canonical" href="https://www.kingsizebeddimensions.com/privacy" />
         <title>Privacy Policy — King Size Bed Dimensions</title>
         <meta name="description" content="Privacy policy for King Size Bed Dimensions. Learn how we collect, use, and protect your data." />
         <meta name="robots" content="index, follow" />
@@ -114,6 +116,7 @@ const PrivacyPage = () => {
             </div>
           </div>
         </div>
+      <p className="mx-auto my-6 max-w-3xl px-4 text-muted-foreground">See the <Link to="/terms" className="underline underline-offset-2">terms of service</Link> for information about using our guides and tools.</p>
       </main>
 
       <Footer />
