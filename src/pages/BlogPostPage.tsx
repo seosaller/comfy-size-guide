@@ -7,7 +7,7 @@ import { supabase } from "@/integrations/supabase/client";
 
 export interface Post {
   id: string; slug: string; title: string; excerpt: string | null; content: string;
-  featured_image: string | null; meta_title: string | null; meta_description: string | null;
+  featured_image: string | null; featured_image_alt?: string; meta_title: string | null; meta_description: string | null;
   canonical_url: string | null; force_index: boolean; published_at: string | null;
 }
 
@@ -48,9 +48,9 @@ export const BlogArticle = ({ post }: { post: Post }) => {
           </p>
         )}
         {post.featured_image && (
-          <img src={post.featured_image} alt={post.title} className="w-full rounded-xl mb-8" />
+          <img src={post.featured_image} alt={post.featured_image_alt || post.title} className="mb-8 aspect-[24/13] w-full rounded-xl object-cover" />
         )}
-        <article className="prose prose-slate max-w-none prose-headings:font-serif prose-a:text-accent"
+        <article className="prose prose-slate max-w-none md:prose-lg prose-headings:font-serif prose-a:text-accent"
                  dangerouslySetInnerHTML={{ __html: post.content }} />
       <p className="mx-auto my-6 max-w-3xl px-4 text-muted-foreground">Need the measurements? See the <Link to="/" className="underline underline-offset-2">U.S. mattress size chart</Link>, or try the <Link to="/calculator" className="underline underline-offset-2">bedroom fit calculator</Link> to check the floor space around your bed.</p>
       </main>
