@@ -7,23 +7,23 @@ import Footer from "@/components/Footer";
 import { supabase } from "@/integrations/supabase/client";
 import { Card } from "@/components/ui/card";
 
-import { splitKingSheetsPost } from "@/data/splitKingSheetsPost";
-
 interface Post {
   id: string; slug: string; title: string; excerpt: string | null;
   featured_image: string | null; published_at: string | null;
 }
 
 const BlogListPage = () => {
-  const [posts, setPosts] = useState<Post[]>([splitKingSheetsPost]);
+  const [posts, setPosts] = useState<Post[]>([]);
+  const [status, setStatus] = useState<"loading" | "ready" | "error">("loading");
 
   useEffect(() => {
     supabase.from("blog_posts")
       .select("id,slug,title,excerpt,featured_image,published_at")
       .eq("published", true)
       .order("published_at", { ascending: false })
-      .then(({ data }) => {
-        setPosts([splitKingSheetsPost, ...(data || []).filter((post) => post.slug !== splitKingSheetsPost.slug)]);
+      .then(({ data, error }) => {
+        setPosts(data || []);
+        setStatus(error ? "error" : "ready");
       });
   }, []);
 
@@ -44,6 +44,9 @@ const BlogListPage = () => {
           </p>
         </div>
 
+        {status === "loading" && <p className="text-center text-muted-foreground">Loading posts…</p>}
+        {status === "error" && <p className="text-center text-muted-foreground">Posts are temporarily unavailable.</p>}
+        {status === "ready" && posts.length === 0 && <p className="text-center text-muted-foreground">No posts yet.</p>}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
           {posts.map((p) => (
             <Link key={p.id} to={`/blog/${p.slug}`}>
