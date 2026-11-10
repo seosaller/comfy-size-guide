@@ -4,7 +4,7 @@
   "trailingSlash": false,
   "rewrites": [
     {
-      "source": "/blog/:slug((?!king-fitted-sheet-on-split-king-bed$)[^/]+)",
+      "source": "/blog/:slug",
       "destination": "/app-shell"
     },
     {

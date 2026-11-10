@@ -24,8 +24,7 @@ import FullSizePage from "./pages/FullSizePage";
 import TwinSizePage from "./pages/TwinSizePage";
 import TwinXLSizePage from "./pages/TwinXLSizePage";
 import BlogListPage from "./pages/BlogListPage";
-import BlogPostPage, { BlogArticle } from "./pages/BlogPostPage";
-import { splitKingSheetsPost } from "./data/splitKingSheetsPost";
+import BlogPostPage from "./pages/BlogPostPage";
 import AuthPage from "./pages/AuthPage";
 import AdminGuard from "./components/AdminGuard";
 import ScrollToTop from "./components/ScrollToTop";
@@ -36,8 +35,6 @@ const AdminLayout = lazy(() => import("./pages/admin/AdminLayout"));
 const AdminPostsList = lazy(() => import("./pages/admin/AdminPostsList"));
 const AdminPostEditor = lazy(() => import("./pages/admin/AdminPostEditor"));
 const AdminPageSeo = lazy(() => import("./pages/admin/AdminPageSeo"));
-
-const SplitKingSheetsPage = () => <BlogArticle post={splitKingSheetsPost} />;
 
 export const publicPages = [
   { path: "/", Page: Index },
@@ -57,7 +54,6 @@ export const publicPages = [
   { path: "/twin-xl-size-bed-dimensions", Page: TwinXLSizePage },
   { path: "/sitemap", Page: SitemapPage },
   { path: "/blog", Page: BlogListPage },
-  { path: `/blog/${splitKingSheetsPost.slug}`, Page: SplitKingSheetsPage },
 ];
 
 const queryClient = new QueryClient();
