@@ -1,5 +1,5 @@
-import { mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
-import { join, resolve } from "node:path";
+import { mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
+import { dirname, join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { build } from "vite";
 
@@ -31,7 +31,9 @@ try {
     const html = shell
       .replace(/<title>[^<]*<\/title>/, () => head)
       .replace('<div id="root"></div>', () => `<div id="root">${body}</div>`);
-    await writeFile(join("dist", file), html);
+    const outputPath = join("dist", file);
+    await mkdir(dirname(outputPath), { recursive: true });
+    await writeFile(outputPath, html);
   }
 
   const base = "https://www.kingsizebeddimensions.com";
