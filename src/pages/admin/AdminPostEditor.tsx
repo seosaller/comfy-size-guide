@@ -18,6 +18,8 @@ const AdminPostEditor = () => {
   const navigate = useNavigate();
   const [loading, setLoading] = useState(!isNew);
   const [saving, setSaving] = useState(false);
+  const [publishedAt, setPublishedAt] = useState<string | null>(null);
+  const [htmlMode, setHtmlMode] = useState(false);
 
   const [form, setForm] = useState({
     title: "", slug: "", excerpt: "", content: "", featured_image: "",
@@ -28,12 +30,16 @@ const AdminPostEditor = () => {
   useEffect(() => {
     if (isNew) return;
     supabase.from("blog_posts").select("*").eq("id", id).maybeSingle().then(({ data }) => {
-      if (data) setForm({
+      if (data) {
+        setPublishedAt(data.published_at);
+        setHtmlMode(/<table\b/i.test(data.content));
+        setForm({
         title: data.title, slug: data.slug, excerpt: data.excerpt || "", content: data.content || "",
         featured_image: data.featured_image || "", meta_title: data.meta_title || "",
         meta_description: data.meta_description || "", canonical_url: data.canonical_url || "",
         force_index: data.force_index, published: data.published,
-      });
+        });
+      }
       setLoading(false);
     });
   }, [id, isNew]);
@@ -60,7 +66,7 @@ const AdminPostEditor = () => {
       const slug = form.slug.trim() || slugify(form.title);
       const payload = {
         ...form, slug,
-        published_at: form.published ? new Date().toISOString() : null,
+        published_at: form.published ? (publishedAt ?? new Date().toISOString()) : null,
       };
       if (isNew) {
         const { data: { user } } = await supabase.auth.getUser();
@@ -71,6 +77,7 @@ const AdminPostEditor = () => {
       } else {
         const { error } = await supabase.from("blog_posts").update(payload).eq("id", id);
         if (error) throw error;
+        setPublishedAt(payload.published_at);
         toast.success("Saved");
       }
     } catch (e: any) {
@@ -110,7 +117,16 @@ const AdminPostEditor = () => {
 
         <Card className="p-4">
           <Label className="mb-2 block">Content</Label>
-          <RichTextEditor value={form.content} onChange={upd("content")} />
+          <div className="mb-2 flex items-center gap-2">
+            <Switch id="html-mode" checked={htmlMode} disabled={/<table\b/i.test(form.content)} onCheckedChange={setHtmlMode} />
+            <Label htmlFor="html-mode">Edit HTML</Label>
+          </div>
+          {htmlMode ? (
+            <>
+              <p className="mb-2 text-sm text-muted-foreground">Use HTML to preserve and edit table markup.</p>
+              <Textarea aria-label="Article HTML" rows={18} className="font-mono" value={form.content} onChange={(e) => upd("content")(e.target.value)} />
+            </>
+          ) : <RichTextEditor value={form.content} onChange={upd("content")} />}
         </Card>
 
         <Card className="p-4 space-y-4">
