@@ -5,36 +5,13 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { supabase } from "@/integrations/supabase/client";
 
-interface Post {
+export interface Post {
   id: string; slug: string; title: string; excerpt: string | null; content: string;
   featured_image: string | null; meta_title: string | null; meta_description: string | null;
   canonical_url: string | null; force_index: boolean; published_at: string | null;
 }
 
-const BlogPostPage = () => {
-  const { slug } = useParams<{ slug: string }>();
-  const [post, setPost] = useState<Post | null>(null);
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    if (!slug) return;
-    supabase.from("blog_posts").select("*").eq("slug", slug).eq("published", true).maybeSingle()
-      .then(({ data }) => { setPost(data as Post | null); setLoading(false); });
-  }, [slug]);
-
-  if (loading) return <div className="min-h-screen flex items-center justify-center">Loading…</div>;
-  if (!post) return (
-    <div className="min-h-screen bg-background">
-      <Helmet><title>Post Not Found</title><meta name="robots" content="noindex,follow" /></Helmet>
-      <Header />
-      <main className="container mx-auto px-4 py-20 text-center">
-        <h1 className="text-3xl font-bold mb-4">Post Not Found</h1>
-        <Link to="/blog" className="text-accent underline">Back to blog</Link>
-      </main>
-      <Footer />
-    </div>
-  );
-
+export const BlogArticle = ({ post }: { post: Post }) => {
   const url = `https://www.kingsizebeddimensions.com/blog/${post.slug}`;
   const title = post.meta_title || post.title;
   const desc = post.meta_description || post.excerpt || "";
@@ -76,6 +53,39 @@ const BlogPostPage = () => {
         <article className="prose prose-slate max-w-none prose-headings:font-serif prose-a:text-accent"
                  dangerouslySetInnerHTML={{ __html: post.content }} />
       <p className="mx-auto my-6 max-w-3xl px-4 text-muted-foreground">Need the measurements? See the <Link to="/" className="underline underline-offset-2">U.S. mattress size chart</Link>, or try the <Link to="/calculator" className="underline underline-offset-2">bedroom fit calculator</Link> to check the floor space around your bed.</p>
+      </main>
+      <Footer />
+    </div>
+  );
+};
+
+const BlogPostPage = () => {
+  const { slug } = useParams<{ slug: string }>();
+  const [post, setPost] = useState<Post | null>(null);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    if (!slug) return;
+    let active = true;
+    setLoading(true);
+    supabase.from("blog_posts").select("*").eq("slug", slug).eq("published", true).maybeSingle()
+      .then(({ data }) => {
+        if (!active) return;
+        setPost(data as Post | null);
+        setLoading(false);
+      });
+    return () => { active = false; };
+  }, [slug]);
+
+  if (loading) return <div className="min-h-screen flex items-center justify-center">Loading…</div>;
+  if (post) return <BlogArticle post={post} />;
+  return (
+    <div className="min-h-screen bg-background">
+      <Helmet><title>Post Not Found</title><meta name="robots" content="noindex,follow" /></Helmet>
+      <Header />
+      <main className="container mx-auto px-4 py-20 text-center">
+        <h1 className="text-3xl font-bold mb-4">Post Not Found</h1>
+        <Link to="/blog" className="text-accent underline">Back to blog</Link>
       </main>
       <Footer />
     </div>
