@@ -7,21 +7,24 @@ import Footer from "@/components/Footer";
 import { supabase } from "@/integrations/supabase/client";
 import { Card } from "@/components/ui/card";
 
+import { splitKingSheetsPost } from "@/data/splitKingSheetsPost";
+
 interface Post {
   id: string; slug: string; title: string; excerpt: string | null;
   featured_image: string | null; published_at: string | null;
 }
 
 const BlogListPage = () => {
-  const [posts, setPosts] = useState<Post[]>([]);
-  const [loading, setLoading] = useState(true);
+  const [posts, setPosts] = useState<Post[]>([splitKingSheetsPost]);
 
   useEffect(() => {
     supabase.from("blog_posts")
       .select("id,slug,title,excerpt,featured_image,published_at")
       .eq("published", true)
       .order("published_at", { ascending: false })
-      .then(({ data }) => { setPosts(data || []); setLoading(false); });
+      .then(({ data }) => {
+        setPosts([splitKingSheetsPost, ...(data || []).filter((post) => post.slug !== splitKingSheetsPost.slug)]);
+      });
   }, []);
 
   return (
@@ -41,8 +44,6 @@ const BlogListPage = () => {
           </p>
         </div>
 
-        {loading ? <p className="text-center text-muted-foreground">Loading…</p> :
-         posts.length === 0 ? <p className="text-center text-muted-foreground">No posts yet.</p> :
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
           {posts.map((p) => (
             <Link key={p.id} to={`/blog/${p.slug}`}>
@@ -62,7 +63,7 @@ const BlogListPage = () => {
               </Card>
             </Link>
           ))}
-        </div>}
+        </div>
       </main>
       <Footer />
     </div>
