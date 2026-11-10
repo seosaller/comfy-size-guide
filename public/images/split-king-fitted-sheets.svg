@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+  <title id="title">Split king fitted sheets</title>
+  <desc id="desc">Two side-by-side Twin XL mattresses, each measuring 38 by 80 inches, with a separate fitted sheet on each side.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop stop-color="#f9f2e6"/>
+      <stop offset="1" stop-color="#e9dcc6"/>
+    </linearGradient>
+    <linearGradient id="sheet" x2="0" y2="1">
+      <stop stop-color="#8cb2a9"/>
+      <stop offset="1" stop-color="#42736a"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h1200v650H0z"/>
+  <path d="M71 102h50M71 548h50" stroke="#a57848" stroke-width="3"/>
+  <text x="71" y="151" font-family="Arial,sans-serif" font-size="22" letter-spacing="4" fill="#4a6057">BEDDING GUIDE</text>
+  <g fill="#152738" font-family="Georgia,serif" font-weight="bold" font-size="63">
+    <text x="71" y="249">Split King</text>
+    <text x="71" y="326">Fitted Sheets</text>
+  </g>
+  <text x="74" y="398" font-family="Arial,sans-serif" font-size="28" fill="#40564f">One fitted sheet per side</text>
+  <g transform="translate(621 83)">
+    <rect width="469" height="472" rx="35" fill="#203848"/>
+    <rect x="17" y="17" width="435" height="438" rx="25" fill="#fcf8ef"/>
+    <g id="mattress">
+      <rect x="29" y="29" width="200" height="414" rx="20" fill="url(#sheet)"/>
+      <rect x="43" y="43" width="172" height="386" rx="15" fill="none" stroke="#d7e8df" stroke-width="2"/>
+      <rect x="51" y="55" width="156" height="83" rx="20" fill="#edf3e8" stroke="#648a80" stroke-width="2"/>
+      <path d="M44 171h170" stroke="#d7e8df" stroke-width="2"/>
+      <text x="129" y="262" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="27" font-weight="bold">Twin XL</text>
+      <text x="129" y="296" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="22">38 × 80 in</text>
+    </g>
+    <use href="#mattress" x="211"/>
+  </g>
+</svg>

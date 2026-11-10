@@ -3,7 +3,8 @@ export const splitKingSheetsPost = {
   slug: "king-fitted-sheet-on-split-king-bed",
   title: "Can You Use a King Fitted Sheet on a Split King Bed?",
   excerpt: "Find out which king sheets you can keep, when to buy two Twin XL fitted sheets, and how to check pocket depth for a split king adjustable bed.",
-  featured_image: null,
+  featured_image: "https://www.kingsizebeddimensions.com/images/split-king-fitted-sheets.svg",
+  featured_image_alt: "Two 38 by 80 inch Twin XL mattresses with a separate fitted sheet on each side.",
   meta_title: null,
   meta_description: null,
   canonical_url: null,
@@ -13,7 +14,7 @@ export const splitKingSheetsPost = {
 <p>If your split king has <strong>two Twin XL mattresses that move independently</strong>, use <strong>two Twin XL fitted sheets</strong>, one on each mattress. A regular king fitted sheet stretches across the middle, so raising one side can pull the sheet off the other. You can usually keep your king flat sheet if you like sharing a top sheet.</p>
 <h2>Check where the mattress splits</h2>
 <p>Look at the mattress itself before ordering sheets. Two pieces in the adjustable base can sit under a single king mattress, so counting the pieces underneath won’t tell you what fitted sheet to buy. Sleep Number, for example, lists a two-piece adjustable base for its standard king mattress as well as separate split configurations. <a href="https://support.sleepnumber.com/hc/en-us/articles/233079108-Mattress-and-Base-Specifications">Sleep Number mattress and base specifications</a>.</p>
-<div class="overflow-x-auto"><table><thead><tr><th scope="col">What your mattress looks like</th><th scope="col">What fitted sheet to buy</th></tr></thead><tbody>
+<div class="overflow-x-auto"><table class="min-w-[28rem]"><thead><tr><th scope="col">What your mattress looks like</th><th scope="col">What fitted sheet to buy</th></tr></thead><tbody>
 <tr><td>Two separate Twin XL mattresses, split from head to foot</td><td>Two Twin XL fitted sheets</td></tr>
 <tr><td>One king mattress with a split at the head and a joined foot</td><td>A split-head fitted sheet made for your mattress model, such as a FlexTop King sheet for a Sleep Number FlexTop King</td></tr>
 <tr><td>One king mattress with no split</td><td>One standard king fitted sheet sized for the mattress thickness</td></tr>
