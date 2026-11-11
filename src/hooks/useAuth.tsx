@@ -7,43 +7,66 @@ export function useAuth() {
   const [user, setUser] = useState<User | null>(null);
   const [isAdmin, setIsAdmin] = useState(false);
   const [loading, setLoading] = useState(true);
+  const [authError, setAuthError] = useState<string | null>(null);
 
   useEffect(() => {
-    const { data: { subscription } } = supabase.auth.onAuthStateChange((_e, s) => {
+    let active = true;
+    let revision = 0;
+    const timers = new Set<ReturnType<typeof setTimeout>>();
+    const resolveSession = (s: Session | null) => {
+      const ticket = ++revision;
       setSession(s);
       setUser(s?.user ?? null);
-      if (s?.user) {
-        setTimeout(async () => {
-          const { data } = await supabase
-            .from("user_roles")
-            .select("role")
-            .eq("user_id", s.user.id)
-            .eq("role", "admin")
-            .maybeSingle();
-          setIsAdmin(!!data);
-        }, 0);
-      } else {
-        setIsAdmin(false);
+      setIsAdmin(false);
+      setAuthError(null);
+      setLoading(true);
+      if (!s?.user) {
+        setLoading(false);
+        return;
       }
-    });
+      // Run outside the auth callback to avoid blocking Supabase auth operations.
+      const timer = setTimeout(async () => {
+        timers.delete(timer);
+        if (!active || ticket !== revision) return;
+        try {
+          const { data, error } = await supabase.from("user_roles")
+            .select("role").eq("user_id", s.user.id).eq("role", "admin").maybeSingle();
+          if (!active || ticket !== revision) return;
+          if (error) throw error;
+          setIsAdmin(Boolean(data));
+        } catch {
+          if (!active || ticket !== revision) return;
+          setAuthError("We could not check your admin access. Please retry.");
+        } finally {
+          if (active && ticket === revision) setLoading(false);
+        }
+      }, 0);
+      timers.add(timer);
+    };
 
-    supabase.auth.getSession().then(({ data: { session: s } }) => {
-      setSession(s);
-      setUser(s?.user ?? null);
+    const { data: { subscription } } = supabase.auth.onAuthStateChange((_event, s) => {
+      if (active) resolveSession(s);
+    });
+    supabase.auth.getSession().then(({ data, error }) => {
+      // A newer auth event takes precedence over the initial session lookup.
+      if (!active || revision !== 0) return;
+      if (error) {
+        setAuthError("We could not restore your session. Please retry.");
+        setLoading(false);
+      } else resolveSession(data.session);
+    }).catch(() => {
+      if (!active || revision !== 0) return;
+      setAuthError("We could not restore your session. Please retry.");
       setLoading(false);
-      if (s?.user) {
-        supabase
-          .from("user_roles")
-          .select("role")
-          .eq("user_id", s.user.id)
-          .eq("role", "admin")
-          .maybeSingle()
-          .then(({ data }) => setIsAdmin(!!data));
-      }
     });
 
-    return () => subscription.unsubscribe();
+    return () => {
+      active = false;
+      revision++;
+      timers.forEach(clearTimeout);
+      subscription.unsubscribe();
+    };
   }, []);
 
-  return { session, user, isAdmin, loading };
+  return { session, user, isAdmin, loading, authError };
 }
