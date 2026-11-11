@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { toast } from "sonner";
 import { Plus, Pencil, Trash2, ExternalLink } from "lucide-react";
+import { repositoryBlogPosts } from "@/data/repositoryBlogPosts";
 
 interface Post {
   id: string; slug: string; title: string; published: boolean; updated_at: string;
@@ -14,7 +15,18 @@ const AdminPostsList = () => {
   const [posts, setPosts] = useState<Post[]>([]);
   const [loaded, setLoaded] = useState(false);
 
-  const load = () => {
+  const load = async () => {
+    // Ignore existing slugs so a repo deployment never replaces CMS edits.
+    if (repositoryBlogPosts.length) {
+      try {
+        const { error } = await supabase.from("blog_posts").upsert(repositoryBlogPosts.map(post => ({ ...post, published: false, published_at: null })), {
+          onConflict: "slug", ignoreDuplicates: true,
+        });
+        if (error) toast.error("GitHub draft import failed: " + error.message);
+      } catch {
+        toast.error("Could not import GitHub drafts. Reload to retry.");
+      }
+    }
     supabase.from("blog_posts").select("id,slug,title,published,updated_at").order("updated_at", { ascending: false })
       .then(({ data, error }) => {
         if (error) { toast.error(error.message); return; }
@@ -22,7 +34,7 @@ const AdminPostsList = () => {
         setLoaded(true);
       });
   };
-  useEffect(load, []);
+  useEffect(() => { void load(); }, []);
 
   const del = async (id: string) => {
     if (!confirm("Delete this post?")) return;
