@@ -106,7 +106,8 @@ const AdminPostEditor = () => {
             <Textarea rows={2} value={form.excerpt} onChange={(e) => upd("excerpt")(e.target.value)} />
           </div>
           <div>
-            <Label>Featured Image</Label>
+            <Label htmlFor="featured-image-url">Featured Image</Label>
+            <Input id="featured-image-url" type="url" value={form.featured_image} onChange={(e) => upd("featured_image")(e.target.value)} placeholder="https://example.com/image.webp" aria-label="Featured image URL" />
             <div className="flex items-center gap-3">
               {form.featured_image && <img src={form.featured_image} className="h-20 w-32 object-cover rounded" alt="" />}
               <Input type="file" accept="image/*" onChange={(e) => e.target.files?.[0] && uploadFeatured(e.target.files[0])} />
