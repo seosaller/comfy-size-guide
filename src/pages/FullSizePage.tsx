@@ -81,7 +81,7 @@ const FullSizePage = () => {
           <p className="mt-3">See more <Link to="/faq" className="underline">mattress size questions</Link>.</p>
         </section>
         <p className="border-t pt-4 text-sm text-muted-foreground">
-          Size references include the <a className="underline" href="https://casper.com/pages/mattress-size-comparison-guide">Casper U.S. mattress size guide</a> and the <a className="underline" href="https://www.nestbedding.com/pages/mattress-size-guide">Nest Bedding size chart</a>.
+          Size references include the Casper U.S. mattress size guide and the Nest Bedding size chart.
           Read <Link to="/about" className="underline">how we present dimensions and room estimates</Link>.
         </p>
       </main>
