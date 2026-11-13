@@ -73,9 +73,9 @@ const AboutPage = () => {
                 Where the measurements come from
               </h2>
               <div className="space-y-4 text-muted-foreground leading-relaxed">
-                <p>The <Link to="/" className="underline underline-offset-2">U.S. mattress size chart</Link> uses the typical sizes published by <a className="underline" href="https://casper.com/pages/mattress-size-comparison-guide">Casper</a> and <a className="underline" href="https://www.nestbedding.com/pages/mattress-size-guide">Nest Bedding</a>. Product measurements can vary. Use the maker’s specifications when buying a mattress, frame or fitted sheet.</p>
+                <p>The <Link to="/" className="underline underline-offset-2">U.S. mattress size chart</Link> uses the typical sizes published by Casper and Nest Bedding. Product measurements can vary. Use the maker’s specifications when buying a mattress, frame or fitted sheet.</p>
                 <p>We list width before length. To convert inches to centimeters, we multiply by 2.54 and round to the nearest whole centimeter. The <Link to="/calculator" className="underline underline-offset-2">bedroom fit calculator</Link> uses typical mattress footprints and fixed clearance allowances. Confirm the space around the frame in your own room.</p>
-                <p>Two mattresses with the same size label can have different finished measurements. For example, <a className="underline" href="https://help.sealy.com/hc/en-us/articles/4419596498455-What-are-the-mattress-dimensions">Sealy’s model specifications</a> show several lengths for mattresses labeled king. Our room examples use typical dimensions and simple subtraction. The frame checker uses the outside dimensions you enter.</p>
+                <p>Two mattresses with the same size label can have different finished measurements. For example, Sealy’s model specifications show several lengths for mattresses labeled king. Our room examples use typical dimensions and simple subtraction. The frame checker uses the outside dimensions you enter.</p>
               </div>
             </div>
           </div>
