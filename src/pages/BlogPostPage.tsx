@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
+import { blogImageAlt } from "@/data/blogImageDescriptions";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { supabase } from "@/integrations/supabase/client";
@@ -49,7 +50,7 @@ export const BlogArticle = ({ post, preview = false }: { post: Post; preview?: b
           </p>
         )}
         {post.featured_image && (
-          <img src={post.featured_image} alt={post.featured_image_alt || post.title} className="mb-8 aspect-[24/13] w-full rounded-xl object-cover" />
+          <img src={post.featured_image} alt={post.featured_image_alt || blogImageAlt(post.featured_image, post.title)} className="mb-8 h-auto w-full rounded-xl" decoding="async" />
         )}
         <article className="prose prose-slate max-w-none md:prose-lg prose-headings:font-serif prose-a:text-accent"
                  dangerouslySetInnerHTML={{ __html: post.content }} />

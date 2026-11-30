@@ -1,3 +1,4 @@
+import ScaledMattressIllustration from "@/components/ScaledMattressIllustration";
 import Header from "@/components/Header";
 import { Link } from "react-router-dom";
 import Footer from "@/components/Footer";
@@ -214,6 +215,7 @@ const ComparePage = () => {
                         zIndex: index + 1,
                       }}
                     >
+                      <div className="absolute inset-0 opacity-40"><ScaledMattressIllustration /></div>
                       <div className="absolute -top-8 left-1/2 -translate-x-1/2 whitespace-nowrap">
                         <span
                           className="px-2 py-1 rounded text-xs font-medium text-foreground"
@@ -231,6 +233,12 @@ const ComparePage = () => {
             </p>
           </div>
 
+<section id="king-vs-queen" className="my-10 rounded-xl border bg-card p-5 md:p-7">
+  <h2 className="font-serif text-2xl font-bold mb-3">King vs. queen: what changes for two sleepers?</h2>
+  <p>A nominal U.S. king is 76 × 80 inches; a queen is 60 × 80 inches. The king adds 16 inches of width and keeps the same length. Split that width evenly between two adults and the comparison is 38 inches each versus 30 inches each—8 extra inches per person.</p>
+  <p className="mt-3">These figures describe mattress width, not a guarantee of comfort or a frame’s weight rating. Measure the outside frame before choosing the larger bed. In the same room, an extra 16 inches of centered bed width uses 8 inches from each side.</p>
+  <p className="mt-3">See the <Link to="/king-size-bed-dimensions" className="underline">king dimensions in inches, feet and centimeters</Link> and <Link to="/queen-size-bed-dimensions" className="underline">queen mattress measurements</Link> for each size.</p>
+</section>
           {/* Comparison Table */}
           {selectedSizes.length > 0 && (
             <div className="overflow-x-auto">

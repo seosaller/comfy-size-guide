@@ -227,6 +227,7 @@ const CalculatorPage = () => {
                       : "border-destructive/50 bg-destructive/5"
                   }`}
                 >
+                  <img src={`/images/us-${size.id}-bed-art.svg`} alt={`${size.name} bed illustration`} width={800} height={800} loading="lazy" className="mx-auto mb-4 h-36 w-36 object-contain" />
                   <div className="flex items-start justify-between mb-4">
                     <div>
                       <h3 className="font-serif text-xl font-semibold text-foreground">
