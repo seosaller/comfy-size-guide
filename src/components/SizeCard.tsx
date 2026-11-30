@@ -25,13 +25,9 @@ const SizeCard = ({ size, isSelected, onClick, showDetails = true }: SizeCardPro
       )}
 
       <div className="flex items-start gap-4">
-        {/* Color indicator */}
-        <div
-          className="w-3 h-16 rounded-full flex-shrink-0"
-          style={{ backgroundColor: size.color }}
-        />
+        <img src={`/images/us-${size.id}-bed-art.svg`} alt="" width={96} height={96} loading="lazy" className="w-16 sm:w-24 h-auto shrink-0 rounded-lg" />
 
-        <div className="flex-1">
+        <div className="flex-1 min-w-0">
           <h3 className="font-serif text-xl font-semibold text-foreground mb-1">
             {size.name}
           </h3>

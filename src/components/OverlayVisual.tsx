@@ -1,3 +1,4 @@
+import ScaledMattressIllustration from "@/components/ScaledMattressIllustration";
 import { mattressSizes } from "@/data/mattressSizes";
 import { useState, useRef, useCallback } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
@@ -146,6 +147,7 @@ const OverlayVisual = ({
                 onMouseEnter={() => setHoveredSize(size.id)}
                 onMouseLeave={() => setHoveredSize(null)}
               >
+                {isSelected && <ScaledMattressIllustration />}
                 {/* Label inside the box for mobile */}
                 <div 
                   className="absolute inset-0 flex flex-col items-center justify-center text-center p-1"
@@ -197,6 +199,7 @@ const OverlayVisual = ({
                 onMouseEnter={() => setHoveredSize(size.id)}
                 onMouseLeave={() => setHoveredSize(null)}
               >
+                {isSelected && <ScaledMattressIllustration />}
                 {(isSelected || isHovered) && (
                   <div 
                     className="absolute -bottom-6 left-1/2 -translate-x-1/2 whitespace-nowrap text-xs font-medium px-2 py-0.5 rounded"

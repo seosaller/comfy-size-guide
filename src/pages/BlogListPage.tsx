@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import PageSeo from "@/components/PageSeo";
+import { blogImageAlt } from "@/data/blogImageDescriptions";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { supabase } from "@/integrations/supabase/client";
@@ -66,7 +67,7 @@ const BlogListPage = () => {
             <Link key={p.id} to={`/blog/${p.slug}`}>
               <Card className="overflow-hidden h-full hover:shadow-lg transition-shadow">
                 {p.featured_image && (
-                  <img src={p.featured_image} alt={p.title} className="w-full h-48 object-cover" loading="lazy" />
+                  <img src={p.featured_image} alt={blogImageAlt(p.featured_image, p.title)} className="w-full h-auto aspect-[6/5] object-contain bg-[#f8f3e9]" loading="lazy" />
                 )}
                 <div className="p-5">
                   <h2 className="font-serif text-xl font-semibold mb-2 line-clamp-2">{p.title}</h2>

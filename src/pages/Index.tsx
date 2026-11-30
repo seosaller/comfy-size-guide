@@ -298,7 +298,7 @@ const Index = () => {
                     onSelectSize={setSelectedSize}
                   />
                   <p className="text-center text-sm text-muted-foreground mt-4">
-                    Sizes shown to scale. Click to select.
+                    Choose a bed illustration to select its nominal mattress size.
                   </p>
                 </div>
 

@@ -1,6 +1,7 @@
+import ScaledMattressIllustration from "@/components/ScaledMattressIllustration";
 import React, { useState } from "react";
 import { mattressSizes, MattressSize } from "@/data/mattressSizes";
-import { Bed, Lamp, DoorOpen } from "lucide-react";
+import { Lamp, DoorOpen } from "lucide-react";
 
 const RoomLayoutPreview: React.FC = () => {
   const [selectedSize, setSelectedSize] = useState<MattressSize>(mattressSizes[3]);
@@ -60,11 +61,7 @@ const RoomLayoutPreview: React.FC = () => {
                     top: scale * 0.5,
                   }}
                 >
-                  <div className="absolute top-1 left-1 right-1 flex gap-1">
-                    <div className="flex-1 h-3 bg-white/40 rounded-sm" />
-                    {mattressWidthPx > 80 && <div className="flex-1 h-3 bg-white/40 rounded-sm" />}
-                  </div>
-                  <Bed className="w-6 h-6 text-white/60" />
+                  <ScaledMattressIllustration />
                 </div>
 
                 {parseFloat(sideSpace) >= 2 && (
