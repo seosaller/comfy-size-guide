@@ -15,6 +15,7 @@ const AdminLayout = () => {
       <aside className="w-full md:w-64 border-r bg-card p-4 flex flex-col gap-2">
         <Link to="/admin" className="font-serif text-xl font-bold mb-4">Admin</Link>
         <NavLink to="/admin" end className={linkCls}><FileText className="w-4 h-4" /> Blog Posts</NavLink>
+        <NavLink to="/admin/drafts" className={linkCls}><FileText className="w-4 h-4" /> Drafts</NavLink>
         <NavLink to="/admin/pages" className={linkCls}><Settings className="w-4 h-4" /> Page SEO</NavLink>
         <NavLink to="/admin/settings" className={linkCls}><Sliders className="w-4 h-4" /> Site Settings</NavLink>
         <Link to="/" className="flex items-center gap-2 px-3 py-2 rounded-md text-sm hover:bg-muted"><Home className="w-4 h-4" /> View Site</Link>

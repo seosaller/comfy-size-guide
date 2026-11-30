@@ -11,7 +11,7 @@ export interface Post {
   canonical_url: string | null; force_index: boolean; published_at: string | null;
 }
 
-export const BlogArticle = ({ post }: { post: Post }) => {
+export const BlogArticle = ({ post, preview = false }: { post: Post; preview?: boolean }) => {
   const url = `https://www.kingsizebeddimensions.com/blog/${post.slug}`;
   const title = post.meta_title || post.title;
   const desc = post.meta_description || post.excerpt || "";
@@ -21,7 +21,7 @@ export const BlogArticle = ({ post }: { post: Post }) => {
       <Helmet>
         <title>{title}</title>
         {desc && <meta name="description" content={desc} />}
-        <meta name="robots" content={post.force_index ? "index,follow" : "noindex,nofollow"} />
+        <meta name="robots" content={!preview && post.force_index ? "index,follow" : "noindex,nofollow"} />
         <link rel="canonical" href={post.canonical_url || url} />
         <meta property="og:title" content={title} />
         <meta property="og:description" content={desc} />
@@ -38,6 +38,7 @@ export const BlogArticle = ({ post }: { post: Post }) => {
           mainEntityOfPage: post.canonical_url || url,
         })}</script>
       </Helmet>
+      {preview && <div className="border-b bg-amber-50 p-4 text-center text-amber-950">Private preview — this does not publish the article. <Link className="underline" to={`/admin/posts/${post.id}`}>Back to editor</Link></div>}
       <Header />
       <main className="container mx-auto px-4 py-12 md:py-16 max-w-3xl">
         <Link to="/blog" className="text-sm text-muted-foreground hover:text-foreground">← Back to blog</Link>

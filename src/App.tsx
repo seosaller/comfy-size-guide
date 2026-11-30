@@ -30,6 +30,7 @@ import AdminGuard from "./components/AdminGuard";
 import ScrollToTop from "./components/ScrollToTop";
 import NotFound from "./pages/NotFound";
 
+const AdminPostPreview = lazy(() => import("./pages/admin/AdminPostPreview"));
 const AdminSettings = lazy(() => import("./pages/admin/AdminSettings"));
 const AdminLayout = lazy(() => import("./pages/admin/AdminLayout"));
 const AdminPostsList = lazy(() => import("./pages/admin/AdminPostsList"));
@@ -79,6 +80,8 @@ const App = ({ helmetContext }: { helmetContext?: ComponentProps<typeof HelmetPr
               <Route path="/auth" element={<AuthPage />} />
               <Route path="/admin" element={<AdminGuard><Suspense fallback={<p>Loading admin…</p>}><AdminLayout /></Suspense></AdminGuard>}>
                 <Route index element={<AdminPostsList />} />
+                <Route path="drafts" element={<AdminPostsList />} />
+                <Route path="posts/:id/preview" element={<AdminPostPreview />} />
                 <Route path="posts/:id" element={<AdminPostEditor />} />
                 <Route path="pages" element={<AdminPageSeo />} />
                 <Route path="settings" element={<AdminSettings />} />
