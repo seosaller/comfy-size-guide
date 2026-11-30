@@ -78,10 +78,10 @@ const App = ({ helmetContext }: { helmetContext?: ComponentProps<typeof HelmetPr
               {publicPages.map(({ path, Page }) => <Route key={path} path={path} element={<Page />} />)}
               <Route path="/blog/:slug" element={<BlogPostPage />} />
               <Route path="/auth" element={<AuthPage />} />
+              <Route path="/admin/posts/:id/preview" element={<AdminGuard><Suspense fallback={<p>Loading preview…</p>}><AdminPostPreview /></Suspense></AdminGuard>} />
               <Route path="/admin" element={<AdminGuard><Suspense fallback={<p>Loading admin…</p>}><AdminLayout /></Suspense></AdminGuard>}>
                 <Route index element={<AdminPostsList />} />
                 <Route path="drafts" element={<AdminPostsList />} />
-                <Route path="posts/:id/preview" element={<AdminPostPreview />} />
                 <Route path="posts/:id" element={<AdminPostEditor />} />
                 <Route path="pages" element={<AdminPageSeo />} />
                 <Route path="settings" element={<AdminSettings />} />

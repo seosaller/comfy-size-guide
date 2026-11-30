@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import PageSeo from "@/components/PageSeo";
@@ -13,6 +13,8 @@ interface Post {
 }
 
 const BlogListPage = () => {
+  const [visibleCount, setVisibleCount] = useState(9);
+  const loadMoreRef = useRef<HTMLDivElement>(null);
   const [posts, setPosts] = useState<Post[]>([]);
   const [status, setStatus] = useState<"loading" | "ready" | "error">("loading");
 
@@ -21,11 +23,23 @@ const BlogListPage = () => {
       .select("id,slug,title,excerpt,featured_image,published_at")
       .eq("published", true)
       .order("published_at", { ascending: false })
+      .order("id", { ascending: false })
       .then(({ data, error }) => {
         setPosts(data || []);
         setStatus(error ? "error" : "ready");
       });
   }, []);
+
+  const hasMore = visibleCount < posts.length;
+  useEffect(() => {
+    const target = loadMoreRef.current;
+    if (!target || !hasMore || typeof IntersectionObserver === "undefined") return;
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) setVisibleCount((count) => count + 9);
+    }, { rootMargin: "200px" });
+    observer.observe(target);
+    return () => observer.disconnect();
+  }, [hasMore, visibleCount]);
 
   return (
     <div className="min-h-screen bg-background">
@@ -48,7 +62,7 @@ const BlogListPage = () => {
         {status === "error" && <p className="text-center text-muted-foreground">Posts are temporarily unavailable.</p>}
         {status === "ready" && posts.length === 0 && <p className="text-center text-muted-foreground">No posts yet.</p>}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
-          {posts.map((p) => (
+          {posts.slice(0, visibleCount).map((p) => (
             <Link key={p.id} to={`/blog/${p.slug}`}>
               <Card className="overflow-hidden h-full hover:shadow-lg transition-shadow">
                 {p.featured_image && (
@@ -67,6 +81,13 @@ const BlogListPage = () => {
             </Link>
           ))}
         </div>
+        {hasMore && (
+          <div ref={loadMoreRef} className="text-center mt-10">
+            <button type="button" className="rounded-md border px-5 py-3 hover:bg-muted" onClick={() => setVisibleCount((count) => count + 9)}>
+              Load more articles
+            </button>
+          </div>
+        )}
       </main>
       <Footer />
     </div>
