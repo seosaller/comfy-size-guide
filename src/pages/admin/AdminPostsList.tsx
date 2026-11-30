@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { supabase } from "@/integrations/supabase/client";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -12,6 +12,8 @@ interface Post {
 }
 
 const AdminPostsList = () => {
+  const { pathname } = useLocation();
+  const draftsOnly = pathname === "/admin/drafts";
   const [posts, setPosts] = useState<Post[]>([]);
   const [loaded, setLoaded] = useState(false);
 
@@ -47,12 +49,13 @@ const AdminPostsList = () => {
   return (
     <div>
       <div className="flex items-center justify-between mb-6">
-        <h1 className="text-2xl font-bold">Blog Posts</h1>
+        <h1 className="text-2xl font-bold">{draftsOnly ? "Drafts" : "Blog Posts"}</h1>
         <Link to="/admin/posts/new"><Button><Plus className="w-4 h-4 mr-2" />New Post</Button></Link>
       </div>
+      <nav aria-label="Post status" className="mb-6 flex gap-4"><Link className="underline" to="/admin">All ({posts.length})</Link><Link className="underline" to="/admin/drafts">Drafts ({posts.filter(p => !p.published).length})</Link></nav>
       <div className="space-y-3">
         {loaded && posts.length === 0 && <p className="text-muted-foreground">No posts yet.</p>}
-        {posts.map((p) => (
+        {posts.filter(p => !draftsOnly || !p.published).map((p) => (
           <Card key={p.id} className="p-4 flex items-center justify-between gap-4">
             <div className="min-w-0 flex-1">
               <div className="font-semibold truncate">{p.title}</div>
@@ -61,6 +64,7 @@ const AdminPostsList = () => {
               </div>
             </div>
             <div className="flex gap-2 shrink-0">
+              {!p.published && <Link to={`/admin/posts/${p.id}/preview`} target="_blank" rel="noopener noreferrer"><Button size="sm" variant="outline">View Preview</Button></Link>}
               {p.published && <a href={`/blog/${p.slug}`} target="_blank" rel="noopener"><Button size="sm" variant="ghost"><ExternalLink className="w-4 h-4" /></Button></a>}
               <Link to={`/admin/posts/${p.id}`}><Button size="sm" variant="outline"><Pencil className="w-4 h-4" /></Button></Link>
               <Button size="sm" variant="destructive" onClick={() => del(p.id)}><Trash2 className="w-4 h-4" /></Button>

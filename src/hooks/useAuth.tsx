@@ -12,11 +12,18 @@ export function useAuth() {
   useEffect(() => {
     let active = true;
     let revision = 0;
+    let resolvedUserId: string | null | undefined;
     const timers = new Set<ReturnType<typeof setTimeout>>();
     const resolveSession = (s: Session | null) => {
-      const ticket = ++revision;
       setSession(s);
       setUser(s?.user ?? null);
+      const nextUserId = s?.user.id ?? null;
+      // Supabase can emit SIGNED_IN on tab focus and TOKEN_REFRESHED periodically.
+      // Keep the guarded editor mounted for the same identity, including while its
+      // first role lookup is in flight. A different identity still resets access.
+      if (resolvedUserId !== undefined && resolvedUserId === nextUserId) return;
+      resolvedUserId = nextUserId;
+      const ticket = ++revision;
       setIsAdmin(false);
       setAuthError(null);
       setLoading(true);
