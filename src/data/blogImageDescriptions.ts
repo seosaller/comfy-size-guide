@@ -1,4 +1,5 @@
 const descriptions: Record<string, string> = {
+  "/images/queen-headboard-king-bed-cover.svg": "King bed with a visibly narrower headboard; labels compare nominal queen and king mattress widths of 60 and 76 inches and distinguish panel width from mounting fit. Illustration, not to scale.",
   "/images/twin-foundations-king-comparison.svg": "King bed with two foundation sections; labels compare two regular twin footprints at 76 × 75 inches with two Twin XLs at 76 × 80 inches. Illustration, not to scale.",
   "/images/king-slat-spacing-cover.svg": "Exposed wooden slats and center rail inside a king bed frame, illustrating where to check the clear gaps and support. Illustration, not to scale.",
   "/images/sheet-depth-topper-cover.svg": "Bed with a mattress and topper; the labeled example adds 12 inches and 3 inches to make a 15-inch fitted-sheet stack. Illustration, not to scale.",

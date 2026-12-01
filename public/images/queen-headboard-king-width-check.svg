@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1080" viewBox="0 0 1200 1080" role="img" aria-labelledby="title desc">
+<title id="title">A 62¼-inch headboard behind a 76-inch king mattress</title><desc id="desc">A detailed front-view bed diagram. A centered 62¼-inch panel leaves 6⅞ inches of a nominal 76-inch mattress extending past each side. Widths are proportional. This is not an installation plan.</desc>
+<defs><linearGradient id="wood" x2="1" y2="0"><stop stop-color="#785133"/><stop offset=".5" stop-color="#b38b61"/><stop offset="1" stop-color="#795536"/></linearGradient><linearGradient id="linen" x2="0" y2="1"><stop stop-color="#fffef9"/><stop offset="1" stop-color="#dfdbce"/></linearGradient><linearGradient id="sage" x2="0" y2="1"><stop stop-color="#b5c0a9"/><stop offset="1" stop-color="#7a8d74"/></linearGradient><pattern id="quilt" width="42" height="30" patternUnits="userSpaceOnUse"><path d="M0 15L21 0L42 15L21 30Z" fill="none" stroke="#d3d0c4" stroke-width="1"/></pattern><marker id="arrow" markerWidth="9" markerHeight="9" refX="4" refY="4" orient="auto-start-reverse"><path d="M8 0L0 4L8 8" fill="none" stroke="#143c38" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="1080" fill="#faf5eb"/>
+<g font-family="Arial,sans-serif" fill="#143c38"><text x="60" y="62" font-size="35" font-weight="700">How much of the king extends past the panel?</text><text x="60" y="104" font-size="24">Centered width example · All measurements in inches</text></g>
+<!-- Panel width 622.5 units versus mattress width 760 units -->
+<g stroke="#143c38" fill="none" stroke-width="2"><path d="M288.75 217V166M911.25 217V166"/><path d="M288.75 180H911.25" marker-start="url(#arrow)" marker-end="url(#arrow)"/></g>
+<text x="600" y="157" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" fill="#143c38">Headboard panel: 62¼ in</text>
+<rect x="288.75" y="222" width="622.5" height="410" rx="24" fill="url(#wood)" stroke="#785133" stroke-width="3"/>
+<rect x="305" y="239" width="590" height="326" rx="20" fill="url(#sage)"/>
+<g stroke="#697b63" stroke-width="2"><path d="M403 242V563M502 242V563M600 242V563M698 242V563M797 242V563"/></g>
+<g fill="#65765e"><circle cx="403" cy="308" r="4"/><circle cx="502" cy="308" r="4"/><circle cx="600" cy="308" r="4"/><circle cx="698" cy="308" r="4"/><circle cx="797" cy="308" r="4"/></g>
+<g fill="url(#linen)" stroke="#d9d4c7" stroke-width="2"><rect x="332" y="355" width="244" height="122" rx="23" transform="rotate(-3 454 416)"/><rect x="624" y="355" width="244" height="122" rx="23" transform="rotate(3 746 416)"/></g>
+<rect x="220" y="476" width="760" height="155" rx="23" fill="url(#linen)" stroke="#b9b4a5" stroke-width="2"/>
+<rect x="222" y="504" width="756" height="124" rx="18" fill="url(#quilt)"/>
+<path d="M222 503H978" stroke="#d1cbbc" stroke-width="3"/>
+<rect x="239" y="633" width="722" height="57" rx="9" fill="url(#wood)"/>
+<path d="M259 689L265 733H285L289 689M911 689L915 733H935L941 689" fill="#785133"/>
+<rect x="220" y="476" width="68.75" height="155" rx="10" fill="#e4ad4a" fill-opacity=".42"/><rect x="911.25" y="476" width="68.75" height="155" rx="10" fill="#e4ad4a" fill-opacity=".42"/>
+<g stroke="#9d6a20" stroke-dasharray="5 5" stroke-width="2"><path d="M288.75 218V648M911.25 218V648"/></g>
+<g font-family="Arial,sans-serif" font-size="24" fill="#143c38"><text x="67" y="394">6⅞ in</text><text x="67" y="424" font-size="18">each side</text><text x="1014" y="394">6⅞ in</text><text x="1014" y="424" font-size="18">each side</text></g>
+<g fill="none" stroke="#9d6a20" stroke-width="2"><path d="M163 415L250 541M1038 445L949 541"/></g>
+<g stroke="#143c38" fill="none" stroke-width="2"><path d="M220 642V789M980 642V789"/><path d="M220 773H980" marker-start="url(#arrow)" marker-end="url(#arrow)"/></g>
+<g font-family="Arial,sans-serif" fill="#143c38" text-anchor="middle"><text x="600" y="818" font-size="28">King mattress: 76 in nominal width</text><rect x="170" y="854" width="860" height="70" rx="13" fill="#143c38"/><text x="600" y="900" font-size="31" font-weight="700" fill="#fff">(76 − 62¼) ÷ 2 = 6⅞ in per side</text></g>
+<g font-family="Arial,sans-serif" fill="#143c38"><text x="60" y="965" font-size="20">Panel reference: IKEA BRIMNES Queen 702.287.16, assembled width.</text><text x="60" y="998" font-size="20">Width comparison only. Mounting points and frame width need separate checks.</text><text x="60" y="1043" font-size="16">KingSizeBedDimensions.com · Horizontal widths proportional; other details illustrative.</text></g></svg>
