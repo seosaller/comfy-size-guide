@@ -1,4 +1,5 @@
 const descriptions: Record<string, string> = {
+  "/images/king-on-cal-king-frame-cover.svg": "Two beds on wood and steel frames, with nominal U.S. mattress sizes labeled standard king 76 by 80 inches and California king 72 by 84 inches.",
   "/images/queen-headboard-king-bed-cover.svg": "King bed with a visibly narrower headboard; labels compare nominal queen and king mattress widths of 60 and 76 inches and distinguish panel width from mounting fit. Illustration, not to scale.",
   "/images/twin-foundations-king-comparison.svg": "King bed with two foundation sections; labels compare two regular twin footprints at 76 × 75 inches with two Twin XLs at 76 × 80 inches. Illustration, not to scale.",
   "/images/king-slat-spacing-cover.svg": "Exposed wooden slats and center rail inside a king bed frame, illustrating where to check the clear gaps and support. Illustration, not to scale.",
